@@ -1,0 +1,33 @@
+{
+  "schema": "s2-supplement-parameters-v1",
+  "status": "locked",
+  "note": "S2 supplement appendix (lock record 13.21; post-lock, descriptive). Budgets of the netem conditions X32-X34 (plan.csv rows 401-415), filled after the supplement pilots 42-50 by the pre-registered rule ceil(max completion x 3 / 10) x 10 from sg_reconcile.py s2-supplement-budget-proposal, reviewed, then committed with a new S2-SHA256SUMS, which pins this file. Until status is 'locked' the launcher refuses kind s2-supplement. netem_profiles must equal s2_netem.PROFILES. CP1 topology (T01, T02) has no entry: not implemented. The formal lock appendix S2-LOCKED-PARAMETERS.json is unchanged.",
+  "netem_profiles": {
+    "netem-delay50": [
+      "delay",
+      "50ms",
+      "5ms"
+    ],
+    "netem-loss05": [
+      "loss",
+      "random",
+      "0.5%"
+    ],
+    "netem-rate20": [
+      "rate",
+      "20mbit",
+      "limit",
+      "1000"
+    ]
+  },
+  "budgets_seconds": {
+    "netem-delay50": 50,
+    "netem-loss05": 50,
+    "netem-rate20": 220
+  },
+  "budget_proposal_sha256": {
+    "netem-delay50": "a292dea7c2dacd11e9e427a58fd1f8e7f4745c08d3efa86c85bd62600729374d",
+    "netem-loss05": "3909cef28b5d95531b560635ac30e4820829fff37a3e351e777aa128d6e54151",
+    "netem-rate20": "bacfd7adc7d71c5b32bd54d732d1622ace71093fd3e22e091d272450ac547441"
+  }
+}

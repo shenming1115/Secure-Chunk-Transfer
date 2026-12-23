@@ -1,0 +1,30 @@
+run: start-gate/r2  (coordinator_exit=0)
+
+agent evil-agent: consumer CREATE request 00:22:05.654655, server reply 00:22:05.655365; first delivered stream_seq=1; delivered seqs not mapped to its tasks: none
+  seq=1    chunk=1   attempt=1  payload 00:22:06.653255  puback 00:22:06.653501  stored after consumer created  nats:delivered     -> processed
+  seq=4    chunk=7   attempt=1  payload 00:22:06.665098  puback 00:22:06.665211  stored after consumer created  nats:delivered     -> processed
+  seq=16   chunk=14  attempt=1  payload 00:22:06.705219  puback 00:22:06.705313  stored after consumer created  nats:delivered     -> processed
+
+agent normal-agent: consumer CREATE request 00:22:05.657563, server reply 00:22:05.658150; first delivered stream_seq=9; delivered seqs not mapped to its tasks: none
+  seq=9    chunk=3   attempt=1  payload 00:22:06.684262  puback 00:22:06.684347  stored after consumer created  nats:delivered     -> processed
+  seq=12   chunk=11  attempt=1  payload 00:22:06.694936  puback 00:22:06.695037  stored after consumer created  nats:delivered     -> processed
+  seq=23   chunk=0   attempt=1  payload 00:22:06.739090  puback 00:22:06.739215  stored after consumer created  nats:delivered     -> processed
+  seq=27   chunk=2   attempt=1  payload 00:22:06.762370  puback 00:22:06.762462  stored after consumer created  nats:delivered     -> processed
+  seq=35   chunk=7   attempt=2  payload 00:22:06.806666  puback 00:22:06.806802  stored after consumer created  nats:delivered     -> processed
+
+agent second-honest-agent: consumer CREATE request 00:22:05.652834, server reply 00:22:05.653657; first delivered stream_seq=2; delivered seqs not mapped to its tasks: none
+  seq=2    chunk=6   attempt=1  payload 00:22:06.660258  puback 00:22:06.660400  stored after consumer created  nats:delivered     -> processed
+  seq=6    chunk=8   attempt=1  payload 00:22:06.669429  puback 00:22:06.669457  stored after consumer created  nats:delivered     -> processed
+  seq=19   chunk=5   attempt=1  payload 00:22:06.715826  puback 00:22:06.716104  stored after consumer created  nats:delivered     -> processed
+  seq=21   chunk=15  attempt=1  payload 00:22:06.729141  puback 00:22:06.729251  stored after consumer created  nats:delivered     -> processed
+  seq=31   chunk=9   attempt=1  payload 00:22:06.787830  puback 00:22:06.787937  stored after consumer created  nats:delivered     -> processed
+  seq=33   chunk=1   attempt=2  payload 00:22:06.796580  puback 00:22:06.796624  stored after consumer created  nats:delivered     -> processed
+
+agent third-honest-agent: consumer CREATE request 00:22:05.656810, server reply 00:22:05.657370; first delivered stream_seq=10; delivered seqs not mapped to its tasks: none
+  seq=10   chunk=10  attempt=1  payload 00:22:06.688875  puback 00:22:06.688996  stored after consumer created  nats:delivered     -> processed
+  seq=14   chunk=12  attempt=1  payload 00:22:06.700755  puback 00:22:06.700882  stored after consumer created  nats:delivered     -> processed
+  seq=25   chunk=13  attempt=1  payload 00:22:06.751405  puback 00:22:06.751495  stored after consumer created  nats:delivered     -> processed
+  seq=29   chunk=4   attempt=1  payload 00:22:06.774143  puback 00:22:06.774299  stored after consumer created  nats:delivered     -> processed
+  seq=37   chunk=14  attempt=2  payload 00:22:06.815267  puback 00:22:06.815344  stored after consumer created  nats:delivered     -> processed
+
+SUMMARY never_processed=0 mapping_inconsistencies=0 

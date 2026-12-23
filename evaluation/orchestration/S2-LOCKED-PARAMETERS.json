@@ -1,0 +1,36 @@
+{
+  "schema": "s2-locked-parameters-v1",
+  "status": "locked",
+  "note": "Lock appendix (pre-registration S2 v0.3.1, reviews A6 and G2). Filled after the pilots by the pre-registered rules and reviewed: the HET fields from sg_reconcile.py s2-het-rate-proposal (first, before the HET budget pilots): het_executable true with the chosen rate, its achieved ratio (median slow / normal duration_ms), the slow Agent's assignment-to-result p95 and its lease timeouts, or het_executable false with the rate fields null when no candidate met the lease constraints (section 9 fallback: HET conditions are not run, H2b' is reported as not executed); budgets_seconds from sg_reconcile.py s2-pilot-budget-proposal ('centre' is the formal 60 s; 'het' stays null when HET is not executable). With status 'locked' every value must be filled as described (s2_support.check_locked). Committed with a new S2-SHA256SUMS, which pins this file; the launcher refuses plan rows until status is 'locked' and records the rate it passed in request.json and orchestration.json. netem and CP1 topology have no entry: they are not implemented.",
+  "het_executable": true,
+  "het_rate_limit_bytes_per_second": 1048576,
+  "het_rate_ratio_median_duration_ms": 5.368421052631579,
+  "het_rate_slow_assignment_to_result_p95_seconds": 0.573014,
+  "het_rate_slow_lease_timeouts": 0,
+  "het_rate_proposal_sha256": "1bf5e3c6afb42dd2f05e6542edf615a358c7787caa78d20a5288756eb1579e65",
+  "budgets_seconds": {
+    "centre": 60,
+    "g01": 110,
+    "g02": 1170,
+    "g03": 90,
+    "g04": 20,
+    "g05": 30,
+    "g06": 30,
+    "g07": 20,
+    "het": 60,
+    "slow3": 50,
+    "temp-s1": 50
+  },
+  "budget_proposal_sha256": {
+    "g01": "45115de64e28cd2995126fd029bcd27d2465799a3ecae65300fa0fe9c39c9cd4",
+    "g02": "b02e0dafe8ca30ab6f1257304c5a42302c8fc9da5e73d6d49126ca2ed9c051e1",
+    "g03": "03d8372c908aba5ef309946afb499132bbc28bd136604fa2ab7d80e06ca62f59",
+    "g04": "4f2cc0a61306789e90f6393009646e4ce77deb43a5ed6fea414e1688882513e1",
+    "g05": "595cd9f2dd17842c3d2f6f077ac58e37ee1817c70cd257e77986f603a435cb3c",
+    "g06": "b2078cd1775147ff6abcdbff9418edd6cd0bf9d1f59eff2062dc84f0f691cfaa",
+    "g07": "f812ed4bb1d01e1cbae910e57f00b4bf92ad25e6c7c22dba9ad9ce74575d7b3d",
+    "het": "415ec8cbcd89c58fbf93c77785e2577c625a682e86c60b7faef17b8bb2171ddf",
+    "slow3": "e4cfbc15825d10fbea7c5c5e34e8e1c6ec5c8300f8dc799d42995281d27db627",
+    "temp-s1": "3d0981babe4c17a80bc00d2bb1aab7c07fdb3aface526068260048dfc7047bb1"
+  }
+}

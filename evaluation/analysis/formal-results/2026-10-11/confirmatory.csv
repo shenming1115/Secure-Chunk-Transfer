@@ -1,0 +1,4 @@
+id,metric,predicted_direction,observed_direction,observed_direction_label,p_holm,alpha,holm_p_below_alpha,effect,ci_low,ci_high,ci_excludes_zero_in_direction,engineering_threshold_value,threshold_met_in_direction,verdict,flags
+H2b,completion_seconds,two_sided,a_lt_b,a_faster,0.12044879551204488,0.05,False,-0.13546350000000018,-0.34772107500000016,0.11697860000000102,False,1.4994182,False,NOT_SUPPORTED,
+H3b-minO,faulted_honest_mean_min_o,a_gt_b,a_gt_b,a_gt_b,2.999970000299997e-05,0.05,True,0.43333333333333324,0.2666666666666666,0.43333333333333324,True,0.1,True,SUPPORTED,
+H3b-deprioritized,faulted_honest_deprioritized_rounds,a_lt_b,a_lt_b,a_lt_b,2.999970000299997e-05,0.05,True,-30.5,-32.0,-17.0,True,1.0,True,SUPPORTED,

@@ -1,0 +1,57 @@
+{
+  "schema": "transferctl-session-public-fixtures-v1",
+  "fixtures": [
+    {
+      "id": "normal",
+      "source_run": "r4-linux-after-128-attempt-01/multi-ledger-3598780149/normal-128",
+      "source_package": "approved fix4b 3d58e13078163f2ffc94390bf1b03c2fe3cb872a206ef31919c68a449ca12753",
+      "events_sha256": "fd723a3e2ab033a0dc4bf65809f8bfd0840ba73abe19ec70b232a5329d14d3a7",
+      "events_bytes": 2859647,
+      "events_lines": 788,
+      "gzip_sha256": "0e4bb37adf868155ad24781a11af53f82c4f87202fa2c2a8615265b29e439f1f",
+      "manifest_sha256": "6710a887d050ff66fc239d9eebd3bc65eb0a759a5a7c0bc81e6386fe67679737",
+      "original_hash_chain_preserved": true,
+      "private_files_copied": false,
+      "purpose": "unmodified real local three-lane encrypted-v3 merkle-root integration output; MAC not reverified without optional operator secret"
+    },
+    {
+      "id": "blackhole",
+      "source_run": "r4-linux-after-blackhole-128-attempt-01/multi-ledger-4069271743/blackhole-128",
+      "source_package": "approved fix4b 3d58e13078163f2ffc94390bf1b03c2fe3cb872a206ef31919c68a449ca12753",
+      "events_sha256": "61206d3b981e5db66129fddbf86353a315cea6fcd02588d79096ed09895ca852",
+      "events_bytes": 1834210,
+      "events_lines": 530,
+      "gzip_sha256": "606ecbad1eb02d7f1ab7fcb36157c4b35169f3035c989942a440580166a39537",
+      "manifest_sha256": "d60e7362cd544df2f017d8b8d7120baa8a6b184b53881c1d6ee5a8a92c0bf7df",
+      "original_hash_chain_preserved": true,
+      "private_files_copied": false,
+      "purpose": "unmodified real local three-lane encrypted-v3 merkle-root integration output; MAC not reverified without optional operator secret"
+    },
+    {
+      "id": "before84",
+      "source_run": "r4-linux-before-128-attempt-01/multi-ledger-3340731738/normal-128",
+      "source_package": "approved fix4b 3d58e13078163f2ffc94390bf1b03c2fe3cb872a206ef31919c68a449ca12753",
+      "events_sha256": "9688af892f527889dbcdb782c8b6d61d6b4dfaef4aa9c4a765d9396bb6b2aa62",
+      "events_bytes": 4815225,
+      "events_lines": 1328,
+      "gzip_sha256": "479e09a525450fc15a902fba9c31ada5d56ce564eb127d9c4e98e8a33d38518a",
+      "manifest_sha256": "7e6824f27255ae71b3333c2809828336e9f1ca4edb3c8203bd3a28a071d1bb07",
+      "original_hash_chain_preserved": true,
+      "private_files_copied": false,
+      "purpose": "unmodified real local three-lane encrypted-v3 merkle-root integration output; MAC not reverified without optional operator secret"
+    },
+    {
+      "id": "malicious",
+      "source_run": "transferctl-session-20261019/malicious-public",
+      "source_package": "fresh genuine local WSL v3 key-envelope merkle-root 128-chunk three-lane malicious-agent integration run",
+      "events_sha256": "7f66ca324e7aaf63a3c94321cc99d2dd4cb79b87131cbcd4512256c552b67804",
+      "events_bytes": 3067899,
+      "events_lines": 1292,
+      "gzip_sha256": "deee293f7d0c1a273a80baef117b2f542e24c4a5a0e2463a1fd9782467acf9df",
+      "manifest_sha256": "03e9c0d9c3ccafbcfd575cdb5e5b4250a75f31842e804baab7ce093c8e4cbf99",
+      "original_hash_chain_preserved": true,
+      "private_files_copied": false,
+      "purpose": "unaltered real local run; a4 quarantined after three authenticated hash_mismatch receipts, all three lanes verified"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "policy_version": "dual-trust-predictive-v1",
+  "enable_predictive_scheduling": true,
+  "prediction_alpha": 0.25,
+  "prediction_trend_alpha": 0.35,
+  "prediction_weight": 0.30,
+  "prediction_minimum_observations": 4,
+  "prediction_latency_scale_ms": 1000,
+  "prediction_recovery_per_success": 0.08
+}

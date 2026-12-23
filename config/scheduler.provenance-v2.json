@@ -1,0 +1,8 @@
+{
+  "policy_version": "dual-trust-v5-provenance2",
+  "require_provenance": true,
+  "evidence_destination": "receiver-cp2",
+  "enable_authenticated_repeat_gate": true,
+  "authenticated_repeat_min_failures": 3,
+  "authenticated_repeat_min_severity": 0.6666666666666666
+}

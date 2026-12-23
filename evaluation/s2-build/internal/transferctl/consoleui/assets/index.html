@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light">
+  <title>Transfer / 传输任务控制台</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <div id="login-view" class="login-view">
+    <div class="login-brand"><span class="brand-mark" aria-hidden="true">↗</span><span>TRANSFER<span class="brand-sub">LOCAL CONSOLE</span></span></div>
+    <main class="login-card">
+      <span class="eyebrow">PRIVATE WORKSPACE</span>
+      <h1>让每一次传输<br>都有迹可循。</h1>
+      <p class="login-description">连接本地控制台，查看已验证进度，管理传输任务。</p>
+      <form id="login-form" method="post" action="/api/session">
+        <label for="console-token">控制台访问令牌</label>
+        <input id="console-token" name="token" type="password" autocomplete="off" spellcheck="false" required placeholder="粘贴独立的 console token">
+        <button id="login-button" class="button primary login-button" type="submit">进入控制台 <span aria-hidden="true">↗</span></button>
+      </form>
+      <p id="login-message" class="login-message" role="status">正在检查本地会话…</p>
+      <div class="login-footnote"><span aria-hidden="true">◈</span> 令牌只用于访问此控制台，不是传输密钥。</div>
+    </main>
+    <p class="login-bottom">本地运行 · 不依赖外部服务</p>
+  </div>
+
+  <div id="app-view" class="app-shell" hidden>
+    <aside class="sidebar">
+      <a class="brand" href="#overview" aria-label="Transfer 控制台概览"><span class="brand-mark" aria-hidden="true">↗</span><span>TRANSFER<span class="brand-sub">OPERATIONS CONSOLE</span></span></a>
+      <div class="workspace-label"><span class="workspace-dot"></span> 本地工作空间 <span class="local-tag">LOCAL</span></div>
+      <nav aria-label="控制台导航">
+        <a class="nav-link active" href="#overview" data-section="overview"><span aria-hidden="true">◫</span> 任务概览</a>
+        <a class="nav-link" href="#files" data-section="files"><span aria-hidden="true">▤</span> 文件任务 <span id="nav-file-count" class="nav-count">—</span></a>
+        <a class="nav-link" href="#agents" data-section="agents"><span aria-hidden="true">⌘</span> Agent 状态</a>
+        <a class="nav-link" href="#events" data-section="events"><span aria-hidden="true">◷</span> 事件时间线</a>
+        <a class="nav-link" href="#decisions" data-section="decisions"><span aria-hidden="true">≡</span> 实际调度</a>
+        <a class="nav-link" href="#network" data-section="network"><span aria-hidden="true">↗</span> 窗口反馈</a>
+        <a class="nav-link" href="#preflight" data-section="preflight"><span aria-hidden="true">✓</span> 传输预检</a>
+        <a class="nav-link" href="#comparisons" data-section="comparisons"><span aria-hidden="true">⇄</span> 对照实验</a>
+        <a class="nav-link" href="#history" data-section="history"><span aria-hidden="true">↶</span> 版本回滚</a>
+        <a class="nav-link" href="#replay" data-section="replay"><span aria-hidden="true">↺</span> 实验回放</a>
+      </nav>
+      <div class="sidebar-bottom"><span class="live-dot" aria-hidden="true"></span><span>仅本机访问<small>已验证进度 · 可恢复控制</small></span></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="breadcrumb">工作空间 <span>/</span> <strong>传输任务</strong></div>
+        <div class="topbar-right"><span id="connection-pill" class="connection-pill"><span class="live-dot"></span><span id="connection-label">正在连接</span></span><button id="refresh-button" class="icon-button" type="button" title="刷新状态" aria-label="刷新状态">↻</button></div>
+      </header>
+
+      <section id="overview" class="overview-section">
+        <div class="page-heading"><div><span class="eyebrow">TRANSFER OPERATIONS</span><h1>传输任务控制台<span class="heading-dot">.</span></h1><p>查看每一份文件的真实进度，让任务按你的节奏运行。</p></div><button id="copy-button" class="button secondary" type="button"><span aria-hidden="true">▧</span> 复制状态摘要</button></div>
+        <div id="connection-warning" class="notice warning" hidden role="status"></div>
+        <div id="action-feedback" class="notice" hidden role="status" aria-live="polite"></div>
+
+        <div class="batch-card">
+          <div class="batch-main">
+            <div class="batch-title-line"><span class="section-kicker">当前批次</span><span id="batch-state" class="state-badge">等待状态</span></div>
+            <div class="batch-identity"><h2 id="batch-id">—</h2><span id="batch-generation" class="generation-label"></span></div>
+            <div class="big-progress"><span id="batch-percent">—</span><span class="percent-sign">%</span><span id="batch-verified" class="verified-label"></span></div>
+            <progress id="batch-progress" max="100" value="0" aria-label="批次已验证进度"></progress>
+            <div class="progress-caption"><span id="batch-byte-label">等待已验证进度</span><span id="batch-file-label">—</span></div>
+          </div>
+          <div class="batch-controls">
+            <div class="control-heading"><span class="control-icon" aria-hidden="true">↗</span><h3>任务控制</h3></div>
+            <p id="batch-state-description">正在读取任务状态。</p>
+            <div class="batch-action-buttons"><button id="batch-pause" class="button secondary" type="button" data-action="pause"><span aria-hidden="true">Ⅱ</span> 暂停全部</button><button id="batch-resume" class="button primary" type="button" data-action="resume"><span aria-hidden="true">▷</span> 恢复全部</button><button id="batch-cancel" class="button danger-quiet" type="button" data-action="cancel">取消批次</button></div>
+            <div class="inflight-note"><span class="small-dot"></span><span id="batch-inflight">等待在途状态</span></div>
+          </div>
+        </div>
+
+        <div class="metric-grid">
+          <div class="metric-card"><span class="metric-icon violet" aria-hidden="true">↗</span><span class="metric-label">已验证吞吐</span><strong id="metric-speed">—</strong><small>Mbit/s · 根据已验证内容计算</small></div>
+          <div class="metric-card"><span class="metric-icon green" aria-hidden="true">✓</span><span class="metric-label">已完成文件</span><strong id="metric-completed">—</strong><small id="metric-completed-note">等待批次状态</small></div>
+          <div class="metric-card"><span class="metric-icon amber" aria-hidden="true">↻</span><span class="metric-label">累计重试</span><strong id="metric-retries">—</strong><small>保留原任务与尝试记录</small></div>
+          <div class="metric-card"><span class="metric-icon blue" aria-hidden="true">⌘</span><span class="metric-label">已注册 Agent</span><strong id="metric-agents">—</strong><small id="metric-agents-note">等待心跳状态</small></div>
+        </div>
+      </section>
+
+      <section id="files" class="panel files-panel">
+        <div class="panel-heading"><div><h2>文件任务 <span id="file-total" class="count-badge">—</span></h2><p>完成状态以文件校验及发布结果为准。</p></div><label class="search-box"><span aria-hidden="true">⌕</span><input id="file-search" type="search" placeholder="搜索文件名称" aria-label="搜索文件名称"></label></div>
+        <div class="file-filters" role="group" aria-label="文件状态筛选"><button class="filter-button active" type="button" data-filter="all">全部 <span id="count-all">0</span></button><button class="filter-button" type="button" data-filter="active">进行中 <span id="count-active">0</span></button><button class="filter-button" type="button" data-filter="completed">已完成 <span id="count-completed">0</span></button><button class="filter-button" type="button" data-filter="attention">需关注 <span id="count-attention">0</span></button></div>
+        <div class="table-wrap"><table class="file-table"><thead><tr><th>文件 / 已验证进度</th><th>状态</th><th>吞吐</th><th>重试 / 原因</th><th class="actions-heading">操作</th></tr></thead><tbody id="file-list"></tbody></table></div>
+        <div id="file-empty" class="empty-state" hidden><span class="empty-icon" aria-hidden="true">▤</span><strong>没有匹配的文件</strong><p>调整筛选条件或等待任务载入。</p></div>
+        <div class="panel-footer"><span id="file-visible-label">等待文件列表</span><span class="muted">暂停会先等待在途工作结束</span></div>
+      </section>
+
+      <section id="decisions" class="panel extension-panel">
+        <div class="panel-heading"><div><h2>实际调度决策</h2><p>按发布与抑制事件记录当时的排名、隔离和窗口约束。</p></div><span id="decision-total" class="mini-label">0 RECORDS</span></div>
+        <p id="decision-note" class="extension-note">没有可验证的决策记录时显示未知。保留最近 200 条；重复等待合并为每文件每原因 5 秒一次。</p>
+        <div class="decision-layout"><div id="decision-list" class="decision-list"></div><div id="decision-detail" class="decision-detail"></div></div>
+        <div class="extension-tools"><label for="decision-agent">Agent 指标历史</label><select id="decision-agent"><option value="">选择 Agent</option></select></div>
+        <div id="decision-history" class="table-wrap extension-table"></div>
+      </section>
+
+      <section id="replay" class="panel extension-panel">
+        <div class="panel-heading"><div><h2>实验回放</h2><p>按认证日志序号浏览一次传输，复用实际调度决策</p></div><button id="replay-refresh" class="button secondary" type="button" disabled>刷新实验</button></div>
+        <p id="replay-state" class="extension-note" role="status">未配置回放目录。通过 CLI 指定已有实验；页面不启动实验。</p>
+        <div class="extension-tools"><label>实验<select id="replay-run"><option value="">选择已保存实验</option></select></label><label>任务<select id="replay-task"><option value="">全部任务</option></select></label><label>事件<select id="replay-kind"><option value="">全部事件</option><option value="allocation">块分配 / 重试发布</option><option value="verified">验证成功</option><option value="rejection">认证拒绝</option><option value="unsuccessful">明确未形成验证转换</option><option value="timeout">租约超时</option><option value="resume">恢复观测</option><option value="decision">调度抑制</option><option value="lifecycle">生命周期</option></select></label></div>
+        <div class="extension-tools"><button id="replay-prev" class="button secondary" type="button" disabled>上一页</button><button id="replay-play" class="button secondary" type="button" disabled>播放本页</button><button id="replay-next" class="button secondary" type="button" disabled>下一页</button><label class="replay-position-label">事件位置<input id="replay-position" type="range" min="0" max="0" value="0" disabled></label><span id="replay-position-note"></span></div>
+        <div id="replay-facts" class="extension-body"></div>
+        <div id="replay-diagnosis" class="extension-body" aria-live="polite"></div>
+        <div class="decision-layout replay-layout"><div id="replay-list" class="decision-list" aria-label="实验事件时间线"></div><div id="replay-detail" class="decision-detail" aria-live="polite"></div></div>
+        <p class="extension-note">验证范围：Coordinator 认证观测与历史签名时间；当前撤销仍拒绝。日志前缀不能证明完整存档。未知原因、没有块身份的恢复和缺少独立终态凭据保持未知；日志序号决定顺序，时间戳可能回退。播放仅改变页面位置。</p>
+      </section>
+
+      <section id="network" class="panel extension-panel">
+        <div class="panel-heading"><div><h2>自适应窗口与实测反馈</h2><p>窗口受认证容量和 CLI 上限约束；配置在运行期间保持固定。</p></div><span class="mini-label">MEASURED OPERATIONS</span></div>
+        <div id="network-state" class="extension-note">正在检查配置。</div><div id="network-details" class="extension-body"></div>
+      </section>
+
+      <section id="preflight" class="panel extension-panel">
+        <div class="panel-heading"><div><h2>传输预检</h2><p>检查角色访问、空间、身份与实际路由；未知项不能算通过。</p></div><button id="preflight-run" class="button secondary" type="button" disabled>运行预检</button></div>
+        <p id="preflight-state" class="extension-note">正在检查配置。</p><div id="preflight-results" class="extension-body"></div>
+      </section>
+
+      <section id="comparisons" class="panel extension-panel">
+        <div class="panel-heading"><div><h2>本地短程对照实验</h2><p>固定并发、安全网络自适应、真实轮转，共用同一安全门槛与输入。</p></div><span class="mini-label">LOCAL PROCESS EXPERIMENT</span></div>
+        <form id="comparison-form" class="extension-tools"><label>场景<select id="comparison-scenario"><option value="normal">正常</option><option value="slow-honest">诚实慢节点</option><option value="malicious">恶意节点</option></select></label><label>种子<input id="comparison-seed" type="number" min="1" max="9007199254740988" value="24018566" required></label><label>重复次数<input id="comparison-repetitions" type="number" min="1" max="3" value="1" required></label><button id="comparison-start" class="button primary" type="submit" disabled>启动真实实验</button></form>
+        <p id="comparison-state" class="extension-note">正在检查配置。短程功能验证不代表性能优势；原 128 块运行的期限观察仍未解决。</p><div id="comparison-list" class="extension-body"></div>
+      </section>
+
+      <section id="history" class="panel extension-panel">
+        <div class="panel-heading"><div><h2>Receiver 文件版本与回滚</h2><p>查看已提交版本；回滚生成新版本，并核对当前代际与哈希。</p></div><span class="mini-label">RECEIVER HISTORY</span></div>
+        <div class="extension-tools"><label for="history-task">文件</label><select id="history-task"><option value="">选择文件</option></select><button id="history-load" class="button secondary" type="button" disabled>加载版本</button></div>
+        <p id="history-state" class="extension-note">需要独立 Receiver 管理凭证。正在检查配置。</p><div id="history-list" class="table-wrap extension-table"></div>
+      </section>
+
+      <div class="lower-grid">
+        <section id="agents" class="panel agents-panel"><div class="panel-heading"><div><h2>Agent 状态 <span id="agent-total" class="count-badge">—</span></h2><p>容量、可靠性与真实调度状态。</p></div><span class="mini-label">LIVE HEARTBEAT</span></div><div id="agent-list" class="agent-list"></div><div id="agent-empty" class="empty-state" hidden><span class="empty-icon" aria-hidden="true">⌘</span><strong>暂无 Agent 心跳</strong><p>Agent 注册后会出现在这里。</p></div></section>
+        <section id="events" class="panel events-panel"><div class="panel-heading"><div><h2>事件时间线</h2><p>失败原因、重试与控制结果保留可见。</p></div><span id="event-total" class="mini-label"></span></div><div class="event-tools"><label class="search-box"><span aria-hidden="true">⌕</span><input id="event-search" type="search" placeholder="搜索事件或原因" aria-label="搜索事件或原因"></label><button id="clear-event-filter" class="text-button" type="button" hidden>清除文件筛选</button></div><div id="event-list" class="event-list"></div><div id="event-empty" class="empty-state" hidden><span class="empty-icon" aria-hidden="true">◷</span><strong>暂无匹配事件</strong><p>事件会随实际任务运行持续更新。</p></div><button id="more-events" class="more-events" type="button" hidden>显示更多事件</button></section>
+      </div>
+      <footer class="main-footer"><span><span class="small-dot"></span> 本地控制台 · 状态每 2 秒刷新</span><span id="last-updated">等待首次更新</span></footer>
+    </main>
+  </div>
+
+  <dialog id="cancel-dialog" class="cancel-dialog"><form method="dialog"><span class="dialog-icon" aria-hidden="true">■</span><h2 id="cancel-title">取消传输任务？</h2><p id="cancel-description">停止接收新工作，并等待在途工作结束。已验证进度会保留，可稍后恢复。</p><div class="dialog-actions"><button class="button secondary" value="back">返回</button><button id="confirm-cancel" class="button danger" value="confirm">确认取消</button></div></form></dialog>
+  <dialog id="rollback-dialog" class="cancel-dialog"><form method="dialog"><h2>恢复选定文件版本？</h2><p id="rollback-description">回滚会保存当前版本，并创建新的当前版本；活跃写入或代际变化会拒绝该操作。</p><div class="dialog-actions"><button class="button secondary" value="back">返回</button><button class="button danger" value="confirm">确认回滚</button></div></form></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

@@ -1,0 +1,1596 @@
+{
+  "overall": "STATIC_SOURCE_CHECKS_PASS_RUNTIME_UNEXECUTED",
+  "utc": "2026-10-09T02:19:46.1569058Z",
+  "scope": "B_FIX1_FIX2_APPROVED_SOURCE_REPAIR_AND_STATIC_REVIEW",
+  "check_count": 240,
+  "fail_count": 0,
+  "not_executed_count": 0,
+  "member_count": 10,
+  "checks": [
+    {
+      "name": "member-dc_support.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact reviewed B/dependency member exists."
+    },
+    {
+      "name": "encoding-dc_support.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "New sources UTF8/no BOM/LF/no NUL; pinned A report line endings preserved."
+    },
+    {
+      "name": "lexical-delimiters-dc_support.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "PowerShell lexical quote/delimiter scan only; Python syntax NOT_EXECUTED."
+    },
+    {
+      "name": "no-tab-indent-dc_support.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Space indentation; not a grammar check."
+    },
+    {
+      "name": "member-bound_exec.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact reviewed B/dependency member exists."
+    },
+    {
+      "name": "encoding-bound_exec.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "New sources UTF8/no BOM/LF/no NUL; pinned A report line endings preserved."
+    },
+    {
+      "name": "lexical-delimiters-bound_exec.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "PowerShell lexical quote/delimiter scan only; Python syntax NOT_EXECUTED."
+    },
+    {
+      "name": "no-tab-indent-bound_exec.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Space indentation; not a grammar check."
+    },
+    {
+      "name": "member-dc_single.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact reviewed B/dependency member exists."
+    },
+    {
+      "name": "encoding-dc_single.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "New sources UTF8/no BOM/LF/no NUL; pinned A report line endings preserved."
+    },
+    {
+      "name": "lexical-delimiters-dc_single.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "PowerShell lexical quote/delimiter scan only; Python syntax NOT_EXECUTED."
+    },
+    {
+      "name": "no-tab-indent-dc_single.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Space indentation; not a grammar check."
+    },
+    {
+      "name": "member-sg_reconcile.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact reviewed B/dependency member exists."
+    },
+    {
+      "name": "encoding-sg_reconcile.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "New sources UTF8/no BOM/LF/no NUL; pinned A report line endings preserved."
+    },
+    {
+      "name": "lexical-delimiters-sg_reconcile.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "PowerShell lexical quote/delimiter scan only; Python syntax NOT_EXECUTED."
+    },
+    {
+      "name": "no-tab-indent-sg_reconcile.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Space indentation; not a grammar check."
+    },
+    {
+      "name": "member-B-README.md",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact reviewed B/dependency member exists."
+    },
+    {
+      "name": "encoding-B-README.md",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "New sources UTF8/no BOM/LF/no NUL; pinned A report line endings preserved."
+    },
+    {
+      "name": "member-B-CROSSWALK.md",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact reviewed B/dependency member exists."
+    },
+    {
+      "name": "encoding-B-CROSSWALK.md",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "New sources UTF8/no BOM/LF/no NUL; pinned A report line endings preserved."
+    },
+    {
+      "name": "member-check-B.ps1",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact reviewed B/dependency member exists."
+    },
+    {
+      "name": "encoding-check-B.ps1",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "New sources UTF8/no BOM/LF/no NUL; pinned A report line endings preserved."
+    },
+    {
+      "name": "member-jetstream-create-wire.json",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact reviewed B/dependency member exists."
+    },
+    {
+      "name": "encoding-jetstream-create-wire.json",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "New sources UTF8/no BOM/LF/no NUL; pinned A report line endings preserved."
+    },
+    {
+      "name": "member-A-SHA256SUMS",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact reviewed B/dependency member exists."
+    },
+    {
+      "name": "encoding-A-SHA256SUMS",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "New sources UTF8/no BOM/LF/no NUL; pinned A report line endings preserved."
+    },
+    {
+      "name": "member-A-static-review.json",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact reviewed B/dependency member exists."
+    },
+    {
+      "name": "encoding-A-static-review.json",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "New sources UTF8/no BOM/LF/no NUL; pinned A report line endings preserved."
+    },
+    {
+      "name": "exact-A-manifest",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Authorized fix2 A dependency manifest; same seven-member set."
+    },
+    {
+      "name": "exact-A-report",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Historical pre-fix 57-check report retained; current A57 source receipt is separate."
+    },
+    {
+      "name": "A-manifest-format-0",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Canonical SHA/member, no path traversal."
+    },
+    {
+      "name": "A-member-hash-common.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Read-only dependency hash verification."
+    },
+    {
+      "name": "A-manifest-format-1",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Canonical SHA/member, no path traversal."
+    },
+    {
+      "name": "A-member-hash-fixture64.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Read-only dependency hash verification."
+    },
+    {
+      "name": "A-manifest-format-2",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Canonical SHA/member, no path traversal."
+    },
+    {
+      "name": "A-member-hash-sg_batch.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Read-only dependency hash verification."
+    },
+    {
+      "name": "A-manifest-format-3",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Canonical SHA/member, no path traversal."
+    },
+    {
+      "name": "A-member-hash-profile.TBD.json",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Read-only dependency hash verification."
+    },
+    {
+      "name": "A-manifest-format-4",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Canonical SHA/member, no path traversal."
+    },
+    {
+      "name": "A-member-hash-A-README.md",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Read-only dependency hash verification."
+    },
+    {
+      "name": "A-manifest-format-5",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Canonical SHA/member, no path traversal."
+    },
+    {
+      "name": "A-member-hash-A-CROSSWALK.md",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Read-only dependency hash verification."
+    },
+    {
+      "name": "A-manifest-format-6",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Canonical SHA/member, no path traversal."
+    },
+    {
+      "name": "A-member-hash-check-A.ps1",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Read-only dependency hash verification."
+    },
+    {
+      "name": "A-manifest-seven",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "A member set intact."
+    },
+    {
+      "name": "protected-A-core-profile.TBD.json",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Fixed identity: fixture/profile unchanged; common only authorized fix2 timeout/readonly-runner changes."
+    },
+    {
+      "name": "protected-A-core-common.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Fixed identity: fixture/profile unchanged; common only authorized fix2 timeout/readonly-runner changes."
+    },
+    {
+      "name": "protected-A-core-fixture64.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Fixed identity: fixture/profile unchanged; common only authorized fix2 timeout/readonly-runner changes."
+    },
+    {
+      "name": "prior-smoke-manifest-unchanged",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Prior smoke delivery untouched."
+    },
+    {
+      "name": "prior-smoke-checker-unchanged",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Not executed/revised."
+    },
+    {
+      "name": "prior-smoke-report-unchanged",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Existing evidence preserved."
+    },
+    {
+      "name": "design-source-SHA",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Actual revised stage1 source, supersedes d231."
+    },
+    {
+      "name": "review-status-labels",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Reported actual DC/reviewer tests distinguished from local static checks."
+    },
+    {
+      "name": "runtime-manifest-pinning",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "A revision and exact B member set required before future operation."
+    },
+    {
+      "name": "exact-23-keys",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Pinned make_stage0_runs.sh:218-219; exact producer key order/set."
+    },
+    {
+      "name": "metadata-types",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Integer/bool/null/object/path-string contract."
+    },
+    {
+      "name": "no-extra-metadata-fields",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Extra provenance lives outside run.json."
+    },
+    {
+      "name": "formal-plan-validator",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "10x20, paired seed, raw config SHA, one selected row."
+    },
+    {
+      "name": "condition-matrix",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Only ten reviewed condition tuples."
+    },
+    {
+      "name": "plan-order",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Full digest sort plus canonical UTF8 tie-break; no generator."
+    },
+    {
+      "name": "pilot-external-six",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "C03/C08 seeds99000001..6, never formal plan."
+    },
+    {
+      "name": "four-agent-truth",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Frozen scenario populations and truth."
+    },
+    {
+      "name": "fault-D1-anchor",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Absolute fault window before first Agent process/unit launch."
+    },
+    {
+      "name": "agent-seed-workers-no-slow",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Unmodified slow default; task-cycle on/off."
+    },
+    {
+      "name": "live-coordinator-overrides",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Actual frozen experiment settings, not CLI defaults."
+    },
+    {
+      "name": "frozen-effective-attempts",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Stage5:65,1280,1590; Go default3 is not formal setting."
+    },
+    {
+      "name": "frozen-prepare-before-NATS",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Source ordering and explicit override evidence."
+    },
+    {
+      "name": "frozen-agent-readiness",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Native log names/CLI verified from frozen export."
+    },
+    {
+      "name": "frozen-receiver-health",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "store.go:486,1431-1433."
+    },
+    {
+      "name": "native-event-tag-timestamp",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Native Go tag used by pinned consumer/crosswalk."
+    },
+    {
+      "name": "native-event-tag-type",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Native Go tag used by pinned consumer/crosswalk."
+    },
+    {
+      "name": "native-event-tag-assignment_id",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Native Go tag used by pinned consumer/crosswalk."
+    },
+    {
+      "name": "native-event-tag-ground_truth",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Native Go tag used by pinned consumer/crosswalk."
+    },
+    {
+      "name": "native-event-tag-chunk_index",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Native Go tag used by pinned consumer/crosswalk."
+    },
+    {
+      "name": "native-event-tag-attempt",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Native Go tag used by pinned consumer/crosswalk."
+    },
+    {
+      "name": "native-event-tag-agent_id",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Native Go tag used by pinned consumer/crosswalk."
+    },
+    {
+      "name": "native-event-tag-status",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Native Go tag used by pinned consumer/crosswalk."
+    },
+    {
+      "name": "native-event-tag-reason",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Native Go tag used by pinned consumer/crosswalk."
+    },
+    {
+      "name": "native-event-tag-metrics",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Native Go tag used by pinned consumer/crosswalk."
+    },
+    {
+      "name": "frozen-config-config/scheduler.example.json",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Raw frozen bytes unchanged; not runtime config digest."
+    },
+    {
+      "name": "frozen-config-config/scheduler.repeat3-candidate.json",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Raw frozen bytes unchanged; not runtime config digest."
+    },
+    {
+      "name": "frozen-config-config/ablation.fixed-threshold.json",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Raw frozen bytes unchanged; not runtime config digest."
+    },
+    {
+      "name": "frozen-config-config/ablation.no-shared-network-awareness.json",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Raw frozen bytes unchanged; not runtime config digest."
+    },
+    {
+      "name": "fixture-expectation",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Expected reviewer-reported SHA plus byte/sample receipts; not claimed local fixture execution."
+    },
+    {
+      "name": "four-Go-SHAs",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Future launcher rechecks all4 user-verified bundle images."
+    },
+    {
+      "name": "NATS-SHA-build-info",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact approved NATS/build metadata; failclosed, no bundle mutation."
+    },
+    {
+      "name": "NATS-version-before-launch",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Raw preserved; parsed version exactv2.14.2; SHA recheck."
+    },
+    {
+      "name": "loopback-services",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "No public NATS/Receiver."
+    },
+    {
+      "name": "stream-no-task-observer",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "API-only private reply interest; frozen fields now come from the pinned wire, not a replacement config."
+    },
+    {
+      "name": "route-source-health-probe",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Route source and public HTTP probes; no network mutation."
+    },
+    {
+      "name": "resource-before-exec",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Bounded verified resource barrier; exact same process."
+    },
+    {
+      "name": "owned-slice-bounds",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Independent maximum lifetime and unit/slice caps."
+    },
+    {
+      "name": "gate-not-fixed-wait",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Readiness/identity predicates plus deadlines."
+    },
+    {
+      "name": "CPU-OOM-clock-evidence",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Live observation and separate own/slice deltas."
+    },
+    {
+      "name": "DUT-fail-preserved",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Natural DUT FAIL is not discarded; only verified live budget normalized124."
+    },
+    {
+      "name": "late-redelivery-native-fields",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Pinned classifier intersection; no invented fields."
+    },
+    {
+      "name": "counter-failure-still-stop",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Separate counter and stop try blocks."
+    },
+    {
+      "name": "finalizer-identity-pause",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "No guessed/unregistered cleanup; raw sealed outcome can be outer-invalidated."
+    },
+    {
+      "name": "batch-stop-gate",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Any INCOMPLETE stops further rows in same SG batch."
+    },
+    {
+      "name": "retry-new-id-provisional",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "New evidence, same row seed/config; no valid duplicate."
+    },
+    {
+      "name": "raw-evidence-immutable",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Reconciler never writes native/raw run metadata."
+    },
+    {
+      "name": "SG-complete-integrity",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "No absence-to-healthy inference."
+    },
+    {
+      "name": "SG-clock-quarantine",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Manual SHA-bound covered uncertainty; unknown/clock fault stays pending."
+    },
+    {
+      "name": "inclusive-conservative-interval",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Last healthy through teardown; inclusive expanded overlap."
+    },
+    {
+      "name": "outer-invalidation-export-stop",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Raw PASS/FAIL cannot bypass outer invalidation; batch blocked."
+    },
+    {
+      "name": "formal-eligibility-pilot-exclusion",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Pilot never eligible for formal analysis."
+    },
+    {
+      "name": "pilot-budget-proposal-only",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Six mapped verified PASS pilots; proposal only, no profile write."
+    },
+    {
+      "name": "no-execution-loop-or-host-config",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Source-only B has no SSH/compilation/firewall/netem/multi-row execution commands."
+    },
+    {
+      "name": "native-crosswalk-completeness",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Native and outer format references and limits explicit."
+    },
+    {
+      "name": "profile-still-unrunnable",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "All runtime decision inputs remainTBD."
+    },
+    {
+      "name": "reviewed-wire-manifest-entry",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Full SHA taken from old reviewed SHA256SUMS; no abbreviated/guessed hash."
+    },
+    {
+      "name": "reviewed-wire-source-SHA",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Old reference wire unchanged."
+    },
+    {
+      "name": "B-wire-SHA",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "B raw wire and runtime pin have the exact reviewed identity."
+    },
+    {
+      "name": "B-wire-byte-identity",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Copied by bytes; no pretty-printing, newline conversion or reserialization."
+    },
+    {
+      "name": "reviewed-JS-validator-SHA",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy WIRE/EFFECTIVE/validate/INFO contract is pinned and never executed."
+    },
+    {
+      "name": "reviewed-JS-checklist-SHA",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Frozen nats.go v1.52.0 serialization crosswalk unchanged."
+    },
+    {
+      "name": "frozen-wire-complete-key-set",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "All17 frozen CREATE fields, ordered as the reviewed wire; no inserted/omitted fields."
+    },
+    {
+      "name": "stream-wire-name",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy WIRE name=\"SECURE_TRANSFER\"; exact frozen JSON value/type/order."
+    },
+    {
+      "name": "stream-wire-subjects",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy WIRE subjects=[\"transfer.task\",\"transfer.task.*\",\"transfer.result\",\"transfer.dlq\"]; exact frozen JSON value/type/order."
+    },
+    {
+      "name": "stream-wire-retention",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy WIRE retention=\"limits\"; exact frozen JSON value/type/order."
+    },
+    {
+      "name": "stream-wire-max_consumers",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy WIRE max_consumers=0; exact frozen JSON value/type/order."
+    },
+    {
+      "name": "stream-wire-max_msgs",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy WIRE max_msgs=0; exact frozen JSON value/type/order."
+    },
+    {
+      "name": "stream-wire-max_bytes",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy WIRE max_bytes=0; exact frozen JSON value/type/order."
+    },
+    {
+      "name": "stream-wire-discard",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy WIRE discard=\"old\"; exact frozen JSON value/type/order."
+    },
+    {
+      "name": "stream-wire-max_age",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy WIRE max_age=86400000000000; exact frozen JSON value/type/order."
+    },
+    {
+      "name": "stream-wire-max_msgs_per_subject",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy WIRE max_msgs_per_subject=0; exact frozen JSON value/type/order."
+    },
+    {
+      "name": "stream-wire-storage",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy WIRE storage=\"file\"; exact frozen JSON value/type/order."
+    },
+    {
+      "name": "stream-wire-num_replicas",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy WIRE num_replicas=0; exact frozen JSON value/type/order."
+    },
+    {
+      "name": "stream-wire-duplicate_window",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy WIRE duplicate_window=600000000000; exact frozen JSON value/type/order."
+    },
+    {
+      "name": "stream-wire-compression",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy WIRE compression=\"none\"; exact frozen JSON value/type/order."
+    },
+    {
+      "name": "stream-wire-allow_direct",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy WIRE allow_direct=false; exact frozen JSON value/type/order."
+    },
+    {
+      "name": "stream-wire-mirror_direct",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy WIRE mirror_direct=false; exact frozen JSON value/type/order."
+    },
+    {
+      "name": "stream-wire-consumer_limits",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy WIRE consumer_limits={}; exact frozen JSON value/type/order."
+    },
+    {
+      "name": "stream-wire-allow_msg_ttl",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy WIRE allow_msg_ttl=false; exact frozen JSON value/type/order."
+    },
+    {
+      "name": "legacy-EFFECTIVE-transform-complete",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Identical complete legacy normalization: four -1 limits, replicas1 and max_msg_size-1; all other wire fields inherited."
+    },
+    {
+      "name": "legacy-EFFECTIVE-full-loop",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Every legacy EFFECTIVE field and its value type is checked; no subset loop."
+    },
+    {
+      "name": "stream-effective-name",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "jetstream-stdlib.py:21,137-140 EFFECTIVE name=\"SECURE_TRANSFER\"; CREATE and INFO use the same full validator; crosswalk row present."
+    },
+    {
+      "name": "stream-effective-subjects",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "jetstream-stdlib.py:21,137-140 EFFECTIVE subjects=[\"transfer.task\",\"transfer.task.*\",\"transfer.result\",\"transfer.dlq\"]; CREATE and INFO use the same full validator; crosswalk row present."
+    },
+    {
+      "name": "stream-effective-retention",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "jetstream-stdlib.py:21,137-140 EFFECTIVE retention=\"limits\"; CREATE and INFO use the same full validator; crosswalk row present."
+    },
+    {
+      "name": "stream-effective-max_consumers",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "jetstream-stdlib.py:21,137-140 EFFECTIVE max_consumers=-1; CREATE and INFO use the same full validator; crosswalk row present."
+    },
+    {
+      "name": "stream-effective-max_msgs",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "jetstream-stdlib.py:21,137-140 EFFECTIVE max_msgs=-1; CREATE and INFO use the same full validator; crosswalk row present."
+    },
+    {
+      "name": "stream-effective-max_bytes",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "jetstream-stdlib.py:21,137-140 EFFECTIVE max_bytes=-1; CREATE and INFO use the same full validator; crosswalk row present."
+    },
+    {
+      "name": "stream-effective-discard",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "jetstream-stdlib.py:21,137-140 EFFECTIVE discard=\"old\"; CREATE and INFO use the same full validator; crosswalk row present."
+    },
+    {
+      "name": "stream-effective-max_age",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "jetstream-stdlib.py:21,137-140 EFFECTIVE max_age=86400000000000; CREATE and INFO use the same full validator; crosswalk row present."
+    },
+    {
+      "name": "stream-effective-max_msgs_per_subject",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "jetstream-stdlib.py:21,137-140 EFFECTIVE max_msgs_per_subject=-1; CREATE and INFO use the same full validator; crosswalk row present."
+    },
+    {
+      "name": "stream-effective-storage",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "jetstream-stdlib.py:21,137-140 EFFECTIVE storage=\"file\"; CREATE and INFO use the same full validator; crosswalk row present."
+    },
+    {
+      "name": "stream-effective-num_replicas",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "jetstream-stdlib.py:21,137-140 EFFECTIVE num_replicas=1; CREATE and INFO use the same full validator; crosswalk row present."
+    },
+    {
+      "name": "stream-effective-duplicate_window",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "jetstream-stdlib.py:21,137-140 EFFECTIVE duplicate_window=600000000000; CREATE and INFO use the same full validator; crosswalk row present."
+    },
+    {
+      "name": "stream-effective-compression",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "jetstream-stdlib.py:21,137-140 EFFECTIVE compression=\"none\"; CREATE and INFO use the same full validator; crosswalk row present."
+    },
+    {
+      "name": "stream-effective-allow_direct",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "jetstream-stdlib.py:21,137-140 EFFECTIVE allow_direct=false; CREATE and INFO use the same full validator; crosswalk row present."
+    },
+    {
+      "name": "stream-effective-mirror_direct",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "jetstream-stdlib.py:21,137-140 EFFECTIVE mirror_direct=false; CREATE and INFO use the same full validator; crosswalk row present."
+    },
+    {
+      "name": "stream-effective-consumer_limits",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "jetstream-stdlib.py:21,137-140 EFFECTIVE consumer_limits={}; CREATE and INFO use the same full validator; crosswalk row present."
+    },
+    {
+      "name": "stream-effective-allow_msg_ttl",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "jetstream-stdlib.py:21,137-140 EFFECTIVE allow_msg_ttl=false; CREATE and INFO use the same full validator; crosswalk row present."
+    },
+    {
+      "name": "stream-effective-max_msg_size",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "jetstream-stdlib.py:21,137-140 EFFECTIVE max_msg_size=-1; CREATE and INFO use the same full validator; crosswalk row present."
+    },
+    {
+      "name": "legacy-forbidden-list-complete",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact10 old validate():141-143 feature keys; no removal/substitution."
+    },
+    {
+      "name": "legacy-relationship-list-complete",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact5 old validate():144-146 relationship keys; no removal/substitution."
+    },
+    {
+      "name": "stream-forbidden-no_ack",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy forbidden feature no_ack: absent/false permitted; enabled/truthy rejected in both configs."
+    },
+    {
+      "name": "stream-forbidden-sealed",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy forbidden feature sealed: absent/false permitted; enabled/truthy rejected in both configs."
+    },
+    {
+      "name": "stream-forbidden-deny_delete",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy forbidden feature deny_delete: absent/false permitted; enabled/truthy rejected in both configs."
+    },
+    {
+      "name": "stream-forbidden-deny_purge",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy forbidden feature deny_purge: absent/false permitted; enabled/truthy rejected in both configs."
+    },
+    {
+      "name": "stream-forbidden-allow_rollup_hdrs",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy forbidden feature allow_rollup_hdrs: absent/false permitted; enabled/truthy rejected in both configs."
+    },
+    {
+      "name": "stream-forbidden-discard_new_per_subject",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy forbidden feature discard_new_per_subject: absent/false permitted; enabled/truthy rejected in both configs."
+    },
+    {
+      "name": "stream-forbidden-allow_atomic",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy forbidden feature allow_atomic: absent/false permitted; enabled/truthy rejected in both configs."
+    },
+    {
+      "name": "stream-forbidden-allow_batched",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy forbidden feature allow_batched: absent/false permitted; enabled/truthy rejected in both configs."
+    },
+    {
+      "name": "stream-forbidden-allow_msg_counter",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy forbidden feature allow_msg_counter: absent/false permitted; enabled/truthy rejected in both configs."
+    },
+    {
+      "name": "stream-forbidden-allow_msg_schedules",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy forbidden feature allow_msg_schedules: absent/false permitted; enabled/truthy rejected in both configs."
+    },
+    {
+      "name": "stream-relationship-mirror",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy forbidden relationship mirror: empty/absent permitted; nonempty/truthy rejected in both configs."
+    },
+    {
+      "name": "stream-relationship-sources",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy forbidden relationship sources: empty/absent permitted; nonempty/truthy rejected in both configs."
+    },
+    {
+      "name": "stream-relationship-placement",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy forbidden relationship placement: empty/absent permitted; nonempty/truthy rejected in both configs."
+    },
+    {
+      "name": "stream-relationship-republish",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy forbidden relationship republish: empty/absent permitted; nonempty/truthy rejected in both configs."
+    },
+    {
+      "name": "stream-relationship-subject_transform",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy forbidden relationship subject_transform: empty/absent permitted; nonempty/truthy rejected in both configs."
+    },
+    {
+      "name": "frozen-CREATE-raw-payload",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "SHA before parse/CREATE; exact frozen raw bytes sent; no hand-written STREAM_CONFIG."
+    },
+    {
+      "name": "CREATE-and-INFO-complete-validation",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Full18+10+5 validator runs on both returned configs; full response and wire identity retained."
+    },
+    {
+      "name": "INFO-version-JetStream-before-CONNECT",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Legacy INFO gate: exact2.14.2 and enabled JetStream before every CONNECT."
+    },
+    {
+      "name": "INFO-reviewed-auth-TLS-gate",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Same old local public-demo auth/TLS restriction before CONNECT."
+    },
+    {
+      "name": "B-runtime-exact-member-set",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Static and runtime exact10-member B set includes the copied wire and unchanged A pins."
+    },
+    {
+      "name": "role-exit-classification-preserved",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Existing required-role infrastructure exception and worker INCOMPLETE/run.json classifier unchanged; helper only writes outer evidence."
+    },
+    {
+      "name": "role-exit-flag-before-extraction",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Persist possible crash/manual review before extraction; pending is not success."
+    },
+    {
+      "name": "role-exit-owned-log-mapping",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Launch registers the exact saved role log for NATS, Receiver and all4 Agents."
+    },
+    {
+      "name": "role-exit-last50-raw-bytes",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Bounded last50 raw lines, shorter/empty logs retained as-is; exclusive private write, fsync/readback/SHA before CAPTURED."
+    },
+    {
+      "name": "role-exit-systemd-Result",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Verified owned state Result and full systemctl show snapshot retained with role identity."
+    },
+    {
+      "name": "role-exit-extraction-errors-explicit",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Both extraction failures retain UTC/type/message/full traceback/exit20 and four-field failure receipt; never swallowed or marked CAPTURED."
+    },
+    {
+      "name": "role-exit-evidence-persists",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Initial pending and final extraction results are saved in orchestration; sealing retains outer fields; human review required."
+    },
+    {
+      "name": "profile-poll-remains-TBD",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "A profile bytes still pinned; no approval or runnable poll default inserted."
+    },
+    {
+      "name": "profile-poll-advisory-only",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Recommendation is B documentation only; dependency impact reported and all A identities preserved."
+    },
+    {
+      "name": "reviewer-tests-attributed",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "User-supplied reviewer Linux results are explicitly prior reported evidence, never this worker execution."
+    },
+    {
+      "name": "PS-checker-syntax",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "PowerShell parser only; no Python/Bash call."
+    },
+    {
+      "name": "fix1-encoding",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "UTF8/noBOM/LF; preserves reviewed two terminal LFs."
+    },
+    {
+      "name": "fix1-show-all-properties",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "All eight raw string properties required from systemctl show."
+    },
+    {
+      "name": "fix1-raw-property-values",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "No normalization or fabricated raw property values."
+    },
+    {
+      "name": "fix1-free-exact-two-branches",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact not-found exception OR complete loaded/inactive conjunction; unknown states fail closed."
+    },
+    {
+      "name": "fix1-free-transient",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Loaded/inactive branch requires Transient=no."
+    },
+    {
+      "name": "fix1-free-fragment",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Loaded/inactive branch requires empty FragmentPath."
+    },
+    {
+      "name": "fix1-free-controlgroup",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Loaded/inactive branch requires empty ControlGroup."
+    },
+    {
+      "name": "fix1-free-directory",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Loaded/inactive branch requires absent physical cgroup directory."
+    },
+    {
+      "name": "fix1-create-actual-directory",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Actual /sys/fs/cgroup/<name>.exists() feeds the complete free predicate."
+    },
+    {
+      "name": "fix1-precheck-raw-evidence",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Raw properties plus UTC/name/path/existence/decision are retained."
+    },
+    {
+      "name": "fix1-precheck-before-collision",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Evidence write and free assertion precede intent and start; a failure never starts the slice."
+    },
+    {
+      "name": "fix1-create-transient-owned",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Created slice must have exact owned identity and be transient."
+    },
+    {
+      "name": "fix1-stop-actual-directory",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Cleanup uses the same named physical cgroup directory."
+    },
+    {
+      "name": "fix1-stop-free-before-description",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "GC default Description is never compared for a free slice."
+    },
+    {
+      "name": "fix1-stop-free-return-safe",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Already-free branch verifies no live residual cgroup and returns without systemctl stop."
+    },
+    {
+      "name": "fix1-stop-only-transient",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Only transient=yes reaches ownership validation and stop."
+    },
+    {
+      "name": "fix1-stop-owned-controlgroup",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Saved unit/cgroup association and Description/ControlGroup ownership remain enforced."
+    },
+    {
+      "name": "fix1-stop-three-cgroup-checks",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Free/unloaded fallback, pre-stop and post-stop all require absence or populated0."
+    },
+    {
+      "name": "fix1-stop-before-and-after",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Does not stop a live/foreign slice; post-stop population is checked separately."
+    },
+    {
+      "name": "fix1-service-checks-retained",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Both DC service collision checks retain their original semantics."
+    },
+    {
+      "name": "fix1-checker-powershell-parser",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "PowerShell parser only; no Python import/compiler or server command is executed."
+    },
+    {
+      "name": "fix2-role-default-five",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Default remains5; only explicit callers use reviewed T."
+    },
+    {
+      "name": "fix2-sg-ExecStopPost-teardown",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "SG guard binds TimeoutStopSec directly to profile teardown."
+    },
+    {
+      "name": "fix2-dc-ExecStopPost-teardown",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "DC executor binds TimeoutStopSec directly to profile teardown."
+    },
+    {
+      "name": "fix2-all-stop-post-units-covered",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exactly two stop-post declarations; each explicitly binds T, none hardcodes5."
+    },
+    {
+      "name": "fix2-ordinary-sg-sender-five",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "SG Sender retains default ordinary role stop timeout."
+    },
+    {
+      "name": "fix2-ordinary-dc-roles-five",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "NATS/Receiver/Agents/Coordinator/prepare wrappers retain default5."
+    },
+    {
+      "name": "fix2-fixture-five",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Fixture unit remains byte-identical and retains default5."
+    },
+    {
+      "name": "fix2-sg-graceful-two-phases",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Graceful receipt wait allows main-stop T plus stop-post T."
+    },
+    {
+      "name": "fix2-sg-force-two-phases-plus-command",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Both guard fallback callers allow2T+C; Sender stops stay unchanged."
+    },
+    {
+      "name": "fix2-dc-wait-two-phases",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "B launcher waits RuntimeMax total plus two T phases."
+    },
+    {
+      "name": "fix2-C2-wait-covers-B",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "C2 child bound equals B wait plus explicit command allowance."
+    },
+    {
+      "name": "fix2-SG-life-covers-finalization",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "B/C2 use identical conservative remaining-life requirement; budgets are unchanged."
+    },
+    {
+      "name": "fix2-absent-rule-and-baseline-required",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Absent exact rule, no changed ownership comment and exact baseline SHA required."
+    },
+    {
+      "name": "fix2-retry-receipt-validated",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Retry revalidates actual absence/baseline and sealed rollback receipt."
+    },
+    {
+      "name": "fix2-readonly-before-delete",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Manual recovery cannot delete; normal cleanup retains sole exact owned-rule deletion."
+    },
+    {
+      "name": "fix2-manual-guard-stopped-timeout",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Requires stopped guard with verified timeout and no lingering ufw/control children."
+    },
+    {
+      "name": "fix2-manual-sender-stopped",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Sender must be exact owned stopped service or unregistered/not-found; no residual children."
+    },
+    {
+      "name": "fix2-manual-port-empty",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Read-only port9000 check before receipts or rollback."
+    },
+    {
+      "name": "fix2-manual-no-owned-stop",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Manual branch never stops a unit and forces read-only UFW behavior."
+    },
+    {
+      "name": "fix2-preconditions-before-finalize-try",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Unsafe stopped-state/port preconditions reject before creating a batch-end receipt."
+    },
+    {
+      "name": "fix2-recovery-failure-retryable",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Failed manual recovery retains a separate failure receipt and leaves batch-end unsealed for review/retry."
+    },
+    {
+      "name": "fix2-BIRD-show-only",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "No BIRD restart/reload/configuration command introduced."
+    },
+    {
+      "name": "fix2-recovery-abnormal-preserves-history",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Byte copy of original stop, original stop/healthy timestamps and conservative abnormal classification retained."
+    },
+    {
+      "name": "fix2-recovery-end-health-conservative",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Recovered batch cannot become healthy; end timestamp includes recovery work."
+    },
+    {
+      "name": "fix2-bird-end-retry-no-overwrite",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Partial previous bird-end evidence is read/retained on retry."
+    },
+    {
+      "name": "fix2-sealed-end-never-overwritten",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "An existing batch-end receipt remains immutable."
+    },
+    {
+      "name": "fix2-manual-cli",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Explicit future manual entry provided; it is not invoked here."
+    },
+    {
+      "name": "fix2-checker-powershell-parser",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "PowerShell-only source checks; no Python/server execution."
+    },
+    {
+      "name": "fix2-precheck-probe-readonly-allowlist",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Dedicated allowlisted read-only probes; no arbitrary host operation."
+    },
+    {
+      "name": "fix2-precheck-no-evidence-or-host-write",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "manual_state construction performs reads only, including no commands.jsonl logging."
+    },
+    {
+      "name": "fix2-precheck-unit-reads-use-readonly-runner",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Guard/Sender identity helpers retain default behavior and use no-write runner for manual precheck."
+    },
+    {
+      "name": "fix2-precheck-UFW-and-BIRD-complete",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Reads exact-line presence and rules SHA plus exact BIRD Established row; rejects unsafe state before finalizer writes."
+    }
+  ],
+  "suites": {
+    "B_main": 187,
+    "fix1": 21,
+    "fix2": 32,
+    "formerly_unrun_fix2": 8,
+    "A_dependency": 57,
+    "B_combined_unique": 240
+  },
+  "manifest_sha256": "aea44d7e08d624042696db4f6380e53861aeeb23c5ae057f87683f288d6d4dcc",
+  "a_manifest_sha256": "811cb245e49adfea629ddb4f3436f2c1a0d45531bf4115135a7759f4a67fe601",
+  "a_static_report_sha256": "0129d09401f2466b615a4ede4a8cb15339c5ab9d28f367aa6531531beb650be1",
+  "a_report_role": "BYTE_IDENTICAL_PRE_FIX_HISTORICAL_REPORT",
+  "a_current_source_checks": {
+    "scope": "A_FIX2_DEPENDENCY_SOURCE_ONLY",
+    "overall": "PASS_STATIC_ONLY",
+    "utc": "2026-10-09T02:13:09.6026303Z",
+    "check_count": 57,
+    "fail_count": 0,
+    "not_executed_count": 0,
+    "checks": [
+      {
+        "name": "member-common.py",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Exact new delivery member."
+      },
+      {
+        "name": "encoding-common.py",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "UTF8 without BOM, LF, no NUL."
+      },
+      {
+        "name": "member-fixture64.py",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Exact new delivery member."
+      },
+      {
+        "name": "encoding-fixture64.py",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "UTF8 without BOM, LF, no NUL."
+      },
+      {
+        "name": "member-sg_batch.py",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Exact new delivery member."
+      },
+      {
+        "name": "encoding-sg_batch.py",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "UTF8 without BOM, LF, no NUL."
+      },
+      {
+        "name": "member-profile.TBD.json",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Exact new delivery member."
+      },
+      {
+        "name": "encoding-profile.TBD.json",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "UTF8 without BOM, LF, no NUL."
+      },
+      {
+        "name": "member-A-README.md",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Exact new delivery member."
+      },
+      {
+        "name": "encoding-A-README.md",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "UTF8 without BOM, LF, no NUL."
+      },
+      {
+        "name": "member-A-CROSSWALK.md",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Exact new delivery member."
+      },
+      {
+        "name": "encoding-A-CROSSWALK.md",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "UTF8 without BOM, LF, no NUL."
+      },
+      {
+        "name": "member-check-A.ps1",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Exact new delivery member."
+      },
+      {
+        "name": "encoding-check-A.ps1",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "UTF8 without BOM, LF, no NUL."
+      },
+      {
+        "name": "frozen-health-api",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "internal/sender/server.go:151,164-166; no hash endpoint assumed."
+      },
+      {
+        "name": "frozen-public-chunk-api",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "server.go:174-195,250-262; query range and exact byte length."
+      },
+      {
+        "name": "frozen-sender-cli",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "cmd/sender/main.go:28-29,188-189; legacy public serving."
+      },
+      {
+        "name": "frozen-commit",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "No Go/source changes."
+      },
+      {
+        "name": "analysis-commit",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Exact consumer contract pinned."
+      },
+      {
+        "name": "fixture-size-and-public-recipe",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "D3 public64MiB same1MiB key/IV; no secret."
+      },
+      {
+        "name": "three-explicit-samples",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "First/middle/last256KiB bytes and sourceSHA."
+      },
+      {
+        "name": "fixture-bounded-worker",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "OpenSSL inside typed resource-verified transient unit."
+      },
+      {
+        "name": "argv-no-shell",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "List argv; no SSH/shell interpolation."
+      },
+      {
+        "name": "four-field-failure",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "UTC/location/redacted operation/exit+STOP."
+      },
+      {
+        "name": "evidence-preserved-private",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Unique private evidence; no deletion."
+      },
+      {
+        "name": "mandatory-tbd",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "No production resource defaults."
+      },
+      {
+        "name": "null-approval",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Template intentionally unrunnable."
+      },
+      {
+        "name": "null-budgets",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "No historical120 or invented pilot budget."
+      },
+      {
+        "name": "null-profile-sg_sender",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "All resources explicitlyTBD."
+      },
+      {
+        "name": "null-profile-sg_guard",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "All resources explicitlyTBD."
+      },
+      {
+        "name": "null-profile-sg_fixture",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "All resources explicitlyTBD."
+      },
+      {
+        "name": "null-profile-dc_guard",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "All resources explicitlyTBD."
+      },
+      {
+        "name": "null-profile-dc_slice",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "All resources explicitlyTBD."
+      },
+      {
+        "name": "null-profile-dc_fixture",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "All resources explicitlyTBD."
+      },
+      {
+        "name": "null-profile-dc_prepare",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "All resources explicitlyTBD."
+      },
+      {
+        "name": "null-profile-dc_nats",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "All resources explicitlyTBD."
+      },
+      {
+        "name": "null-profile-dc_receiver",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "All resources explicitlyTBD."
+      },
+      {
+        "name": "null-profile-dc_agent",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "All resources explicitlyTBD."
+      },
+      {
+        "name": "null-profile-dc_coordinator",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "All resources explicitlyTBD."
+      },
+      {
+        "name": "manual-lifetime-4h",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Explicit1..14400; no auto-renew."
+      },
+      {
+        "name": "guard-death-independent",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Dependent live guard and stoppost; no active-exited guard."
+      },
+      {
+        "name": "bird-readonly",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Whole state/session-since row; show only."
+      },
+      {
+        "name": "guard-compact-full-anomaly",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Healthy summary plus CPU/OOM/monotonic metrics; anomaly full snapshot and last outputs."
+      },
+      {
+        "name": "readonly-raw-byte-hash",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Hash original output bytes, strict UTF8 parser; timeout bytes retained."
+      },
+      {
+        "name": "ufw-canonical-tokens",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Reviewer-verified canonical order and deletion without comment; restore validation retained."
+      },
+      {
+        "name": "ufw-raw-added-evidence",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Pilot will preserve actual show-added raw output; no execution now."
+      },
+      {
+        "name": "reviewer-fixture-receipt",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Expected64MiB SHA is reviewer report, not this checker runtime verification."
+      },
+      {
+        "name": "guard-clock-gap",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Gap/step not healthy."
+      },
+      {
+        "name": "kernel-parse-and-throttle",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "CPU/OOM/PSI/MemAvailable parsed; no missing-zero."
+      },
+      {
+        "name": "sender-separate-counters",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Separate Sender unit counters; own cap only."
+      },
+      {
+        "name": "typed-resource-verification",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Bus uint64, percent to usec/sec."
+      },
+      {
+        "name": "owned-identity-stop",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "No name/PID-only sweep."
+      },
+      {
+        "name": "exact-ufw-ownership",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Manual review+hash+uniquecomment; changedrules retained."
+      },
+      {
+        "name": "sg-only-bind-source",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "No public NATS/Receiver/unrelated networking."
+      },
+      {
+        "name": "begin-end-receipts",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Only batch start/end human handoff; absentlogs UNKNOWN."
+      },
+      {
+        "name": "graceful-stop-counter-order",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "Request then bounded wait; guard captures end counters before own Sender stop; identity-verified hard fallback."
+      },
+      {
+        "name": "powershell-checker-syntax",
+        "status": "PASS_STATIC_ONLY",
+        "evidence": "OnlyPS parser, no Python/Bash."
+      }
+    ],
+    "python_syntax": "NOT_EXECUTED",
+    "server_operations": "NOT_EXECUTED",
+    "original_A_report": "RETAINED_PRE_FIX_EVIDENCE",
+    "runtime_authorized": false
+  },
+  "source_receipts": [
+    {
+      "path_in_zip": "review/B-main-static.json",
+      "sha256": "6d1983059a2c709e0ccb51244d5f40ac3d07fdf040a7ad60a8805f7b66f004d9"
+    },
+    {
+      "path_in_zip": "review/fix1-static.json",
+      "sha256": "781fc877cc7e632a292b493807332826c588e7aeb27329b0ddb1a61ada24955b"
+    },
+    {
+      "path_in_zip": "review/fix2-static.json",
+      "sha256": "c956442789ef92072ec1315e055f9ea2a531d2fb20984a92fd9f18241bb539bd"
+    },
+    {
+      "path_in_zip": "review/fix2-remaining-eight.json",
+      "sha256": "4831676b18b86b1ec9c7770c05239873eac7e53e0d6caba953a718edad8f6814"
+    },
+    {
+      "path_in_zip": "review/A-dependency-static.json",
+      "sha256": "29cd1018f642bcf1b07d860e76b001f2603b85dc5303f1b49958c102bad8a8d1"
+    }
+  ],
+  "dependency_changes": {
+    "utc": "2026-10-09T02:15:48.4870278Z",
+    "A_manifest_before": "5e87a3acf61d32ae714d4e0d105cf458a16158c56513aebc358618a7428a7fbf",
+    "A_manifest_after": "811cb245e49adfea629ddb4f3436f2c1a0d45531bf4115135a7759f4a67fe601",
+    "A_report": "BYTE_IDENTICAL_HISTORICAL",
+    "C": "UNCHANGED_FROM_STOP",
+    "profile_sha256": "eab8fa352a2d78a83a1c784e52b8fe7ef5638ec5047b631ec1b9deebd59db9ab",
+    "support_sha256": "47da00cc1060d96611b132889cdd9a6e7327da0eb5efb3dc797986f552c666a5",
+    "checker_sha256": "a6374a12d9f3e46e36fdc2b3a2a1b2b49a17ad10f70db076d1d2a83d907487c6",
+    "readme_sha256": "110cb4521e3048b64f8596266888f94835577be7362eb53ef15d6b0158447d23",
+    "A_source_check_count": 57,
+    "A_wrapper_exception": "Uninitialized LASTEXITCODE misclassified as nonzero; actual57 unique assertions all PASS; receipt independently verified; no checks weakened"
+  },
+  "C_after_resume": "ALL_FILES_BYTE_IDENTICAL_TO_STOP; PINS/MANIFESTS_DEFERRED_BY_USER; NOT_IN_ZIP",
+  "C_prior_stop_code_changes": "dc_batch.py/check_C2.py already changed before stop; preserved, no new C edits",
+  "design_sha256": "759ae766d84bf14d2eaa528a2e5d4f4755e909d205a6b7977c6b4f3a974cd01e",
+  "frozen_commit": "91402b2fd4d28f0fe480865b88e45e5e48c1c963",
+  "analysis_commit": "fee5de2dca522346d4492f210ff82720889b1fc8",
+  "create_wire_sha256": "f4ab6c609c4d9dbfe2d50f2e99d998fc27709f2590ecc76228d6e80ebd932605",
+  "pre_fix_B_manifest_sha256": "53641e2a07120dda4c5d5259219918076844b5b2ba98ffd3cf58368ae43ef9fa",
+  "pre_fix_B_report_sha256": "ef731ac246430ab85a16b93b1cac8a07ec037170cb6ec2d42736d8743553b926",
+  "stop_and_resume": {
+    "failure_utc": "2026-10-09T01:59:14.0420706Z",
+    "failed_id": "fix2-preconditions-before-finalize-try",
+    "classification": "REAL_PRODUCT_SOURCE_OMISSION_manual_state_UNDEFINED",
+    "prior_results": "fix1 21 PASS; fix2 19 PASS,1 FAIL,8 unrun",
+    "failure_receipt_sha256": "0281c6279c2767832fa9491073747ea9a0b9092f5577c31528cf91e0ebe758a9",
+    "approval": "USER_APPROVED_RESUME_SAME_SCOPE_WITH_READONLY_PRECHECK_NO_C_EDITS",
+    "correction": "manual_state defined before finalizer try; complete no-write precheck; retryable failure receipt restored; sequence assertion retained",
+    "rerun": "remaining8 and full21/32 allPASS; B187/A57 allPASS",
+    "auxiliary_exceptions": [
+      "New PowerShell child refused AuthorizationManager before checker execution; safe current-session invocation used without execution-policy changes",
+      "A source wrapper misclassified null LASTEXITCODE after all57 assertions passed; independently verified unique-ID/count/status receipt before continuing"
+    ],
+    "checks_relaxed": false
+  },
+  "reviewer_reported_linux_evidence": {
+    "status": "USER_REPORTED_LINUX_EVIDENCE_NOT_EXECUTED_HERE",
+    "fix1": "DC Debian13/systemd257.13-1~deb13u1: PILOT-C03-r1 slice collision; never-created/GC slice loaded/inactive/empty ControlGroup+FragmentPath/Transient=no/no physical cgroup; DUT not started",
+    "fix2": "SG fl2sg20261009T011319efbe250a manual stop: stop-post timeout at01:21:32, TERM, Result timeout, remaining ufw child; TimeoutStopUSec5s/CPUQuota100ms; deletion exit0, next show interrupted, receipts absent, baseline SHA restored",
+    "prior_A_B": "Seven Python compilations/wire/effective validation/role-exit evidence reported by reviewer before fixes",
+    "executed_here": false
+  },
+  "python_syntax": "NOT_EXECUTED",
+  "offline_python_unit_tests": "WRITTEN_NOT_EXECUTED",
+  "systemd_linux_pilot_server": "NOT_EXECUTED",
+  "runtime_authorized": false,
+  "profile_status": "BYTE_IDENTICAL_TBD",
+  "profile_cpu_10_to30": "USER_FUTURE_CHANGE_NOT_PERFORMED",
+  "formal_budget": "TBD_UNCHANGED",
+  "resource_profile": "TBD_UNCHANGED",
+  "handoff": "STOP_WAITING_FOR_REVIEW"
+}

@@ -1,0 +1,6 @@
+{
+	"enable_quarantine": false,
+  "quarantine_penalty": 1000000,
+  "suspicious_penalty": 999999,
+  "quarantine_release_penalty": 0
+}

@@ -1,0 +1,4481 @@
+{
+  "runs_total": 60,
+  "runs_valid": 60,
+  "runs_pass": 60,
+  "runs_fail": 0,
+  "runs_incomplete": 0,
+  "incomplete": [],
+  "evidence_errors": 0,
+  "budget_mismatches": 0,
+  "holm_family": [
+    "S1-H2b"
+  ],
+  "holm_family_size": 1,
+  "holm_missing": [],
+  "confirmatory_decisions": [
+    {
+      "id": "S1-H2b",
+      "metric": "completion_seconds",
+      "verdict": "NOT_SUPPORTED",
+      "predicted_direction": "two_sided",
+      "observed_direction": "a_gt_b",
+      "observed_direction_label": "b_faster",
+      "holm_p_below_alpha": false,
+      "ci_excludes_zero_in_direction": false,
+      "threshold_met_in_direction": false,
+      "p_holm": 0.926080739192608,
+      "alpha": 0.05,
+      "effect": 0.024841499999997296,
+      "ci_low": -0.1454120000000021,
+      "ci_high": 0.12755794999999814,
+      "engineering_threshold_value": 1.4867247500000003,
+      "flags": []
+    }
+  ],
+  "trace_gaps": [],
+  "results": [
+    {
+      "id": "S1-H2a[verification-only]",
+      "kind": "property",
+      "description": "H2a, mode verification-only, judged on its own, temporary-timeout-and-recovery only: the faulted agent's \u0394S = 0 and it is never quarantined. Any \u0394S > 0 is traced to the security evidence in events.jsonl that lowered S and reported with its rate. If the decision traces of a mode carry no S, \u0394S is reported as not computable; no other metric is substituted.",
+      "predicate": "h2a_faulted_delta_s_zero_not_quarantined",
+      "role": "",
+      "counts_toward_hypothesis": true,
+      "runs": {
+        "mode": "verification-only",
+        "scenario": [
+          "temporary-timeout-and-recovery"
+        ]
+      },
+      "selected": 20,
+      "successes": 20,
+      "trials": 20,
+      "not_applicable": 0,
+      "not_evaluable": {},
+      "proportion": {
+        "successes": 20,
+        "trials": 20,
+        "estimate": 1.0,
+        "ci_low": 0.8315665290169147,
+        "ci_high": 1.0
+      },
+      "expected_runs": 20,
+      "all_hold": true,
+      "meets_target": true,
+      "integrity_failures": [],
+      "s_drop_evidence": {},
+      "rows": [
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r1",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r10",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r11",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r12",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r13",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r14",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r15",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r16",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r17",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r18",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r19",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r2",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r20",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r3",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r4",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r5",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r6",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r7",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r8",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r9",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        }
+      ],
+      "test": "none (property; Clopper-Pearson 95% interval only)"
+    },
+    {
+      "id": "S1-H2a[verification-driven-fixed]",
+      "kind": "property",
+      "description": "H2a, mode verification-driven-fixed, judged on its own, temporary-timeout-and-recovery only: the faulted agent's \u0394S = 0 and it is never quarantined. Any \u0394S > 0 is traced to the security evidence in events.jsonl that lowered S and reported with its rate. If the decision traces of a mode carry no S, \u0394S is reported as not computable; no other metric is substituted.",
+      "predicate": "h2a_faulted_delta_s_zero_not_quarantined",
+      "role": "",
+      "counts_toward_hypothesis": true,
+      "runs": {
+        "mode": "verification-driven-fixed",
+        "scenario": [
+          "temporary-timeout-and-recovery"
+        ]
+      },
+      "selected": 20,
+      "successes": 20,
+      "trials": 20,
+      "not_applicable": 0,
+      "not_evaluable": {},
+      "proportion": {
+        "successes": 20,
+        "trials": 20,
+        "estimate": 1.0,
+        "ci_low": 0.8315665290169147,
+        "ci_high": 1.0
+      },
+      "expected_runs": 20,
+      "all_hold": true,
+      "meets_target": true,
+      "integrity_failures": [],
+      "s_drop_evidence": {},
+      "rows": [
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r1",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r10",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r11",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r12",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r13",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r14",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r15",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r16",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r17",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r18",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r19",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r2",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r20",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r3",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r4",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r5",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r6",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r7",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r8",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r9",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        }
+      ],
+      "test": "none (property; Clopper-Pearson 95% interval only)"
+    },
+    {
+      "id": "S1-H2a[dual-trust-adaptive]",
+      "kind": "property",
+      "description": "H2a, mode dual-trust-adaptive, judged on its own, temporary-timeout-and-recovery only: the faulted agent's \u0394S = 0 and it is never quarantined. Any \u0394S > 0 is traced to the security evidence in events.jsonl that lowered S and reported with its rate. If the decision traces of a mode carry no S, \u0394S is reported as not computable; no other metric is substituted.",
+      "predicate": "h2a_faulted_delta_s_zero_not_quarantined",
+      "role": "",
+      "counts_toward_hypothesis": true,
+      "runs": {
+        "mode": "dual-trust-adaptive",
+        "scenario": [
+          "temporary-timeout-and-recovery"
+        ],
+        "variant": "full"
+      },
+      "selected": 20,
+      "successes": 20,
+      "trials": 20,
+      "not_applicable": 0,
+      "not_evaluable": {},
+      "proportion": {
+        "successes": 20,
+        "trials": 20,
+        "estimate": 1.0,
+        "ci_low": 0.8315665290169147,
+        "ci_high": 1.0
+      },
+      "expected_runs": 20,
+      "all_hold": true,
+      "meets_target": true,
+      "integrity_failures": [],
+      "s_drop_evidence": {},
+      "rows": [
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r1",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r10",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r11",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r12",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r13",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r14",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r15",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r16",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r17",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r18",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r19",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r2",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r20",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r3",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r4",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r5",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r6",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r7",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r8",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r9",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        }
+      ],
+      "test": "none (property; Clopper-Pearson 95% interval only)"
+    },
+    {
+      "id": "S1-H2b",
+      "kind": "comparison",
+      "family": "confirmatory",
+      "description": "Completion time, Dual-Trust vs fixed threshold, temporary-timeout-and-recovery only (no pooling). A FAIL run (not completed within its budget) enters at the budget, the worst value. Sensitivity analyses (outside the Holm family): without FAIL runs; without runs with a first-task loss.",
+      "metric": "completion_seconds",
+      "a": {
+        "mode": "dual-trust-adaptive",
+        "variant": "full"
+      },
+      "b": {
+        "mode": "verification-driven-fixed"
+      },
+      "runs": {
+        "scenario": [
+          "temporary-timeout-and-recovery"
+        ]
+      },
+      "direction_labels": {
+        "a_lt_b": "a_faster",
+        "a_gt_b": "b_faster",
+        "equal": "no_difference"
+      },
+      "test": "Mann-Whitney U, two-sided, Monte Carlo permutation p-value",
+      "engineering_threshold": {
+        "type": "fraction_of_b_median",
+        "value": 0.1
+      },
+      "fail_value": "budget",
+      "records_a": [
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r1",
+          "outcome": "PASS",
+          "value": 14.938222,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r10",
+          "outcome": "PASS",
+          "value": 14.659107,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r11",
+          "outcome": "PASS",
+          "value": 15.799459,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r12",
+          "outcome": "PASS",
+          "value": 14.802045,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r13",
+          "outcome": "PASS",
+          "value": 14.858077,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r14",
+          "outcome": "PASS",
+          "value": 14.656837,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r15",
+          "outcome": "PASS",
+          "value": 14.760244,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r16",
+          "outcome": "PASS",
+          "value": 14.780479,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r17",
+          "outcome": "PASS",
+          "value": 14.974744,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r18",
+          "outcome": "PASS",
+          "value": 14.780043,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r19",
+          "outcome": "PASS",
+          "value": 15.123091,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r2",
+          "outcome": "PASS",
+          "value": 15.13857,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r20",
+          "outcome": "PASS",
+          "value": 14.920746,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r3",
+          "outcome": "PASS",
+          "value": 15.35046,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r4",
+          "outcome": "PASS",
+          "value": 14.804926,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r5",
+          "outcome": "PASS",
+          "value": 14.864448,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r6",
+          "outcome": "PASS",
+          "value": 14.929068,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r7",
+          "outcome": "PASS",
+          "value": 14.811317,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r8",
+          "outcome": "PASS",
+          "value": 15.267934,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r9",
+          "outcome": "PASS",
+          "value": 14.91973,
+          "source": "measured",
+          "first_task_lost": false
+        }
+      ],
+      "records_b": [
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r1",
+          "outcome": "PASS",
+          "value": 14.752486,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r10",
+          "outcome": "PASS",
+          "value": 14.759001,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r11",
+          "outcome": "PASS",
+          "value": 14.801256,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r12",
+          "outcome": "PASS",
+          "value": 14.86846,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r13",
+          "outcome": "PASS",
+          "value": 15.409715,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r14",
+          "outcome": "PASS",
+          "value": 14.888142,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r15",
+          "outcome": "PASS",
+          "value": 15.037501,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r16",
+          "outcome": "PASS",
+          "value": 14.843418,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r17",
+          "outcome": "PASS",
+          "value": 14.801772,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r18",
+          "outcome": "PASS",
+          "value": 14.90514,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r19",
+          "outcome": "PASS",
+          "value": 14.822401,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r2",
+          "outcome": "PASS",
+          "value": 14.970878,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r20",
+          "outcome": "PASS",
+          "value": 15.129255,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r3",
+          "outcome": "PASS",
+          "value": 14.866035,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r4",
+          "outcome": "PASS",
+          "value": 14.66838,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r5",
+          "outcome": "PASS",
+          "value": 14.697644,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r6",
+          "outcome": "PASS",
+          "value": 14.660007,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r7",
+          "outcome": "PASS",
+          "value": 16.51506,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r8",
+          "outcome": "PASS",
+          "value": 15.24214,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r9",
+          "outcome": "PASS",
+          "value": 15.367244,
+          "source": "measured",
+          "first_task_lost": false
+        }
+      ],
+      "excluded_a": [],
+      "excluded_b": [],
+      "fail_at_budget_a": 0,
+      "fail_at_budget_b": 0,
+      "n_a": 20,
+      "n_b": 20,
+      "values_a": [
+        14.938222,
+        14.659107,
+        15.799459,
+        14.802045,
+        14.858077,
+        14.656837,
+        14.760244,
+        14.780479,
+        14.974744,
+        14.780043,
+        15.123091,
+        15.13857,
+        14.920746,
+        15.35046,
+        14.804926,
+        14.864448,
+        14.929068,
+        14.811317,
+        15.267934,
+        14.91973
+      ],
+      "values_b": [
+        14.752486,
+        14.759001,
+        14.801256,
+        14.86846,
+        15.409715,
+        14.888142,
+        15.037501,
+        14.843418,
+        14.801772,
+        14.90514,
+        14.822401,
+        14.970878,
+        15.129255,
+        14.866035,
+        14.66838,
+        14.697644,
+        14.660007,
+        16.51506,
+        15.24214,
+        15.367244
+      ],
+      "median_a": 14.892088999999999,
+      "median_b": 14.867247500000001,
+      "u": 204.0,
+      "p_value": 0.926080739192608,
+      "mwu": {
+        "method": "permutation",
+        "resamples": 100000,
+        "seed": 24018566
+      },
+      "median_difference": {
+        "estimate": 0.024841499999997296,
+        "ci_low": -0.1454120000000021,
+        "ci_high": 0.12755794999999814,
+        "resamples": 10000,
+        "seed": 24018566
+      },
+      "engineering_threshold_value": 1.4867247500000003,
+      "engineering_meaningful": false,
+      "predicted_direction": "two_sided",
+      "ci_excludes_zero_in_direction": false,
+      "threshold_met_in_direction": false,
+      "observed_direction": "a_gt_b",
+      "excluded_reasons": {
+        "a": [],
+        "b": []
+      },
+      "sensitivity": [
+        {
+          "n_a": 20,
+          "n_b": 20,
+          "values_a": [
+            14.938222,
+            14.659107,
+            15.799459,
+            14.802045,
+            14.858077,
+            14.656837,
+            14.760244,
+            14.780479,
+            14.974744,
+            14.780043,
+            15.123091,
+            15.13857,
+            14.920746,
+            15.35046,
+            14.804926,
+            14.864448,
+            14.929068,
+            14.811317,
+            15.267934,
+            14.91973
+          ],
+          "values_b": [
+            14.752486,
+            14.759001,
+            14.801256,
+            14.86846,
+            15.409715,
+            14.888142,
+            15.037501,
+            14.843418,
+            14.801772,
+            14.90514,
+            14.822401,
+            14.970878,
+            15.129255,
+            14.866035,
+            14.66838,
+            14.697644,
+            14.660007,
+            16.51506,
+            15.24214,
+            15.367244
+          ],
+          "median_a": 14.892088999999999,
+          "median_b": 14.867247500000001,
+          "u": 204.0,
+          "p_value": 0.926080739192608,
+          "mwu": {
+            "method": "permutation",
+            "resamples": 100000,
+            "seed": 24018566
+          },
+          "median_difference": {
+            "estimate": 0.024841499999997296,
+            "ci_low": -0.1454120000000021,
+            "ci_high": 0.12755794999999814,
+            "resamples": 10000,
+            "seed": 24018566
+          },
+          "engineering_threshold_value": 1.4867247500000003,
+          "engineering_meaningful": false,
+          "predicted_direction": "two_sided",
+          "ci_excludes_zero_in_direction": false,
+          "threshold_met_in_direction": false,
+          "observed_direction": "a_gt_b",
+          "name": "exclude_fail",
+          "description": "FAIL runs excluded",
+          "removed_a": 0,
+          "removed_b": 0
+        },
+        {
+          "n_a": 20,
+          "n_b": 20,
+          "values_a": [
+            14.938222,
+            14.659107,
+            15.799459,
+            14.802045,
+            14.858077,
+            14.656837,
+            14.760244,
+            14.780479,
+            14.974744,
+            14.780043,
+            15.123091,
+            15.13857,
+            14.920746,
+            15.35046,
+            14.804926,
+            14.864448,
+            14.929068,
+            14.811317,
+            15.267934,
+            14.91973
+          ],
+          "values_b": [
+            14.752486,
+            14.759001,
+            14.801256,
+            14.86846,
+            15.409715,
+            14.888142,
+            15.037501,
+            14.843418,
+            14.801772,
+            14.90514,
+            14.822401,
+            14.970878,
+            15.129255,
+            14.866035,
+            14.66838,
+            14.697644,
+            14.660007,
+            16.51506,
+            15.24214,
+            15.367244
+          ],
+          "median_a": 14.892088999999999,
+          "median_b": 14.867247500000001,
+          "u": 204.0,
+          "p_value": 0.926080739192608,
+          "mwu": {
+            "method": "permutation",
+            "resamples": 100000,
+            "seed": 24018566
+          },
+          "median_difference": {
+            "estimate": 0.024841499999997296,
+            "ci_low": -0.1454120000000021,
+            "ci_high": 0.12755794999999814,
+            "resamples": 10000,
+            "seed": 24018566
+          },
+          "engineering_threshold_value": 1.4867247500000003,
+          "engineering_meaningful": false,
+          "predicted_direction": "two_sided",
+          "ci_excludes_zero_in_direction": false,
+          "threshold_met_in_direction": false,
+          "observed_direction": "a_gt_b",
+          "name": "exclude_first_task_lost",
+          "description": "runs with first-task loss excluded",
+          "removed_a": 0,
+          "removed_b": 0
+        }
+      ],
+      "holm": {
+        "p": 0.926080739192608,
+        "p_used": 0.926080739192608,
+        "p_holm": 0.926080739192608,
+        "reject": false,
+        "missing": false,
+        "family_size": 1
+      },
+      "decision": {
+        "verdict": "NOT_SUPPORTED",
+        "predicted_direction": "two_sided",
+        "observed_direction": "a_gt_b",
+        "observed_direction_label": "b_faster",
+        "holm_p_below_alpha": false,
+        "ci_excludes_zero_in_direction": false,
+        "threshold_met_in_direction": false,
+        "p_holm": 0.926080739192608,
+        "alpha": 0.05,
+        "effect": 0.024841499999997296,
+        "ci_low": -0.1454120000000021,
+        "ci_high": 0.12755794999999814,
+        "engineering_threshold_value": 1.4867247500000003,
+        "flags": []
+      }
+    },
+    {
+      "id": "S1-H2b-reinclusion",
+      "kind": "reinclusion",
+      "description": "Fault end to the faulted honest agent's first completed chunk (censored at run end), Dual-Trust vs fixed threshold, temporary-timeout-and-recovery only. Censored times are described; the proportion re-included is compared with Fisher's exact test.",
+      "role": "secondary metric of H2b",
+      "groups": {
+        "a": {
+          "selector": {
+            "scenario": [
+              "temporary-timeout-and-recovery"
+            ],
+            "mode": "dual-trust-adaptive",
+            "variant": "full"
+          },
+          "label": {
+            "mode": "dual-trust-adaptive",
+            "variant": "full"
+          },
+          "observations": 20,
+          "reincluded": 20,
+          "censored": 0,
+          "median_reincluded_seconds": 0.9585545,
+          "min_seconds": 0.553379,
+          "max_seconds": 1.256418,
+          "times": [
+            1.059155,
+            1.068388,
+            1.000033,
+            0.553379,
+            1.006545,
+            0.736018,
+            0.656993,
+            1.109031,
+            1.038491,
+            0.733878,
+            1.030877,
+            0.76934,
+            0.917076,
+            0.890333,
+            1.070606,
+            0.746991,
+            0.69054,
+            1.256418,
+            1.066858,
+            0.628732
+          ]
+        },
+        "b": {
+          "selector": {
+            "scenario": [
+              "temporary-timeout-and-recovery"
+            ],
+            "mode": "verification-driven-fixed"
+          },
+          "label": {
+            "mode": "verification-driven-fixed"
+          },
+          "observations": 20,
+          "reincluded": 20,
+          "censored": 0,
+          "median_reincluded_seconds": 0.9498175,
+          "min_seconds": 0.455874,
+          "max_seconds": 1.212672,
+          "times": [
+            1.03351,
+            1.049561,
+            0.837521,
+            0.733346,
+            1.172542,
+            0.986691,
+            0.666532,
+            1.015589,
+            0.942821,
+            0.780086,
+            0.455874,
+            0.89862,
+            1.109377,
+            0.591453,
+            1.107641,
+            0.956814,
+            0.595325,
+            1.212672,
+            0.957991,
+            0.742036
+          ]
+        }
+      },
+      "proportion_test": "Fisher exact, two-sided, re-included vs censored",
+      "fisher": {
+        "table": [
+          [
+            20,
+            0
+          ],
+          [
+            20,
+            0
+          ]
+        ],
+        "odds_ratio": null,
+        "p_value": 1.0
+      },
+      "note": "censored times are described, never tested"
+    },
+    {
+      "id": "S1-X-penalty",
+      "kind": "exploratory_penalty",
+      "description": "Honest-agent ReliabilityPenalty: operational share and quarantine margin (6 - penalty) under fixed and verification-only.",
+      "rows": [
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r1",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r1",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r1",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r1",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r10",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r10",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r10",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r10",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r11",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r11",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r11",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r11",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r12",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r12",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r12",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r12",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r13",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r13",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r13",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r13",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r14",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r14",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r14",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r14",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r15",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r15",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r15",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r15",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r16",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r16",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r16",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r16",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r17",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r17",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r17",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r17",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r18",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r18",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r18",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r18",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r19",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r19",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r19",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r19",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r2",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r2",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r2",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r2",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r20",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r20",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r20",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r20",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r3",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r3",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r3",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r3",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r4",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r4",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r4",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r4",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r5",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r5",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r5",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r5",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r6",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r6",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r6",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r6",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r7",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r7",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r7",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r7",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r8",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r8",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r8",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r8",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r9",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r9",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r9",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r9",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r1",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r1",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r1",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r1",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r10",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r10",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r10",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r10",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r11",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r11",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r11",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r11",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r12",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r12",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r12",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r12",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r13",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r13",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r13",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r13",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r14",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r14",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r14",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r14",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r15",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r15",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r15",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r15",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r16",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r16",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r16",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r16",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r17",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r17",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r17",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r17",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r18",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r18",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r18",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r18",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r19",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r19",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r19",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r19",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r2",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r2",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r2",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r2",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r20",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r20",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r20",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r20",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r3",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r3",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r3",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r3",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r4",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 2,
+          "quarantine_margin": 4,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r4",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r4",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r4",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r5",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r5",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r5",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r5",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r6",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r6",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r6",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r6",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r7",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r7",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r7",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r7",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r8",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r8",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r8",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r8",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r9",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r9",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r9",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r9",
+          "mode": "verification-only",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 8,
+          "quarantine_margin": -2,
+          "operational_penalty_share": 1.0
+        }
+      ],
+      "summary": {
+        "verification-driven-fixed": {
+          "agent_runs": 80,
+          "with_penalty_sample": 80,
+          "min_margin": 0,
+          "median_margin": 6.0,
+          "median_operational_share": 1.0
+        },
+        "verification-only": {
+          "agent_runs": 80,
+          "with_penalty_sample": 80,
+          "min_margin": -2,
+          "median_margin": 6.0,
+          "median_operational_share": 1.0
+        }
+      },
+      "note": "exploratory; no hypothesis test"
+    }
+  ],
+  "source_discrepancies": [],
+  "data_quality": {
+    "first_task_loss": [
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r1",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r10",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r11",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r12",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r13",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r14",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r15",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r16",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r17",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r18",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r19",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r2",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r20",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r3",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r4",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r5",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r6",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r7",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r8",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r9",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r1",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r10",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r11",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r12",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r13",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r14",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r15",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r16",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r17",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r18",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r19",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r2",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r20",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r3",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r4",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r5",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r6",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r7",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r8",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r9",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r1",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r10",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r11",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r12",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r13",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r14",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r15",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r16",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r17",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r18",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r19",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r2",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r20",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r3",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r4",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r5",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r6",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r7",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r8",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r9",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "events"
+      }
+    ],
+    "first_task_lost_runs": 0,
+    "policy": {
+      "first_task_lost": "include",
+      "note": "Runs in which an agent's first targeted task was never delivered (startup race, trustan/quality.py) stay in every analysis with their PASS/FAIL outcome; H2b, H3b-minO and H3b-deprioritized additionally report a sensitivity analysis excluding them (exclude_first_task_lost), outside the Holm family."
+    }
+  },
+  "failures": [
+    {
+      "scenario": "temporary-timeout-and-recovery",
+      "mode": "dual-trust-adaptive",
+      "variant": "full",
+      "runs": 20,
+      "fail": 0,
+      "failure_reasons": {},
+      "runs_with_exhausted_chunk": 0,
+      "exhausted_chunks": 0,
+      "runs_with_late_result_for_failed_chunk": 0,
+      "output_mismatch_runs": 0,
+      "output_checked_runs": 20
+    },
+    {
+      "scenario": "temporary-timeout-and-recovery",
+      "mode": "verification-driven-fixed",
+      "variant": "full",
+      "runs": 20,
+      "fail": 0,
+      "failure_reasons": {},
+      "runs_with_exhausted_chunk": 0,
+      "exhausted_chunks": 0,
+      "runs_with_late_result_for_failed_chunk": 0,
+      "output_mismatch_runs": 0,
+      "output_checked_runs": 20
+    },
+    {
+      "scenario": "temporary-timeout-and-recovery",
+      "mode": "verification-only",
+      "variant": "full",
+      "runs": 20,
+      "fail": 0,
+      "failure_reasons": {},
+      "runs_with_exhausted_chunk": 0,
+      "exhausted_chunks": 0,
+      "runs_with_late_result_for_failed_chunk": 0,
+      "output_mismatch_runs": 0,
+      "output_checked_runs": 20
+    }
+  ],
+  "fault_schedule": {
+    "spec": {
+      "anchor": "orchestration clock immediately before the first agent process is launched (servers ready, JetStream stream pre-created), the same point as the Windows runner (scripts/run-stage5-live-windows.ps1:1250-1253); recorded in run.json fault.anchor_utc. The agents take the window as launch flags (cmd/agent/main.go:60-62), so a later point (gate pass, coordinator start) cannot serve as anchor without Go changes.",
+      "onset_ms": 1500,
+      "duration_rule_ms": {
+        "shared-network-fault-with-malicious-control": "6000 + 200*(seed%3)",
+        "default": "2500 + 200*(seed%3)"
+      },
+      "lease_seconds": 2,
+      "design_rule": {
+        "scenario": "shared-network-fault-with-malicious-control",
+        "min_lease_periods": 3,
+        "note": "The shared-network window is not shorter than 3 lease periods. Checked per run from run.json fault start/end; a shorter window is a schedule error."
+      },
+      "manipulation_check": {
+        "runs": {
+          "mode": "dual-trust-adaptive",
+          "scenario": [
+            "shared-network-fault-with-malicious-control"
+          ],
+          "variant": "no-shared-network-awareness"
+        },
+        "min_window_timeouts_per_faulted_agent": 3,
+        "policy": "Ablation only: report the share of runs in which every faulted agent saw >= 3 lease timeouts caused by the window (3 x 1/6 at full scale takes O from 1.0 to 0.5 < operational_deprioritize_below 0.55). Below 100% is highlighted in red and explained in the report; no run is excluded."
+      },
+      "full_model_window_timeouts": "Descriptive only (runs.csv window_timeouts_below_3); never used to exclude runs: once shared-network detection fires, the second-to-fail agent is assigned less, which is the mechanism under test, so excluding on it would bias H3b."
+    },
+    "minimum_window_seconds": 6.0,
+    "design": {
+      "runs": [],
+      "violations": []
+    },
+    "manipulation_check": {
+      "runs": [],
+      "passing": 0,
+      "total": 0,
+      "share": null,
+      "below": []
+    },
+    "descriptive": [
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r1",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r10",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r11",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r12",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r13",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r14",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r15",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r16",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r17",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r18",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r19",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r2",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r20",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r3",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r4",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r5",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r6",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r7",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r8",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-dual-trust-adaptive-full-r9",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r1",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r10",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r11",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r12",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r13",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r14",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r15",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r16",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r17",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r18",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r19",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r2",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r20",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r3",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r4",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r5",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r6",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r7",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r8",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-driven-fixed-full-r9",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r1",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-only",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r10",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-only",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r11",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-only",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r12",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-only",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r13",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-only",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r14",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-only",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r15",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-only",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r16",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-only",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r17",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-only",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r18",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-only",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r19",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-only",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r2",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-only",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r20",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-only",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r3",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-only",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r4",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-only",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r5",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-only",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r6",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-only",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r7",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-only",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r8",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-only",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "S1-temporary-timeout-and-recovery-verification-only-full-r9",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-only",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      }
+    ]
+  },
+  "replicate_conflicts": [],
+  "shared_network_detection": [
+    {
+      "scenario": "temporary-timeout-and-recovery",
+      "mode": "dual-trust-adaptive",
+      "variant": "full",
+      "runs": 20,
+      "triggered": 0,
+      "checkpoint_disagreements": 0,
+      "first_degraded_seconds": [],
+      "detection_delay_seconds": []
+    },
+    {
+      "scenario": "temporary-timeout-and-recovery",
+      "mode": "verification-driven-fixed",
+      "variant": "full",
+      "runs": 20,
+      "triggered": 0,
+      "checkpoint_disagreements": 0,
+      "first_degraded_seconds": [],
+      "detection_delay_seconds": []
+    },
+    {
+      "scenario": "temporary-timeout-and-recovery",
+      "mode": "verification-only",
+      "variant": "full",
+      "runs": 20,
+      "triggered": 1,
+      "checkpoint_disagreements": 0,
+      "first_degraded_seconds": [
+        4.936789
+      ],
+      "detection_delay_seconds": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "enable_security_trust": false,
+  "enable_operational_trust": false,
+  "enable_adaptive_threshold": false,
+  "enable_quarantine": false,
+  "enable_probation": false
+}

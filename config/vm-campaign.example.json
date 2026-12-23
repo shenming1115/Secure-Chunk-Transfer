@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "environment": "independent-linux-vms",
+  "sender_coordinator": {
+    "ssh_target": "cp2@sender-vm.example.invalid",
+    "data_host": "sender-vm.example.invalid"
+  },
+  "receiver": {
+    "ssh_target": "cp2@receiver-vm.example.invalid",
+    "data_host": "receiver-vm.example.invalid"
+  },
+  "nats": {
+    "ssh_target": "cp2@nats-vm.example.invalid",
+    "data_host": "nats-vm.example.invalid"
+  },
+  "agents": [
+    { "agent_id": "network-agent-a", "ssh_target": "cp2@agent-a-vm.example.invalid", "data_host": "agent-a-vm.example.invalid" },
+    { "agent_id": "network-agent-b", "ssh_target": "cp2@agent-b-vm.example.invalid", "data_host": "agent-b-vm.example.invalid" },
+    { "agent_id": "on-off-agent", "ssh_target": "cp2@agent-c-vm.example.invalid", "data_host": "agent-c-vm.example.invalid" },
+    { "agent_id": "normal-agent", "ssh_target": "cp2@agent-d-vm.example.invalid", "data_host": "agent-d-vm.example.invalid" }
+  ],
+  "sender_url": "https://sender-vm.example.invalid:9000",
+  "receiver_url": "https://receiver-vm.example.invalid:9001",
+  "nats_url": "tls://nats-vm.example.invalid:4222",
+  "remote_binary_dir": "/opt/secure-transfer",
+  "remote_state_dir": "/var/lib/secure-transfer",
+  "remote_ca_file": "/etc/secure-transfer/ca.crt",
+  "remote_data_interface": "ens4",
+  "note": "Replace every example.invalid host with an independently hosted VM and provision role-specific certificates/credentials outside this file. Never put passwords or private keys in campaign JSON."
+}

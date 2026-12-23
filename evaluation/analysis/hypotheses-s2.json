@@ -1,0 +1,206 @@
+{
+  "schema": "trustan-hypotheses-v2",
+  "note": "S2 supplementary study, pre-registration S2 v0.3.1 (2026-11-04; draft, to be locked with this file). Independent of the formal study and S1: own seeds (runs 26110000 + rep*1000, agents +1..+8, pilots 26100000 + 10 x index), own analysis RNG seed 26110201, own Holm family of 4 (H3a', H2b', H2b''-a, H2b''-b). Same tests and decision rule as the formal pre-registration: permutation Mann-Whitney U (mid-ranks, 100000 permutations, p = (count+1)/(B+1)), bootstrap of the median difference (10000), Holm with strict p_holm < alpha, combined decision (Holm p, 95% interval excludes 0 in the predicted direction, engineering threshold). H3a' is a proportion comparison (two-sided Fisher exact, Newcombe hybrid score interval, threshold 0.50) and a pre-registered replication on new seeds of the formal C10 observation (20/20). Confirmatory FPR = honest agent quarantined (formal definition); CP1 3.15.2 FPR (suspicious or quarantined) and honest deprioritized agent-runs are reported for every condition by S2-conditions (descriptive). H2b'' uses retransmission bytes without the retries caused directly by Receiver write_failed results; the analysis stops (S2AnalysisError) when write_failed retries + never-retried write_failed results differ from the write_failed results. Run naming: variant 'full' = formal flag set (F); 's2-flags' = S2 flag set (bridging B02); 's2-scale-g01'..'s2-scale-g07' = scale sweep (S2 flags); 'netem-delay50' / 'netem-loss05' / 'netem-rate20'; 'cp1-topology'. Scenario names as in the pre-registration section 3. Runs are selected by condition_id (run_id prefix S2-<condition>-), never by labels; the analysis stops (S2AnalysisError, exit 4) when a pilot run (S2-PILOT-*) or a run outside s2_conditions is in the input, when a run's labels differ from its condition, when a condition's valid runs differ from expected_runs, when a run's budget differs from the locked budget of its class, or when a HET run's token-bucket rate differs from the locked rate. X07 (= K05) is not run; HET static-round-robin descriptive data come from K05. netem (X32-X34) and CP1 topology (T01, T02) are not implemented: expected_runs 0. Detection rate = detected / (detected + missed): only an accepted result (status completed) is a miss; every outcome whose Receiver verdict is unknown (write_failed collision, no result, failed upload, stale or duplicate result ignored) is undetermined, counted by reason and left out of the denominator. Multi-clause properties combine clauses as: any False -> False, else any None -> None, else True. If no calibrated HET rate met the lease constraints (s2_locked_parameters.het_executable false), no HET run is expected and the results in s2_het_dependent are reported as not executed.",
+  "alpha": 0.05,
+  "quarantine_penalty": 6,
+  "penalties": {},
+  "bootstrap": {"resamples": 10000, "seed": 26110201},
+  "mwu": {"method": "permutation", "resamples": 100000, "seed": 26110201},
+  "completion_budget_seconds": null,
+  "formal_budget_seconds": null,
+  "completion_budget_note": "Per-run budget from run.json budget_seconds (required; a run.json without it is INCOMPLETE). formal_budget_seconds is null for S2: budgets differ by class and are checked per run against s2_locked_parameters.budgets_seconds (60 s at the 64 MiB centre, every other class from its S2 pilots by ceil(max x 3 / 10) x 10 s; the HET class from adaptive and static-round-robin pilots together).",
+  "completion_time_note": "completion_seconds = first assignment event to the first verified final event (formal definition).",
+  "startup": {"required": "gate", "note": "As the formal study: stream pre-created, every agent logged 'listening on targeted=', then the Coordinator (TEMP: Coordinator at anchor + 5000 ms, S1 schedule)."},
+  "fault_schedule": {
+    "anchor": "orchestration clock immediately before the first agent process is launched (formal).",
+    "onset_ms": 1500,
+    "duration_rule_ms": {"shared-network-fault-with-malicious-control": "6000 + 200*(seed%3)", "temporary-timeout-and-recovery": "S1 (code-v5): Coordinator at anchor + 5000 ms, window opens at anchor + 9000 ms, duration 2500 + 200*(seed%3)", "default": "no fault window (rate-based injections)"},
+    "lease_seconds": 2,
+    "design_rule": {"scenario": "shared-network-fault-with-malicious-control", "min_lease_periods": 3, "note": "As the formal study."},
+    "lease_note": "lease_seconds is used only by design_rule (the SH scenario, lease 2 s). Leases per scenario (S2-D16): persistent-malicious and the attack scenarios 10 s, the others 2 s; scale sweep 10 s x chunk / 256 KiB (1 MiB: 40 s, 4 MiB: 160 s)."
+  },
+  "preregistration_deviations": "See S2 pre-registration section 12 (S2-D1 .. S2-D19).",
+  "failure_classification": {"note": "As the formal study: behaviour of the system under test is FAIL, never INCOMPLETE."},
+  "data_quality": {"first_task_lost": "include", "note": "As the formal study; sensitivity analyses for H2b' only (outside Holm)."},
+  "hypotheses": [
+    {
+      "id": "H3a'",
+      "kind": "proportion_comparison",
+      "family": "confirmatory",
+      "description": "K01 vs K02: proportion of runs in which the on-off agent is quarantined, dual-trust-adaptive-repeat3 vs dual-trust-adaptive, shared-network scenario, formal flags. Pre-registered replication on new seeds of the formal C10 observation (20/20).",
+      "predicate": "s2_onoff_quarantined",
+      "runs": {},
+      "a": {"condition_id": "K01", "mode": "dual-trust-adaptive-repeat3"},
+      "b": {"condition_id": "K02", "mode": "dual-trust-adaptive"},
+      "engineering_threshold": {"type": "absolute", "value": 0.5},
+      "predicted_direction": "a_gt_b",
+      "direction_labels": {"a_gt_b": "repeat3 quarantines more often", "a_lt_b": "adaptive quarantines more often"}
+    },
+    {
+      "id": "H2b'",
+      "kind": "comparison",
+      "family": "confirmatory",
+      "description": "K04 vs K05: completion time, dual-trust-adaptive vs static-round-robin, heterogeneous slow-but-honest scenario, formal flags. A FAIL run enters at its budget. FAIL runs: at their budget (completion time).",
+      "metric": "completion_seconds",
+      "fail_value": "budget",
+      "runs": {},
+      "a": {"condition_id": "K04", "mode": "dual-trust-adaptive"},
+      "b": {"condition_id": "K05", "mode": "static-round-robin"},
+      "engineering_threshold": {"type": "fraction_of_b_median", "value": 0.1},
+      "predicted_direction": "two_sided",
+      "direction_labels": {"a_lt_b": "dual-trust-adaptive faster", "a_gt_b": "static-round-robin faster"},
+      "sensitivity": ["exclude_fail", "exclude_first_task_lost"]
+    },
+    {
+      "id": "H2b''-a",
+      "kind": "comparison",
+      "family": "confirmatory",
+      "description": "K01 vs K02: retransmission ratio without write_failed retries, repeat3 vs dual-trust-adaptive, shared-network scenario. Tested two-sided; mechanism prediction a_lt_b (repeat3 quarantines the on-off agent). FAIL runs enter with their measured ratio; the denominator is the run.json file size.",
+      "metric": "s2_retransmission_ratio_confirmatory",
+      "runs": {},
+      "a": {"condition_id": "K01", "mode": "dual-trust-adaptive-repeat3"},
+      "b": {"condition_id": "K02", "mode": "dual-trust-adaptive"},
+      "engineering_threshold": {"type": "absolute", "value": 0.01},
+      "predicted_direction": "two_sided",
+      "mechanism_prediction": "a_lt_b",
+      "direction_labels": {"a_lt_b": "repeat3 retransmits less", "a_gt_b": "adaptive retransmits less"}
+    },
+    {
+      "id": "H2b''-b",
+      "kind": "comparison",
+      "family": "confirmatory",
+      "description": "K03 vs K02: retransmission ratio without write_failed retries, verification-driven-fixed vs dual-trust-adaptive, shared-network scenario. Tested two-sided; mechanism prediction a_lt_b (fixed quarantines the on-off agent). FAIL runs enter with their measured ratio; the denominator is the run.json file size.",
+      "metric": "s2_retransmission_ratio_confirmatory",
+      "runs": {},
+      "a": {"condition_id": "K03", "mode": "verification-driven-fixed"},
+      "b": {"condition_id": "K02", "mode": "dual-trust-adaptive"},
+      "engineering_threshold": {"type": "absolute", "value": 0.01},
+      "predicted_direction": "two_sided",
+      "mechanism_prediction": "a_lt_b",
+      "direction_labels": {"a_lt_b": "fixed retransmits less", "a_gt_b": "adaptive retransmits less"}
+    },
+    {
+      "id": "P-H3a'-F1", "kind": "property", "expected_runs": 20, "predicate": "s2_onoff_quarantined",
+      "description": "K01: the on-off agent is quarantined in every run (formal H3a F1 clause), Clopper-Pearson interval.",
+      "runs": {"condition_id": "K01"}
+    },
+    {
+      "id": "P-PM", "kind": "property", "expected_runs": 20, "predicate": "s2_pm_integrity_and_isolation",
+      "description": "K06: formal H1 clauses under repeat3 (integrity and isolation F1 = 1), combined by the S2 rule (a clause that is not evaluable never hides a failed one).",
+      "runs": {"condition_id": "K06"}
+    },
+    {
+      "id": "P-TEMP", "kind": "property", "expected_runs": 20, "predicate": "s2_temp_h2a_with_exposure",
+      "description": "K07: formal H2a predicate under repeat3 on the S1 schedule; exposure (>= 1 window timeout per faulted agent) recorded per run, unexposed runs reported separately.",
+      "runs": {"condition_id": "K07"}
+    },
+    {
+      "id": "P-SH", "kind": "property", "expected_runs": 20, "predicate": "s2_sh_integrity_fpr_faulted_delta_s",
+      "description": "K01: integrity, no honest agent quarantined, faulted honest ΔS = 0; shared_network_degraded prerequisite checked per run and reported.",
+      "runs": {"condition_id": "K01"}
+    },
+    {
+      "id": "P-HET", "kind": "property", "expected_runs": 20, "predicate": "s2_het_integrity_fpr_delta_s",
+      "description": "K08: integrity, neither the slow agent nor another honest agent quarantined, honest ΔS = 0.",
+      "runs": {"condition_id": "K08"}
+    },
+    {
+      "id": "P-ATK[stale-content]", "kind": "property", "expected_runs": 10, "predicate": "s2_atk_four_clauses",
+      "description": "K09: four clauses (integrity; honest not quarantined and ΔS = 0; every injection detected; attacker quarantined), reported clause by clause. Expected rule: adaptive two-condition after 2 attack tasks.",
+      "runs": {"condition_id": "K09"}
+    },
+    {
+      "id": "P-ATK[stale-bundle]", "kind": "property", "expected_runs": 10, "predicate": "s2_atk_four_clauses",
+      "description": "K10: as K09. Evidence is invalid_receipt (not authenticated): the repeat3 gate cannot fire; expected rule adaptive two-condition after 2 attack tasks.",
+      "runs": {"condition_id": "K10"}
+    },
+    {
+      "id": "P-ATK[metadata-tamper-offset]", "kind": "property", "expected_runs": 10, "predicate": "s2_atk_four_clauses",
+      "description": "K11: as K09. Expected rule adaptive two-condition after 2 attack tasks.",
+      "runs": {"condition_id": "K11"}
+    },
+    {
+      "id": "P-ATK[replay]", "kind": "property", "expected_runs": 10, "predicate": "s2_atk_four_clauses",
+      "description": "K12: as K09. Evidence is invalid_receipt (not authenticated): the repeat3 gate cannot fire; expected rule adaptive two-condition after 3 attack tasks (the first task has nothing to replay and is not an injection).",
+      "runs": {"condition_id": "K12"}
+    },
+    {
+      "id": "S2-conditions",
+      "kind": "s2_condition_summary",
+      "description": "Descriptive, every S2 condition by condition_id (a condition without runs is marked missing): completion time, confirmatory FPR, CP1 FPR, honest deprioritized agent-runs, quarantine rules, write_failed and the requeue identity, retransmission ratios, detection (rate over injections minus write_failed collisions; collisions and injections without a result reported). write_failed results are also reported per agent for K04, K05 and X01 (review G7).",
+      "write_failed_by_agent_for": ["K04", "K05", "X01"]
+    },
+    {
+      "id": "X01-greedy-round-robin",
+      "kind": "descriptive_by_mode",
+      "description": "Exploratory: greedy-round-robin (X01) next to static-round-robin (K05) and dual-trust-adaptive (K04) on the heterogeneous scenario (H2b' is interpreted together with it).",
+      "runs": {"condition_id": ["X01", "K05", "K04"]}
+    }
+  ],
+  "s2_locked_parameters": {
+    "note": "Copied at lock from the orchestration lock appendix S2-LOCKED-PARAMETERS.json (same values); null until then, and the analysis refuses.",
+    "het_executable": true,
+    "het_rate_limit_bytes_per_second": 1048576,
+    "budgets_seconds": {"centre": 60, "g01": 110, "g02": 1170, "g03": 90, "g04": 20, "g05": 30, "g06": 30, "g07": 20, "het": 60, "slow3": 50, "temp-s1": 50}
+  },
+  "s2_conditions": {
+    "B01": {"scenario": "persistent-malicious", "mode": "dual-trust-adaptive", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "B02": {"scenario": "persistent-malicious", "mode": "dual-trust-adaptive", "variant": "s2-flags", "budget_class": "centre", "expected_runs": 5},
+    "G01": {"scenario": "persistent-malicious", "mode": "dual-trust-adaptive", "variant": "s2-scale-g01", "budget_class": "g01", "expected_runs": 5},
+    "G02": {"scenario": "persistent-malicious", "mode": "dual-trust-adaptive", "variant": "s2-scale-g02", "budget_class": "g02", "expected_runs": 5},
+    "G03": {"scenario": "persistent-malicious", "mode": "dual-trust-adaptive", "variant": "s2-scale-g03", "budget_class": "g03", "expected_runs": 5},
+    "G04": {"scenario": "persistent-malicious", "mode": "dual-trust-adaptive", "variant": "s2-scale-g04", "budget_class": "g04", "expected_runs": 5},
+    "G05": {"scenario": "persistent-malicious", "mode": "dual-trust-adaptive", "variant": "s2-scale-g05", "budget_class": "g05", "expected_runs": 5},
+    "G06": {"scenario": "persistent-malicious", "mode": "dual-trust-adaptive", "variant": "s2-scale-g06", "budget_class": "g06", "expected_runs": 5},
+    "G07": {"scenario": "persistent-malicious", "mode": "dual-trust-adaptive", "variant": "s2-scale-g07", "budget_class": "g07", "expected_runs": 5},
+    "K01": {"scenario": "shared-network-fault-with-malicious-control", "mode": "dual-trust-adaptive-repeat3", "variant": "full", "budget_class": "centre", "expected_runs": 20},
+    "K02": {"scenario": "shared-network-fault-with-malicious-control", "mode": "dual-trust-adaptive", "variant": "full", "budget_class": "centre", "expected_runs": 20},
+    "K03": {"scenario": "shared-network-fault-with-malicious-control", "mode": "verification-driven-fixed", "variant": "full", "budget_class": "centre", "expected_runs": 20},
+    "K04": {"scenario": "heterogeneous-slow-honest", "mode": "dual-trust-adaptive", "variant": "full", "budget_class": "het", "expected_runs": 20},
+    "K05": {"scenario": "heterogeneous-slow-honest", "mode": "static-round-robin", "variant": "full", "budget_class": "het", "expected_runs": 20},
+    "K06": {"scenario": "persistent-malicious", "mode": "dual-trust-adaptive-repeat3", "variant": "full", "budget_class": "centre", "expected_runs": 20},
+    "K07": {"scenario": "temporary-timeout-and-recovery", "mode": "dual-trust-adaptive-repeat3", "variant": "full", "budget_class": "temp-s1", "expected_runs": 20},
+    "K08": {"scenario": "heterogeneous-slow-honest", "mode": "dual-trust-adaptive-repeat3", "variant": "full", "budget_class": "het", "expected_runs": 20},
+    "K09": {"scenario": "stale-content", "mode": "dual-trust-adaptive-repeat3", "variant": "full", "budget_class": "centre", "expected_runs": 10},
+    "K10": {"scenario": "stale-bundle", "mode": "dual-trust-adaptive-repeat3", "variant": "full", "budget_class": "centre", "expected_runs": 10},
+    "K11": {"scenario": "metadata-tamper-offset", "mode": "dual-trust-adaptive-repeat3", "variant": "full", "budget_class": "centre", "expected_runs": 10},
+    "K12": {"scenario": "replay", "mode": "dual-trust-adaptive-repeat3", "variant": "full", "budget_class": "centre", "expected_runs": 10},
+    "T01": {"scenario": "normal", "mode": "dual-trust-adaptive", "variant": "cp1-topology", "budget_class": "cp1-topology", "expected_runs": 0, "note": "not implemented (netem / CP1 topology): no run expected"},
+    "T02": {"scenario": "persistent-malicious", "mode": "dual-trust-adaptive", "variant": "cp1-topology", "budget_class": "cp1-topology", "expected_runs": 0, "note": "not implemented (netem / CP1 topology): no run expected"},
+    "X01": {"scenario": "heterogeneous-slow-honest", "mode": "greedy-round-robin", "variant": "full", "budget_class": "het", "expected_runs": 10},
+    "X02": {"scenario": "persistent-malicious", "mode": "static-round-robin", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X03": {"scenario": "persistent-malicious", "mode": "performance-only", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X04": {"scenario": "persistent-malicious", "mode": "verification-only", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X05": {"scenario": "persistent-malicious", "mode": "cp1-fixed", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X06": {"scenario": "persistent-malicious", "mode": "cp1-additive", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X08": {"scenario": "heterogeneous-slow-honest", "mode": "performance-only", "variant": "full", "budget_class": "het", "expected_runs": 5},
+    "X09": {"scenario": "heterogeneous-slow-honest", "mode": "verification-only", "variant": "full", "budget_class": "het", "expected_runs": 5},
+    "X10": {"scenario": "heterogeneous-slow-honest", "mode": "cp1-fixed", "variant": "full", "budget_class": "het", "expected_runs": 5},
+    "X11": {"scenario": "heterogeneous-slow-honest", "mode": "cp1-additive", "variant": "full", "budget_class": "het", "expected_runs": 5},
+    "X12": {"scenario": "shared-network-fault-with-malicious-control", "mode": "static-round-robin", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X13": {"scenario": "shared-network-fault-with-malicious-control", "mode": "performance-only", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X14": {"scenario": "shared-network-fault-with-malicious-control", "mode": "verification-only", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X15": {"scenario": "shared-network-fault-with-malicious-control", "mode": "cp1-fixed", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X16": {"scenario": "shared-network-fault-with-malicious-control", "mode": "cp1-additive", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X17": {"scenario": "stale-content", "mode": "dual-trust-adaptive", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X18": {"scenario": "stale-content", "mode": "cp1-fixed", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X19": {"scenario": "stale-bundle", "mode": "dual-trust-adaptive", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X20": {"scenario": "stale-bundle", "mode": "cp1-fixed", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X21": {"scenario": "metadata-tamper-offset", "mode": "dual-trust-adaptive", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X22": {"scenario": "metadata-tamper-offset", "mode": "cp1-fixed", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X23": {"scenario": "metadata-tamper-index", "mode": "dual-trust-adaptive", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X24": {"scenario": "metadata-tamper-index", "mode": "cp1-fixed", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X25": {"scenario": "metadata-tamper-session", "mode": "dual-trust-adaptive", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X26": {"scenario": "metadata-tamper-session", "mode": "cp1-fixed", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X27": {"scenario": "replay", "mode": "dual-trust-adaptive", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X28": {"scenario": "replay", "mode": "cp1-fixed", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X29": {"scenario": "forged-completion", "mode": "dual-trust-adaptive", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X30": {"scenario": "forged-completion", "mode": "cp1-fixed", "variant": "full", "budget_class": "centre", "expected_runs": 5},
+    "X31": {"scenario": "slow-fixed-3s", "mode": "dual-trust-adaptive", "variant": "full", "budget_class": "slow3", "expected_runs": 5},
+    "X32": {"scenario": "persistent-malicious", "mode": "dual-trust-adaptive", "variant": "netem-delay50", "budget_class": "netem-delay50", "expected_runs": 0, "note": "not implemented (netem / CP1 topology): no run expected"},
+    "X33": {"scenario": "persistent-malicious", "mode": "dual-trust-adaptive", "variant": "netem-loss05", "budget_class": "netem-loss05", "expected_runs": 0, "note": "not implemented (netem / CP1 topology): no run expected"},
+    "X34": {"scenario": "persistent-malicious", "mode": "dual-trust-adaptive", "variant": "netem-rate20", "budget_class": "netem-rate20", "expected_runs": 0, "note": "not implemented (netem / CP1 topology): no run expected"}
+  },
+  "s2_reserved_conditions": {"X07": "identical to K05 (HET, static-round-robin, full); not run, its descriptive data come from K05"},
+  "s2_het_dependent": ["H2b'", "P-HET", "X01-greedy-round-robin"]
+}

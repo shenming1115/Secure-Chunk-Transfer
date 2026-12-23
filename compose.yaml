@@ -1,0 +1,32 @@
+services:
+  nats:
+    image: nats:2.11-alpine
+    command: ["-js", "-m", "8222", "--store_dir", "/data"]
+    ports: ["4222:4222", "8222:8222"]
+    volumes: ["nats-data:/data"]
+  sender:
+    build: .
+    entrypoint: ["/usr/local/bin/sender"]
+    command: ["-file", "/experiment/sample.bin", "-listen", ":9000", "-debug-listen", ":6060"]
+    volumes: ["./experiment:/experiment:ro"]
+    ports: ["9000:9000", "6060:6060"]
+  receiver:
+    build: .
+    entrypoint: ["/usr/local/bin/receiver"]
+    command: ["-out", "/experiment/received.bin", "-manifest", "/experiment/transfer-manifest.json", "-listen", ":9001", "-ledger", "/experiment/receiver-ledger.json", "-debug-listen", ":6061"]
+    environment: ["TRANSFER_SECRET=${TRANSFER_SECRET:-dev-secret}"]
+    volumes: ["./experiment:/experiment"]
+    ports: ["9001:9001", "6061:6061"]
+  agent-a:
+    build: .
+    entrypoint: ["/usr/local/bin/agent"]
+    command: ["-id", "agent-a", "-nats", "nats://nats:4222", "-jetstream", "-workers", "4", "-debug-listen", ":6062"]
+    depends_on: ["nats", "sender", "receiver"]
+  agent-b:
+    build: .
+    entrypoint: ["/usr/local/bin/agent"]
+    command: ["-id", "agent-b", "-nats", "nats://nats:4222", "-jetstream", "-workers", "4"]
+    depends_on: ["nats", "sender", "receiver"]
+volumes:
+  nats-data: {}
+

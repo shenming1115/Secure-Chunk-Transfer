@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Session · transferctl</title>
+  <link rel="icon" type="image/svg+xml" href="/session-icon.svg">
+  <link rel="stylesheet" href="/session.css">
+  <link rel="stylesheet" href="/session-topology.css">
+  <script type="module" src="/session.js"></script>
+</head>
+<body>
+  <main id="boot-loading" class="boot-loading" aria-label="Checking local session" aria-busy="true">
+    <div class="boot-header"><strong>transferctl</strong></div>
+    <div class="boot-content"><p id="boot-message" role="status">Checking local access…</p><button id="boot-retry" class="small-button" hidden>Retry</button><div class="skeleton skeleton-status" aria-hidden="true"></div><div class="skeleton-flow-toolbar" aria-hidden="true"><div class="skeleton"></div></div><div class="skeleton skeleton-flow" aria-hidden="true"></div><div class="skeleton skeleton-receivers" aria-hidden="true"></div></div>
+  </main>
+  <main id="login-view" class="login-shell" hidden>
+    <section class="login-card" aria-labelledby="login-title">
+      <h1 id="login-title">transferctl</h1>
+      <p class="login-intro">Open a read-only session.</p>
+      <form id="login-form" method="post" action="/api/session">
+        <label for="console-token">Access token</label>
+        <input id="console-token" name="token" type="password" autocomplete="off" spellcheck="false" required>
+        <button id="login-button" class="primary" type="submit">Open session</button>
+      </form>
+      <p id="login-message" class="muted" role="status">Use the token file printed by transferctl. The token is never stored in this browser.</p>
+    </section>
+  </main>
+  <div id="app-view" class="app-shell" hidden>
+    <a class="skip-link" href="#main-content">Skip to session content</a>
+    <header class="topbar">
+      <a class="brand" href="#overview">transferctl</a>
+      <button id="session-id-copy" class="session-identity" aria-label="Copy full session ID"><span id="session-id" class="mono">—</span></button>
+      <span id="mode-badge" class="mode-badge">—</span>
+      <button id="integrity-toggle" class="integrity-toggle" aria-expanded="false" aria-controls="integrity-panel">Checking integrity</button>
+      <div class="header-actions">
+        <label class="theme-label"><span class="visually-hidden">Theme</span><select id="theme-choice" aria-label="Theme"><option value="light" selected>Light</option><option value="dark">Dark</option><option value="system">System</option></select></label>
+        <button id="presentation-button" class="small-button" aria-pressed="false">Presentation</button>
+        <button id="logout-button" class="text-button">Sign out</button>
+      </div>
+    </header>
+    <aside class="sidebar">
+      <div class="sidebar-content">
+        <button id="nav-toggle" class="nav-toggle icon-button" aria-label="Collapse navigation" aria-expanded="true" title="Collapse navigation"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4v12M9 5l-4 5 4 5M13 5h3M13 10h3M13 15h3"/></svg></button>
+        <nav aria-label="Session views">
+          <button class="nav-item active" data-view="overview" aria-label="Overview 1" aria-keyshortcuts="1" aria-current="page"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3h6v6H3zM12 3h5v6h-5zM3 12h6v5H3zM12 12h5v5h-5z"/></svg><span>Overview</span> <kbd>1</kbd></button>
+          <button class="nav-item" data-view="timeline" aria-label="Timeline 2" aria-keyshortcuts="2"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 16V4M3 16h14M6 13V9M10 13V5M14 13v-3"/></svg><span>Timeline</span> <kbd>2</kbd></button>
+          <button class="nav-item" data-view="agents" aria-label="Agents 3" aria-keyshortcuts="3"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="6" r="3"/><path d="M4 17v-2a6 6 0 0 1 12 0v2"/></svg><span>Agents</span> <kbd>3</kbd></button>
+          <button class="nav-item" data-view="inspector" aria-label="Events 4" aria-keyshortcuts="4"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h12v14H4zM7 7h6M7 10h6M7 13h4"/></svg><span>Events</span> <kbd>4</kbd></button>
+        </nav>
+        <div class="sidebar-bottom"><span>Read-only</span><button id="shortcuts-button" class="text-button" aria-label="Keyboard shortcuts">?</button></div>
+      </div>
+    </aside>
+    <main id="main-content" class="workspace" tabindex="-1">
+      <div class="page-content">
+        <section id="session-loading" class="loading-state" aria-label="Loading session" hidden><p id="session-loading-progress" class="loading-progress" role="status">Verifying event chain · 0%</p><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-flow"></div><div class="skeleton skeleton-line"></div></section>
+        <section id="session-empty" class="empty-state" hidden><h1>Waiting for session data</h1><p>Open a replay directory or wait for the coordinator to write its first event.</p></section>
+        <section id="session-error" class="empty-state error-state" role="alert" hidden><h1>Session could not be read</h1><p id="session-error-detail">Check the local service and evidence files, then refresh.</p></section>
+        <section id="overview-view" class="view-panel" aria-label="Overview 1" aria-keyshortcuts="1">
+          <h1 class="view-title">Overview</h1>
+          <div id="summary-strip" class="summary-strip" aria-label="Session status"></div>
+          <section id="topology-panel" class="flow-region" aria-label="Observed transfer flow">
+            <div class="flow-toolbar"><h2>Flow</h2><span id="topology-state" class="muted">Waiting for observations</span><div class="flow-view-controls"><div class="segmented-control" aria-label="Flow renderer"><button id="topology-mode-3d" aria-pressed="true">3D</button><button id="topology-mode-2d" aria-pressed="false">2D</button></div><button id="topology-zoom-out" class="icon-button" aria-label="Zoom out">−</button><button id="topology-zoom-in" class="icon-button" aria-label="Zoom in">+</button><button id="topology-reset" class="small-button">Reset view</button></div></div>
+            <div class="flow-event-key" aria-label="Recorded event animation legend"><span><i class="flow-key-assignment" aria-hidden="true"></i>Assigned upload</span><span><i class="swatch completed" aria-hidden="true"></i>Completed chunk</span><span><i class="swatch rejected" aria-hidden="true"></i>Rejected upload</span><span><i class="swatch timeout" aria-hidden="true"></i>Failed or timed out upload</span></div>
+            <div id="topology-stage" class="flow-stage" role="group" tabindex="0" aria-describedby="topology-motion topology-scope"><div id="topology-node-list" class="flow-label-overlay" aria-label="Flow nodes"></div></div>
+            <div class="flow-playback"><button id="topology-play" class="small-button" aria-pressed="false">Play</button><label><span class="visually-hidden">Replay speed</span><select id="topology-speed"><option value="1">1×</option><option value="4">4×</option><option value="16">16×</option></select></label><input id="topology-time" type="range" min="0" max="1000" value="1000" step="1" aria-label="Flow replay time"><output id="topology-cursor" for="topology-time">—</output><button id="topology-follow" class="small-button" aria-pressed="true" hidden>Follow live</button></div>
+            <div class="flow-caption"><p id="topology-scope">Blocks replay recorded events; counters follow event timestamps.</p><span id="topology-sampling">showing 0 of 0</span><span id="topology-motion" class="visually-hidden">Fixed initial view. Drag to rotate, scroll to zoom; Reset view restores the camera. Nodes and evidence links are keyboard accessible.</span><a class="flow-license" href="/vendor/three/LICENSE" target="_blank" rel="noopener noreferrer">three.js · MIT</a></div>
+            <div id="topology-tooltip" class="flow-tooltip" hidden><p id="topology-detail"></p><button id="topology-inspect" class="text-button">View events</button></div>
+          </section>
+          <section class="receivers-section" aria-labelledby="receivers-title"><h2 id="receivers-title">Receivers</h2><div id="lane-list" class="receiver-table"></div></section>
+          <section id="receiver-observation-section" hidden><h2>Receiver observations</h2><div id="receiver-observations"></div></section>
+          <section class="diagnostics-section" aria-label="Diagnostics"><div class="diagnostic-header"><details id="diagnostic-findings"><summary id="diagnostic-summary">Waiting for checks</summary><div id="diagnostic-list"></div><details id="diagnostic-more" hidden><summary>Show all</summary><div id="diagnostic-more-list"></div></details></details><details id="diagnostic-rules"><summary>Rules checked</summary><ol id="diagnostic-rule-list"></ol></details></div></section>
+        </section>
+        <section id="timeline-view" class="view-panel" aria-label="Timeline 2" aria-keyshortcuts="2" hidden>
+          <div class="view-heading"><h1>Timeline</h1><span id="timeline-range" class="muted">UTC</span><div class="toolbar-actions"><button id="timeline-prev" class="small-button" aria-label="Previous time window">Previous</button><label><span class="visually-hidden">Time window</span><select id="timeline-zoom"><option value="30">30 seconds</option><option value="60" selected>60 seconds</option><option value="120">2 minutes</option><option value="300">5 minutes</option><option value="all">All</option></select></label><button id="timeline-next" class="small-button" aria-label="Next time window">Next</button><button id="timeline-reset" class="small-button">Reset</button></div></div>
+          <div class="timeline-legend" aria-label="Outcome legend"><span><i class="swatch completed"></i>Completed</span><span><i class="swatch rejected"></i>Rejected</span><span><i class="swatch failed"></i>Failed</span><span><i class="swatch timeout"></i>Timeout / stale</span></div>
+          <div id="timeline-chart" class="timeline-chart" aria-label="Results and state changes over time"></div><p id="timeline-hover" class="timeline-hover">Drag to select a time range. Double-click to reset.</p><div id="marker-list" class="marker-list"></div>
+        </section>
+        <section id="agents-view" class="view-panel" aria-label="Agents 3" aria-keyshortcuts="3" hidden><div class="view-heading"><h1>Agents</h1><div class="agent-chart-legend"><span><i class="swatch security"></i>Security Trust · solid</span><span><i class="swatch operational"></i>Operational Reliability · dashed</span></div></div><p id="agent-chart-description" class="agent-explanation">Lines connect recorded samples. Hover values use the last recorded observation, never interpolation. State markers sit above each chart.</p><div id="agent-list" class="agent-list"></div></section>
+        <section id="inspector-view" class="view-panel" aria-label="Events 4" aria-keyshortcuts="4" hidden>
+          <div class="view-heading"><h1>Events</h1><span id="event-count" class="muted">—</span></div>
+          <div class="filter-toolbar"><label>Lane<select id="filter-lane"><option value="">All</option></select></label><label>Agent<select id="filter-agent"><option value="">All</option></select></label><label>Chunk<input id="filter-chunk" type="number" min="0" placeholder="All"></label><label>Type<select id="filter-type"><option value="">All</option></select></label><label>Reason<select id="filter-reason"><option value="">All</option></select></label><label class="event-search">Search<input id="filter-search" type="search" placeholder="Search events" autocomplete="off"></label><button id="clear-filters" class="small-button">Clear</button></div>
+          <p id="event-time-filter" class="event-time-filter"></p>
+          <div id="event-scroll" class="event-scroll" tabindex="0" aria-label="Event results"><table class="virtual-table"><thead><tr><th scope="col">UTC time</th><th scope="col">Lane / Agent</th><th scope="col">Chunk · attempt</th><th scope="col">Type</th><th scope="col">Result / reason</th><th scope="col">Duration</th></tr></thead><tbody id="event-list"></tbody></table></div>
+          <p id="events-empty" class="empty-state" hidden>No events match these filters. Clear the filters or inspect another time range.</p>
+          <aside id="chunk-history" class="event-drawer" aria-labelledby="event-detail-title" hidden><div class="drawer-header"><h2 id="event-detail-title">Event details</h2><button id="close-history" class="icon-button" aria-label="Close event details">×</button></div><h3 id="chunk-title">Attempt history</h3><ol id="attempt-list"></ol><div class="drawer-subheading"><h3>Sanitized event projection</h3><button id="copy-event-json" class="small-button">Copy JSON</button></div><pre id="event-json" class="event-json" tabindex="0"></pre></aside>
+        </section>
+        <footer class="page-footer"><span id="evidence-size">—</span><span id="refresh-status" role="status">Waiting for data</span><button id="refresh-button" class="text-button">Refresh</button></footer>
+      </div>
+    </main>
+    <section id="integrity-panel" class="integrity-panel" aria-label="Evidence integrity details" hidden><div id="integrity-banner"><h2 id="integrity-title">Evidence integrity</h2><p id="integrity-detail">Chain and MAC verification are reported separately.</p><div class="integrity-badges"><span id="chain-badge" class="badge">Chain —</span><span id="mac-badge" class="badge">MAC —</span></div></div><ul id="warning-list"></ul></section>
+    <dialog id="shortcuts-dialog" class="shortcuts-dialog" aria-labelledby="shortcuts-title"><div class="drawer-header"><h2 id="shortcuts-title">Keyboard shortcuts</h2><button id="close-shortcuts" class="icon-button" aria-label="Close keyboard shortcuts">×</button></div><dl><div><dt><kbd>1</kbd>–<kbd>4</kbd></dt><dd>Switch views</dd></div><div><dt><kbd>/</kbd></dt><dd>Search events</dd></div><div><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>Step through replay</dd></div><div><dt><kbd>Space</kbd></dt><dd>Play or pause</dd></div><div><dt><kbd>Esc</kbd></dt><dd>Close details</dd></div><div><dt><kbd>?</kbd></dt><dd>Show shortcuts</dd></div></dl></dialog>
+    <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "schema_version": "cp2-controlled-scenario/v1",
+  "scenario_id": "slow-honest-vs-malicious",
+  "scenario_family": "dual-trust-distinction",
+  "description": "Separates a slow honest Agent from a persistent integrity-fault Agent.",
+  "environment": "local controlled experiment",
+  "input_file": {"generator": "deterministic-pattern-v1", "size_bytes": 16777216, "content_seed": 24018566},
+  "chunk_size_bytes": 262144,
+  "agents": [
+    {"agent_id": "mixed-security-agent", "replica_set": "r1", "failure_domain": "local-a", "concurrency": 2},
+    {"agent_id": "mixed-operational-agent", "replica_set": "r1", "failure_domain": "local-b", "concurrency": 2},
+    {"agent_id": "mixed-honest-agent", "replica_set": "r1", "failure_domain": "local-c", "concurrency": 2}
+  ],
+  "modes": ["performance-only", "verification-only", "verification-driven-fixed", "dual-trust-adaptive", "dual-trust-adaptive-prediction"],
+  "fault_plan": [
+    {"fault_id": "invalid-delivery", "kind": "repeated_invalid_delivery", "agent_id": "mixed-security-agent", "class": "security", "rate": 1.0},
+    {"fault_id": "slow-honest", "kind": "slow_honest", "agent_id": "mixed-operational-agent", "class": "operational", "delay_ms": 8000}
+  ],
+  "repetitions": 20,
+  "warmup": {"runs": 1, "discard_from_aggregation": true},
+  "runtime": {"lease_ms": 2000, "timeout_ms": 90000, "retry_limit": 8, "tick_ms": 250, "concurrency": 2},
+  "features": {"encryption": false, "merkle_mode": "full-list", "capability_mode": "disabled", "identity_mode": "legacy-authenticated", "storage_profile": "replicated", "diversity_enabled": false, "network_profile": "loopback-controlled"},
+  "seed": 24020566,
+  "fault_oracle": {"available": true, "agents": [{"agent_id": "mixed-security-agent", "class": "security", "label": "persistent_integrity_attacker"}, {"agent_id": "mixed-operational-agent", "class": "operational", "label": "slow_honest"}, {"agent_id": "mixed-honest-agent", "class": "healthy", "label": "honest"}]}
+}

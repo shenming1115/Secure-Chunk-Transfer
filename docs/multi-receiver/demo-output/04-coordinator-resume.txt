@@ -1,0 +1,41 @@
+$ scripts/multi-receiver-demo.sh -R -s 48 -c 1024
+[demo 13:14:46] work directory: /tmp/claude-0/-home-user-capstone-transfer/3db9216b-f39a-50f9-b69c-196a6c5df62b/scratchpad/run-04-coordinator-resume
+[demo 13:14:46] building binaries
+[demo 13:14:48] starting NATS JetStream on 127.0.0.1:24222
+[demo 13:14:48] creating 48 MiB random source file
+[demo 13:14:49] source sha256=42fd419b7b226f399129379fffd3d54f8471955ac4d6a8133650b05f3d59ec06
+[demo 13:14:49] starting sender (key envelopes for: r1,r2,r3)
+[demo 13:14:49] manifest recipients: ["r1","r2","r3"]  envelopes: 3  chunks: 48
+[demo 13:14:50] started 3 receivers
+[demo 13:14:50] started 3 agents
+[demo 13:14:51] starting coordinator: -receivers r1=http://127.0.0.1:29001,r2=http://127.0.0.1:29002,r3=http://127.0.0.1:29003
+[demo 13:14:51] coordinator killed (SIGKILL) mid-transfer; per-receiver progress before restart:
+  r1: 5 chunks completed in first run; checkpoint /tmp/claude-0/-home-user-capstone-transfer/3db9216b-f39a-50f9-b69c-196a6c5df62b/scratchpad/run-04-coordinator-resume/coordinator-checkpoint.json.r1
+  r2: 2 chunks completed in first run; checkpoint /tmp/claude-0/-home-user-capstone-transfer/3db9216b-f39a-50f9-b69c-196a6c5df62b/scratchpad/run-04-coordinator-resume/coordinator-checkpoint.json.r2
+  r3: 1 chunks completed in first run; checkpoint /tmp/claude-0/-home-user-capstone-transfer/3db9216b-f39a-50f9-b69c-196a6c5df62b/scratchpad/run-04-coordinator-resume/coordinator-checkpoint.json.r3
+[demo 13:14:51] restarting coordinator with -resume
+  LANE_RESUME receiver=r1 completed=9 receiver_verified=9
+  LANE_RESUME receiver=r2 completed=2 receiver_verified=2
+  LANE_RESUME receiver=r3 completed=1 receiver_verified=1
+[demo 13:14:58] coordinator exit code: 0
+  MULTI_RECEIVER session=72ce61f631804611ce10e8e78cb62bb4 receivers=r1,r2,r3 mode=dual-trust-adaptive policy=dual-trust-adaptive
+  LANE_FINAL_VERIFY_OK receiver=r1 session=72ce61f631804611ce10e8e78cb62bb4 blake3=2267a2b6805a0538bdc74583cb48b7ee515934ba17e343fd7fdb0d46118561b8
+  LANE_FINAL_VERIFY_OK receiver=r2 session=72ce61f631804611ce10e8e78cb62bb4 blake3=2267a2b6805a0538bdc74583cb48b7ee515934ba17e343fd7fdb0d46118561b8
+  LANE_FINAL_VERIFY_OK receiver=r3 session=72ce61f631804611ce10e8e78cb62bb4 blake3=2267a2b6805a0538bdc74583cb48b7ee515934ba17e343fd7fdb0d46118561b8
+  LANE_SUMMARY receiver=r1 status=verified reason= total=48 completed=48 rejected=0 failed=0 stale=3 timeouts=0 requeues=0 blake3=2267a2b6805a0538bdc74583cb48b7ee515934ba17e343fd7fdb0d46118561b8
+  LANE_SUMMARY receiver=r2 status=verified reason= total=48 completed=48 rejected=0 failed=0 stale=0 timeouts=0 requeues=0 blake3=2267a2b6805a0538bdc74583cb48b7ee515934ba17e343fd7fdb0d46118561b8
+  LANE_SUMMARY receiver=r3 status=verified reason= total=48 completed=48 rejected=0 failed=0 stale=0 timeouts=0 requeues=0 blake3=2267a2b6805a0538bdc74583cb48b7ee515934ba17e343fd7fdb0d46118561b8
+  agent summary agent=a1 state=healthy assigned=43 completed=41 rejected=0 failed=0 timeout=0 stale=1 quarantined=false security_trust=1.000 operational_reliability=1.000 performance_score=0.866
+  agent summary agent=a2 state=healthy assigned=51 completed=49 rejected=0 failed=0 timeout=0 stale=2 quarantined=false security_trust=1.000 operational_reliability=1.000 performance_score=0.900
+  agent summary agent=a3 state=healthy assigned=51 completed=49 rejected=0 failed=0 timeout=0 stale=0 quarantined=false security_trust=1.000 operational_reliability=1.000 performance_score=0.890
+  MULTI_RECEIVER_FINAL_OK session=72ce61f631804611ce10e8e78cb62bb4 verified=3/3
+agent chunk cache: hits=43 misses(Sender fetches)=101 lane_assignments=132
+
+RECV   STATUS     SHA256                                                             MATCH
+r1     verified   42fd419b7b226f399129379fffd3d54f8471955ac4d6a8133650b05f3d59ec06   YES
+r2     verified   42fd419b7b226f399129379fffd3d54f8471955ac4d6a8133650b05f3d59ec06   YES
+r3     verified   42fd419b7b226f399129379fffd3d54f8471955ac4d6a8133650b05f3d59ec06   YES
+source sha256: 42fd419b7b226f399129379fffd3d54f8471955ac4d6a8133650b05f3d59ec06
+receivers with matching SHA-256: 3/3
+RESULT: PASS
+[exit code 0]

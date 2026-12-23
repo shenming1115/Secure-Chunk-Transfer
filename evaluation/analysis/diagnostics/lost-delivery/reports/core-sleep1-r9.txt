@@ -1,0 +1,11 @@
+run: core-sleep1/r9  (coordinator_exit=0)  transport: core NATS
+
+agent evil-agent: SUB 01:32:24.070957; published 3 (before SUB: 0); delivered by server 3
+
+agent normal-agent: SUB 01:32:24.070063; published 6 (before SUB: 0); delivered by server 6
+
+agent second-honest-agent: SUB 01:32:24.070320; published 6 (before SUB: 0); delivered by server 6
+
+agent third-honest-agent: SUB 01:32:24.072185; published 4 (before SUB: 0); delivered by server 4
+
+SUMMARY never_processed=0 mapping_inconsistencies=0 

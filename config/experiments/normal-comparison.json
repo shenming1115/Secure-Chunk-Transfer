@@ -1,0 +1,21 @@
+{
+  "schema_version": "cp2-controlled-scenario/v1",
+  "scenario_id": "normal-comparison",
+  "scenario_family": "normal-baseline",
+  "description": "Healthy-Agent comparison across the three baselines and the supplementary prediction variant.",
+  "environment": "local controlled experiment",
+  "input_file": {"generator": "deterministic-pattern-v1", "size_bytes": 16777216, "content_seed": 24018566},
+  "chunk_size_bytes": 262144,
+  "agents": [
+    {"agent_id": "agent-good", "replica_set": "r1", "failure_domain": "local-a", "concurrency": 2},
+    {"agent_id": "agent-good-2", "replica_set": "r1", "failure_domain": "local-b", "concurrency": 2}
+  ],
+  "modes": ["performance-only", "verification-only", "verification-driven-fixed", "dual-trust-adaptive", "dual-trust-adaptive-prediction"],
+  "fault_plan": [],
+  "repetitions": 20,
+  "warmup": {"runs": 1, "discard_from_aggregation": true},
+  "runtime": {"lease_ms": 10000, "timeout_ms": 60000, "retry_limit": 8, "tick_ms": 250, "concurrency": 2},
+  "features": {"encryption": false, "merkle_mode": "full-list", "capability_mode": "disabled", "identity_mode": "legacy-authenticated", "storage_profile": "replicated", "diversity_enabled": false, "network_profile": "loopback-controlled"},
+  "seed": 24018566,
+  "fault_oracle": {"available": true, "agents": [{"agent_id": "agent-good", "class": "healthy", "label": "honest"}, {"agent_id": "agent-good-2", "class": "healthy", "label": "honest"}]}
+}

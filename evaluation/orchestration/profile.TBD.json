@@ -1,0 +1,105 @@
+{
+  "schema": "formal-linux-profile-v1",
+  "approved_for": null,
+  "review_receipt": null,
+  "clock": {
+    "uncertainty_seconds": null,
+    "evidence_sha256": null
+  },
+  "guard": {
+    "poll_seconds": null,
+    "max_sample_gap_seconds": null,
+    "mem_available_min_kib": null,
+    "cpu_some_avg10": null,
+    "memory_full_avg10": null,
+    "io_full_avg10": null,
+    "consecutive_samples": null
+  },
+  "timeouts": {
+    "command_seconds": null,
+    "fixture_seconds": null,
+    "teardown_seconds": null,
+    "startup_total_seconds": null
+  },
+  "pilot_budget_seconds": null,
+  "formal_budget_seconds": null,
+  "resources": {
+    "sg_sender": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    },
+    "sg_guard": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    },
+    "sg_fixture": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    },
+    "dc_guard": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    },
+    "dc_slice": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    },
+    "dc_fixture": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    },
+    "dc_prepare": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    },
+    "dc_nats": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    },
+    "dc_receiver": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    },
+    "dc_agent": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    },
+    "dc_coordinator": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    }
+  }
+}

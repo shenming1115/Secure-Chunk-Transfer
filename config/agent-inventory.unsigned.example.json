@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "generation": 1,
+  "agents": [
+    {"agent_id": "agent-a", "failure_domain": "zone-a", "host_group": "host-a", "network_segment": "net-a", "storage_class": "ssd"},
+    {"agent_id": "agent-b", "failure_domain": "zone-b", "host_group": "host-b", "network_segment": "net-b", "storage_class": "ssd"},
+    {"agent_id": "agent-c", "failure_domain": "zone-c", "host_group": "host-c", "network_segment": "net-c", "storage_class": "ssd"}
+  ],
+  "hmac_sha256": ""
+}

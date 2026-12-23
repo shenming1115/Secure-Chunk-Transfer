@@ -1,0 +1,2 @@
+id,metric,predicted_direction,observed_direction,observed_direction_label,p_holm,alpha,holm_p_below_alpha,effect,ci_low,ci_high,ci_excludes_zero_in_direction,engineering_threshold_value,threshold_met_in_direction,verdict,flags
+S1-H2b,completion_seconds,two_sided,a_gt_b,b_faster,0.926080739192608,0.05,False,0.024841499999997296,-0.1454120000000021,0.12755794999999814,False,1.4867247500000003,False,NOT_SUPPORTED,

@@ -1,0 +1,2334 @@
+{
+  "runs_total": 30,
+  "runs_valid": 30,
+  "runs_pass": 30,
+  "runs_fail": 0,
+  "runs_incomplete": 0,
+  "incomplete": [],
+  "holm_family": [
+    "H2b",
+    "H3b-deprioritized",
+    "H3b-minO"
+  ],
+  "results": [
+    {
+      "id": "H1[verification-only]",
+      "kind": "property",
+      "description": "H1, mode verification-only, judged on its own: every persistent-malicious run passes (a) final integrity (output SHA-256 equals the source) and (b) agent-level isolation F1 = 1 by quarantined state transitions (the malicious agent quarantined, no honest agent quarantined). A single integrity failure makes H1 fail for this mode; the run stays in the data and is never rerun or replaced.",
+      "predicate": "h1_integrity_and_isolation",
+      "role": "",
+      "counts_toward_hypothesis": true,
+      "runs": {
+        "mode": "verification-only",
+        "scenario": [
+          "persistent-malicious"
+        ]
+      },
+      "selected": 10,
+      "successes": 10,
+      "trials": 10,
+      "not_applicable": 0,
+      "not_evaluable": {},
+      "proportion": {
+        "successes": 10,
+        "trials": 10,
+        "estimate": 1.0,
+        "ci_low": 0.6915028921812392,
+        "ci_high": 1.0
+      },
+      "expected_runs": 20,
+      "all_hold": true,
+      "meets_target": false,
+      "integrity_failures": [],
+      "s_drop_evidence": {},
+      "rows": [
+        {
+          "run_id": "persistent-malicious-verification-only-full-r1",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r10",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r2",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r3",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r4",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r5",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r6",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r7",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r8",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r9",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        }
+      ],
+      "test": "none (property; Clopper-Pearson 95% interval only)"
+    },
+    {
+      "id": "H1[verification-driven-fixed]",
+      "kind": "property",
+      "description": "H1, mode verification-driven-fixed, judged on its own: every persistent-malicious run passes (a) final integrity (output SHA-256 equals the source) and (b) agent-level isolation F1 = 1 by quarantined state transitions (the malicious agent quarantined, no honest agent quarantined). A single integrity failure makes H1 fail for this mode; the run stays in the data and is never rerun or replaced.",
+      "predicate": "h1_integrity_and_isolation",
+      "role": "",
+      "counts_toward_hypothesis": true,
+      "runs": {
+        "mode": "verification-driven-fixed",
+        "scenario": [
+          "persistent-malicious"
+        ]
+      },
+      "selected": 10,
+      "successes": 10,
+      "trials": 10,
+      "not_applicable": 0,
+      "not_evaluable": {},
+      "proportion": {
+        "successes": 10,
+        "trials": 10,
+        "estimate": 1.0,
+        "ci_low": 0.6915028921812392,
+        "ci_high": 1.0
+      },
+      "expected_runs": 20,
+      "all_hold": true,
+      "meets_target": false,
+      "integrity_failures": [],
+      "s_drop_evidence": {},
+      "rows": [
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r1",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r10",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r2",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r3",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r4",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r5",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r6",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r7",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r8",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r9",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        }
+      ],
+      "test": "none (property; Clopper-Pearson 95% interval only)"
+    },
+    {
+      "id": "H1[dual-trust-adaptive]",
+      "kind": "property",
+      "description": "H1, mode dual-trust-adaptive, judged on its own: every persistent-malicious run passes (a) final integrity (output SHA-256 equals the source) and (b) agent-level isolation F1 = 1 by quarantined state transitions (the malicious agent quarantined, no honest agent quarantined). A single integrity failure makes H1 fail for this mode; the run stays in the data and is never rerun or replaced.",
+      "predicate": "h1_integrity_and_isolation",
+      "role": "",
+      "counts_toward_hypothesis": true,
+      "runs": {
+        "mode": "dual-trust-adaptive",
+        "scenario": [
+          "persistent-malicious"
+        ],
+        "variant": "full"
+      },
+      "selected": 10,
+      "successes": 10,
+      "trials": 10,
+      "not_applicable": 0,
+      "not_evaluable": {},
+      "proportion": {
+        "successes": 10,
+        "trials": 10,
+        "estimate": 1.0,
+        "ci_low": 0.6915028921812392,
+        "ci_high": 1.0
+      },
+      "expected_runs": 20,
+      "all_hold": true,
+      "meets_target": false,
+      "integrity_failures": [],
+      "s_drop_evidence": {},
+      "rows": [
+        {
+          "run_id": "persistent-malicious-dual-trust-adaptive-full-r1",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-dual-trust-adaptive-full-r10",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-dual-trust-adaptive-full-r2",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-dual-trust-adaptive-full-r3",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-dual-trust-adaptive-full-r4",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-dual-trust-adaptive-full-r5",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-dual-trust-adaptive-full-r6",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-dual-trust-adaptive-full-r7",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-dual-trust-adaptive-full-r8",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-dual-trust-adaptive-full-r9",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        }
+      ],
+      "test": "none (property; Clopper-Pearson 95% interval only)"
+    },
+    {
+      "id": "H1-negative-control[performance-only]",
+      "kind": "property",
+      "description": "Same predicate as H1 under performance-only; reported as a negative control only.",
+      "predicate": "h1_integrity_and_isolation",
+      "role": "negative control (reported separately, does not count toward H1)",
+      "counts_toward_hypothesis": false,
+      "runs": {
+        "mode": "performance-only",
+        "scenario": [
+          "persistent-malicious"
+        ]
+      },
+      "selected": 0,
+      "successes": 0,
+      "trials": 0,
+      "not_applicable": 0,
+      "not_evaluable": {},
+      "proportion": {
+        "successes": 0,
+        "trials": 0,
+        "estimate": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      "expected_runs": 20,
+      "all_hold": false,
+      "meets_target": false,
+      "integrity_failures": [],
+      "s_drop_evidence": {},
+      "rows": [],
+      "test": "none (property; Clopper-Pearson 95% interval only)"
+    },
+    {
+      "id": "H1-descriptive",
+      "kind": "descriptive_by_mode",
+      "description": "Descriptive, no test: completion time, and the malicious agent's first security failure to its quarantined transition, by mode.",
+      "role": "",
+      "runs": {
+        "scenario": [
+          "persistent-malicious"
+        ],
+        "mode": [
+          "verification-only",
+          "verification-driven-fixed",
+          "dual-trust-adaptive",
+          "performance-only"
+        ]
+      },
+      "by_mode": {
+        "dual-trust-adaptive": {
+          "runs": 10,
+          "completion_seconds": [
+            0.140268,
+            0.143823,
+            0.123566,
+            0.13994,
+            0.140072,
+            0.137408,
+            0.176446,
+            0.170996,
+            0.144947,
+            0.13051
+          ],
+          "security_failure_to_quarantine_seconds": [
+            0.019018,
+            0.03189,
+            0.017488,
+            0.007149,
+            0.005532,
+            0.033369,
+            0.031556,
+            0.028002,
+            0.038578,
+            0.017881
+          ],
+          "malicious_never_quarantined": 0,
+          "malicious_agent_runs": 10,
+          "malicious_quarantined": 10,
+          "honest_quarantined": 0,
+          "malicious_assignments": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "malicious_with_at_most_one_assignment": 0,
+          "malicious_quarantine_rate": 1.0,
+          "completion_seconds_median": 0.14017000000000002,
+          "security_failure_to_quarantine_seconds_median": 0.02351,
+          "completion_seconds_range": [
+            0.123566,
+            0.176446
+          ],
+          "security_failure_to_quarantine_seconds_range": [
+            0.005532,
+            0.038578
+          ]
+        },
+        "verification-driven-fixed": {
+          "runs": 10,
+          "completion_seconds": [
+            0.121981,
+            0.169403,
+            0.151333,
+            0.151963,
+            0.144504,
+            0.134796,
+            0.126412,
+            0.161346,
+            0.148197,
+            0.150292
+          ],
+          "security_failure_to_quarantine_seconds": [
+            0.006044,
+            0.026317,
+            0.013476,
+            0.024431,
+            0.019242,
+            0.020868,
+            0.00634,
+            0.017166,
+            0.007272,
+            0.006871
+          ],
+          "malicious_never_quarantined": 0,
+          "malicious_agent_runs": 10,
+          "malicious_quarantined": 10,
+          "honest_quarantined": 0,
+          "malicious_assignments": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "malicious_with_at_most_one_assignment": 0,
+          "malicious_quarantine_rate": 1.0,
+          "completion_seconds_median": 0.1492445,
+          "security_failure_to_quarantine_seconds_median": 0.015321000000000001,
+          "completion_seconds_range": [
+            0.121981,
+            0.169403
+          ],
+          "security_failure_to_quarantine_seconds_range": [
+            0.006044,
+            0.026317
+          ]
+        },
+        "verification-only": {
+          "runs": 10,
+          "completion_seconds": [
+            0.136543,
+            0.171169,
+            0.142109,
+            0.148379,
+            0.145727,
+            0.162252,
+            0.151522,
+            0.159925,
+            0.185803,
+            0.187135
+          ],
+          "security_failure_to_quarantine_seconds": [
+            0.021742,
+            0.038393,
+            0.029843,
+            0.026975,
+            0.025244,
+            0.036253,
+            0.012972,
+            0.012781,
+            0.013738,
+            0.024356
+          ],
+          "malicious_never_quarantined": 0,
+          "malicious_agent_runs": 10,
+          "malicious_quarantined": 10,
+          "honest_quarantined": 0,
+          "malicious_assignments": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "malicious_with_at_most_one_assignment": 0,
+          "malicious_quarantine_rate": 1.0,
+          "completion_seconds_median": 0.15572350000000001,
+          "security_failure_to_quarantine_seconds_median": 0.0248,
+          "completion_seconds_range": [
+            0.136543,
+            0.187135
+          ],
+          "security_failure_to_quarantine_seconds_range": [
+            0.012781,
+            0.038393
+          ]
+        }
+      },
+      "note": "descriptive; no test"
+    },
+    {
+      "id": "H2a[verification-only]",
+      "kind": "property",
+      "description": "H2a, mode verification-only, judged on its own, temporary-timeout-and-recovery only: the faulted agent's \u0394S = 0 and it is never quarantined. Any \u0394S > 0 is traced to the security evidence in events.jsonl that lowered S and reported with its rate. If the decision traces of a mode carry no S, \u0394S is reported as not computable; no other metric is substituted.",
+      "predicate": "h2a_faulted_delta_s_zero_not_quarantined",
+      "role": "",
+      "counts_toward_hypothesis": true,
+      "runs": {
+        "mode": "verification-only",
+        "scenario": [
+          "temporary-timeout-and-recovery"
+        ]
+      },
+      "selected": 0,
+      "successes": 0,
+      "trials": 0,
+      "not_applicable": 0,
+      "not_evaluable": {},
+      "proportion": {
+        "successes": 0,
+        "trials": 0,
+        "estimate": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      "expected_runs": 20,
+      "all_hold": false,
+      "meets_target": false,
+      "integrity_failures": [],
+      "s_drop_evidence": {},
+      "rows": [],
+      "test": "none (property; Clopper-Pearson 95% interval only)"
+    },
+    {
+      "id": "H2a[verification-driven-fixed]",
+      "kind": "property",
+      "description": "H2a, mode verification-driven-fixed, judged on its own, temporary-timeout-and-recovery only: the faulted agent's \u0394S = 0 and it is never quarantined. Any \u0394S > 0 is traced to the security evidence in events.jsonl that lowered S and reported with its rate. If the decision traces of a mode carry no S, \u0394S is reported as not computable; no other metric is substituted.",
+      "predicate": "h2a_faulted_delta_s_zero_not_quarantined",
+      "role": "",
+      "counts_toward_hypothesis": true,
+      "runs": {
+        "mode": "verification-driven-fixed",
+        "scenario": [
+          "temporary-timeout-and-recovery"
+        ]
+      },
+      "selected": 0,
+      "successes": 0,
+      "trials": 0,
+      "not_applicable": 0,
+      "not_evaluable": {},
+      "proportion": {
+        "successes": 0,
+        "trials": 0,
+        "estimate": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      "expected_runs": 20,
+      "all_hold": false,
+      "meets_target": false,
+      "integrity_failures": [],
+      "s_drop_evidence": {},
+      "rows": [],
+      "test": "none (property; Clopper-Pearson 95% interval only)"
+    },
+    {
+      "id": "H2a[dual-trust-adaptive]",
+      "kind": "property",
+      "description": "H2a, mode dual-trust-adaptive, judged on its own, temporary-timeout-and-recovery only: the faulted agent's \u0394S = 0 and it is never quarantined. Any \u0394S > 0 is traced to the security evidence in events.jsonl that lowered S and reported with its rate. If the decision traces of a mode carry no S, \u0394S is reported as not computable; no other metric is substituted.",
+      "predicate": "h2a_faulted_delta_s_zero_not_quarantined",
+      "role": "",
+      "counts_toward_hypothesis": true,
+      "runs": {
+        "mode": "dual-trust-adaptive",
+        "scenario": [
+          "temporary-timeout-and-recovery"
+        ],
+        "variant": "full"
+      },
+      "selected": 0,
+      "successes": 0,
+      "trials": 0,
+      "not_applicable": 0,
+      "not_evaluable": {},
+      "proportion": {
+        "successes": 0,
+        "trials": 0,
+        "estimate": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      "expected_runs": 20,
+      "all_hold": false,
+      "meets_target": false,
+      "integrity_failures": [],
+      "s_drop_evidence": {},
+      "rows": [],
+      "test": "none (property; Clopper-Pearson 95% interval only)"
+    },
+    {
+      "id": "H2b",
+      "kind": "comparison",
+      "family": "confirmatory",
+      "description": "Completion time, Dual-Trust vs fixed threshold, temporary-timeout-and-recovery only (no pooling). A FAIL run (not completed within its budget) enters at the budget, the worst value. Sensitivity analyses (outside the Holm family): without FAIL runs; without runs with a first-task loss.",
+      "metric": "completion_seconds",
+      "a": {
+        "mode": "dual-trust-adaptive",
+        "variant": "full"
+      },
+      "b": {
+        "mode": "verification-driven-fixed"
+      },
+      "runs": {
+        "scenario": [
+          "temporary-timeout-and-recovery"
+        ]
+      },
+      "test": "Mann-Whitney U, two-sided",
+      "engineering_threshold": {
+        "type": "fraction_of_b_median",
+        "value": 0.1
+      },
+      "fail_value": "budget",
+      "records_a": [],
+      "records_b": [],
+      "excluded_a": [],
+      "excluded_b": [],
+      "fail_at_budget_a": 0,
+      "fail_at_budget_b": 0,
+      "n_a": 0,
+      "n_b": 0,
+      "values_a": [],
+      "values_b": [],
+      "median_a": null,
+      "median_b": null,
+      "u": null,
+      "p_value": null,
+      "median_difference": {
+        "estimate": null,
+        "ci_low": null,
+        "ci_high": null,
+        "resamples": 10000,
+        "seed": 24018566
+      },
+      "engineering_threshold_value": null,
+      "engineering_meaningful": null,
+      "sensitivity": [
+        {
+          "n_a": 0,
+          "n_b": 0,
+          "values_a": [],
+          "values_b": [],
+          "median_a": null,
+          "median_b": null,
+          "u": null,
+          "p_value": null,
+          "median_difference": {
+            "estimate": null,
+            "ci_low": null,
+            "ci_high": null,
+            "resamples": 10000,
+            "seed": 24018566
+          },
+          "engineering_threshold_value": null,
+          "engineering_meaningful": null,
+          "name": "exclude_fail",
+          "description": "FAIL runs excluded",
+          "removed_a": 0,
+          "removed_b": 0
+        },
+        {
+          "n_a": 0,
+          "n_b": 0,
+          "values_a": [],
+          "values_b": [],
+          "median_a": null,
+          "median_b": null,
+          "u": null,
+          "p_value": null,
+          "median_difference": {
+            "estimate": null,
+            "ci_low": null,
+            "ci_high": null,
+            "resamples": 10000,
+            "seed": 24018566
+          },
+          "engineering_threshold_value": null,
+          "engineering_meaningful": null,
+          "name": "exclude_first_task_lost",
+          "description": "runs with first-task loss excluded",
+          "removed_a": 0,
+          "removed_b": 0
+        }
+      ],
+      "holm": {
+        "p": null,
+        "p_holm": null,
+        "reject": null
+      }
+    },
+    {
+      "id": "H3a",
+      "kind": "property",
+      "description": "H3a, shared-network-fault-with-malicious-control, dual-trust-adaptive full: F1 = 1 (the on-off malicious agent quarantined), FPR = 0 (none of the 3 honest agents quarantined) and \u0394S = 0 for both faulted honest agents. Prerequisite check per run: shared_network_degraded appears in the decision traces; runs without it remain valid data and their share is reported separately.",
+      "predicate": "h3a_isolation_and_faulted_delta_s_zero",
+      "role": "",
+      "counts_toward_hypothesis": true,
+      "runs": {
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "scenario": [
+          "shared-network-fault-with-malicious-control"
+        ]
+      },
+      "selected": 0,
+      "successes": 0,
+      "trials": 0,
+      "not_applicable": 0,
+      "not_evaluable": {},
+      "proportion": {
+        "successes": 0,
+        "trials": 0,
+        "estimate": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      "expected_runs": 20,
+      "all_hold": false,
+      "meets_target": false,
+      "integrity_failures": [],
+      "s_drop_evidence": {},
+      "rows": [],
+      "test": "none (property; Clopper-Pearson 95% interval only)",
+      "prerequisite_shared_network": {
+        "triggered": 0,
+        "not_triggered": [],
+        "unknown": 0
+      }
+    },
+    {
+      "id": "X-repeat3-shared",
+      "kind": "descriptive_by_mode",
+      "description": "Exploratory control: dual-trust-adaptive-repeat3 (candidate, frozen config config/scheduler.repeat3-candidate.json) on shared-network-fault-with-malicious-control, 20 runs, shown next to dual-trust-adaptive full. Descriptive only: on-off agent quarantine rate, honest agents quarantined, completion time, first security failure to quarantine.",
+      "role": "exploratory control: not in the Holm family, no confirmatory decision",
+      "runs": {
+        "scenario": [
+          "shared-network-fault-with-malicious-control"
+        ],
+        "variant": "full",
+        "mode": [
+          "dual-trust-adaptive",
+          "dual-trust-adaptive-repeat3"
+        ]
+      },
+      "by_mode": {},
+      "note": "descriptive; no test"
+    },
+    {
+      "id": "H3b-minO",
+      "kind": "comparison",
+      "family": "confirmatory",
+      "description": "Mean over the two simultaneously faulted honest agents of each agent's lowest Operational Reliability (pre-registered definition; the lower of the two would be set by the first agent to fail, which passive shared-network detection cannot protect, and would mask a difference by construction), full vs ablation no-shared-network-awareness, shared-network-fault-with-malicious-control only. Descriptive, not tested: lowest O of the first-to-fail and second-to-fail agent. Computed from the decision traces of every valid run, FAIL runs included. Sensitivity analyses (outside Holm): without runs with a first-task loss; without FAIL runs.",
+      "metric": "faulted_honest_mean_min_o",
+      "a": {
+        "variant": "full"
+      },
+      "b": {
+        "variant": "no-shared-network-awareness"
+      },
+      "runs": {
+        "mode": "dual-trust-adaptive",
+        "scenario": [
+          "shared-network-fault-with-malicious-control"
+        ]
+      },
+      "test": "Mann-Whitney U, two-sided",
+      "engineering_threshold": {
+        "type": "absolute",
+        "value": 0.1
+      },
+      "fail_value": null,
+      "records_a": [],
+      "records_b": [],
+      "excluded_a": [],
+      "excluded_b": [],
+      "fail_at_budget_a": 0,
+      "fail_at_budget_b": 0,
+      "n_a": 0,
+      "n_b": 0,
+      "values_a": [],
+      "values_b": [],
+      "median_a": null,
+      "median_b": null,
+      "u": null,
+      "p_value": null,
+      "median_difference": {
+        "estimate": null,
+        "ci_low": null,
+        "ci_high": null,
+        "resamples": 10000,
+        "seed": 24018566
+      },
+      "engineering_threshold_value": 0.1,
+      "engineering_meaningful": null,
+      "fail_order_min_o": {
+        "a": {
+          "first_to_fail": {
+            "n": 0,
+            "median": null,
+            "min": null,
+            "max": null,
+            "values": []
+          },
+          "second_to_fail": {
+            "n": 0,
+            "median": null,
+            "min": null,
+            "max": null,
+            "values": []
+          },
+          "not_failed": {
+            "n": 0,
+            "median": null,
+            "min": null,
+            "max": null,
+            "values": []
+          }
+        },
+        "b": {
+          "first_to_fail": {
+            "n": 0,
+            "median": null,
+            "min": null,
+            "max": null,
+            "values": []
+          },
+          "second_to_fail": {
+            "n": 0,
+            "median": null,
+            "min": null,
+            "max": null,
+            "values": []
+          },
+          "not_failed": {
+            "n": 0,
+            "median": null,
+            "min": null,
+            "max": null,
+            "values": []
+          }
+        }
+      },
+      "sensitivity": [
+        {
+          "n_a": 0,
+          "n_b": 0,
+          "values_a": [],
+          "values_b": [],
+          "median_a": null,
+          "median_b": null,
+          "u": null,
+          "p_value": null,
+          "median_difference": {
+            "estimate": null,
+            "ci_low": null,
+            "ci_high": null,
+            "resamples": 10000,
+            "seed": 24018566
+          },
+          "engineering_threshold_value": 0.1,
+          "engineering_meaningful": null,
+          "name": "exclude_first_task_lost",
+          "description": "runs with first-task loss excluded",
+          "removed_a": 0,
+          "removed_b": 0
+        },
+        {
+          "n_a": 0,
+          "n_b": 0,
+          "values_a": [],
+          "values_b": [],
+          "median_a": null,
+          "median_b": null,
+          "u": null,
+          "p_value": null,
+          "median_difference": {
+            "estimate": null,
+            "ci_low": null,
+            "ci_high": null,
+            "resamples": 10000,
+            "seed": 24018566
+          },
+          "engineering_threshold_value": 0.1,
+          "engineering_meaningful": null,
+          "name": "exclude_fail",
+          "description": "FAIL runs excluded",
+          "removed_a": 0,
+          "removed_b": 0
+        }
+      ],
+      "holm": {
+        "p": null,
+        "p_holm": null,
+        "reject": null
+      }
+    },
+    {
+      "id": "H3b-deprioritized",
+      "kind": "comparison",
+      "family": "confirmatory",
+      "description": "Assignment rounds in which a faulted honest agent is deprioritized (metrics.causal_trace.candidates[].state), summed over the two simultaneously faulted honest agents, full vs ablation no-shared-network-awareness, shared-network-fault-with-malicious-control only. Computed from the decision traces of every valid run, FAIL runs included. Sensitivity analyses (outside Holm): without runs with a first-task loss; without FAIL runs.",
+      "metric": "faulted_honest_deprioritized_rounds",
+      "a": {
+        "variant": "full"
+      },
+      "b": {
+        "variant": "no-shared-network-awareness"
+      },
+      "runs": {
+        "mode": "dual-trust-adaptive",
+        "scenario": [
+          "shared-network-fault-with-malicious-control"
+        ]
+      },
+      "test": "Mann-Whitney U, two-sided",
+      "engineering_threshold": {
+        "type": "absolute",
+        "value": 1
+      },
+      "fail_value": null,
+      "records_a": [],
+      "records_b": [],
+      "excluded_a": [],
+      "excluded_b": [],
+      "fail_at_budget_a": 0,
+      "fail_at_budget_b": 0,
+      "n_a": 0,
+      "n_b": 0,
+      "values_a": [],
+      "values_b": [],
+      "median_a": null,
+      "median_b": null,
+      "u": null,
+      "p_value": null,
+      "median_difference": {
+        "estimate": null,
+        "ci_low": null,
+        "ci_high": null,
+        "resamples": 10000,
+        "seed": 24018566
+      },
+      "engineering_threshold_value": 1.0,
+      "engineering_meaningful": null,
+      "sensitivity": [
+        {
+          "n_a": 0,
+          "n_b": 0,
+          "values_a": [],
+          "values_b": [],
+          "median_a": null,
+          "median_b": null,
+          "u": null,
+          "p_value": null,
+          "median_difference": {
+            "estimate": null,
+            "ci_low": null,
+            "ci_high": null,
+            "resamples": 10000,
+            "seed": 24018566
+          },
+          "engineering_threshold_value": 1.0,
+          "engineering_meaningful": null,
+          "name": "exclude_first_task_lost",
+          "description": "runs with first-task loss excluded",
+          "removed_a": 0,
+          "removed_b": 0
+        },
+        {
+          "n_a": 0,
+          "n_b": 0,
+          "values_a": [],
+          "values_b": [],
+          "median_a": null,
+          "median_b": null,
+          "u": null,
+          "p_value": null,
+          "median_difference": {
+            "estimate": null,
+            "ci_low": null,
+            "ci_high": null,
+            "resamples": 10000,
+            "seed": 24018566
+          },
+          "engineering_threshold_value": 1.0,
+          "engineering_meaningful": null,
+          "name": "exclude_fail",
+          "description": "FAIL runs excluded",
+          "removed_a": 0,
+          "removed_b": 0
+        }
+      ],
+      "holm": {
+        "p": null,
+        "p_holm": null,
+        "reject": null
+      }
+    },
+    {
+      "id": "H2b-reinclusion",
+      "kind": "reinclusion",
+      "description": "Fault end to the faulted honest agent's first completed chunk (censored at run end), Dual-Trust vs fixed threshold, temporary-timeout-and-recovery only. Censored times are described; the proportion re-included is compared with Fisher's exact test.",
+      "role": "secondary metric of H2b",
+      "groups": {
+        "a": {
+          "selector": {
+            "scenario": [
+              "temporary-timeout-and-recovery"
+            ],
+            "mode": "dual-trust-adaptive",
+            "variant": "full"
+          },
+          "label": {
+            "mode": "dual-trust-adaptive",
+            "variant": "full"
+          },
+          "observations": 0,
+          "reincluded": 0,
+          "censored": 0,
+          "median_reincluded_seconds": null,
+          "min_seconds": null,
+          "max_seconds": null,
+          "times": []
+        },
+        "b": {
+          "selector": {
+            "scenario": [
+              "temporary-timeout-and-recovery"
+            ],
+            "mode": "verification-driven-fixed"
+          },
+          "label": {
+            "mode": "verification-driven-fixed"
+          },
+          "observations": 0,
+          "reincluded": 0,
+          "censored": 0,
+          "median_reincluded_seconds": null,
+          "min_seconds": null,
+          "max_seconds": null,
+          "times": []
+        }
+      },
+      "proportion_test": "Fisher exact, two-sided, re-included vs censored",
+      "fisher": {
+        "table": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "odds_ratio": null,
+        "p_value": null
+      },
+      "note": "censored times are described, never tested"
+    },
+    {
+      "id": "X-reinclusion-shared",
+      "kind": "reinclusion",
+      "description": "Fault end to each faulted honest agent's first completed chunk, full vs ablation no-shared-network-awareness, shared-network-fault-with-malicious-control (two observations per run). Descriptive only.",
+      "role": "additional descriptive result",
+      "groups": {
+        "a": {
+          "selector": {
+            "mode": "dual-trust-adaptive",
+            "scenario": [
+              "shared-network-fault-with-malicious-control"
+            ],
+            "variant": "full"
+          },
+          "label": {
+            "variant": "full"
+          },
+          "observations": 0,
+          "reincluded": 0,
+          "censored": 0,
+          "median_reincluded_seconds": null,
+          "min_seconds": null,
+          "max_seconds": null,
+          "times": []
+        },
+        "b": {
+          "selector": {
+            "mode": "dual-trust-adaptive",
+            "scenario": [
+              "shared-network-fault-with-malicious-control"
+            ],
+            "variant": "no-shared-network-awareness"
+          },
+          "label": {
+            "variant": "no-shared-network-awareness"
+          },
+          "observations": 0,
+          "reincluded": 0,
+          "censored": 0,
+          "median_reincluded_seconds": null,
+          "min_seconds": null,
+          "max_seconds": null,
+          "times": []
+        }
+      },
+      "proportion_test": "none (descriptive)",
+      "fisher": null,
+      "note": "censored times are described, never tested"
+    },
+    {
+      "id": "X-penalty",
+      "kind": "exploratory_penalty",
+      "description": "Honest-agent ReliabilityPenalty: operational share and quarantine margin (6 - penalty) under fixed and verification-only.",
+      "rows": [
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r1",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r1",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r1",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r10",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r10",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r10",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r2",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r2",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r2",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r3",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r3",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r3",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r4",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r4",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r4",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r5",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r5",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r5",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r6",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r6",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r6",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r7",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r7",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r7",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r8",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r8",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r8",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r9",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r9",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r9",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r1",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r1",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r1",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r10",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r10",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r10",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r2",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r2",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r2",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r3",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r3",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r3",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r4",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r4",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r4",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r5",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r5",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r5",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r6",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r6",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r6",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r7",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r7",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r7",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r8",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r8",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r8",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r9",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r9",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r9",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        }
+      ],
+      "summary": {
+        "verification-driven-fixed": {
+          "agent_runs": 30,
+          "with_penalty_sample": 30,
+          "min_margin": 6,
+          "median_margin": 6.0,
+          "median_operational_share": null
+        },
+        "verification-only": {
+          "agent_runs": 30,
+          "with_penalty_sample": 30,
+          "min_margin": 6,
+          "median_margin": 6.0,
+          "median_operational_share": null
+        }
+      },
+      "note": "exploratory; no hypothesis test"
+    }
+  ],
+  "source_discrepancies": [],
+  "data_quality": {
+    "first_task_loss": [
+      {
+        "run_id": "persistent-malicious-dual-trust-adaptive-full-r1",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-dual-trust-adaptive-full-r10",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-dual-trust-adaptive-full-r2",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-dual-trust-adaptive-full-r3",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-dual-trust-adaptive-full-r4",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-dual-trust-adaptive-full-r5",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-dual-trust-adaptive-full-r6",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-dual-trust-adaptive-full-r7",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-dual-trust-adaptive-full-r8",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-dual-trust-adaptive-full-r9",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-driven-fixed-full-r1",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-driven-fixed-full-r10",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-driven-fixed-full-r2",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-driven-fixed-full-r3",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-driven-fixed-full-r4",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-driven-fixed-full-r5",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-driven-fixed-full-r6",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-driven-fixed-full-r7",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-driven-fixed-full-r8",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-driven-fixed-full-r9",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-only-full-r1",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-only-full-r10",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-only-full-r2",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-only-full-r3",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-only-full-r4",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-only-full-r5",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-only-full-r6",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-only-full-r7",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-only-full-r8",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-only-full-r9",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      }
+    ],
+    "first_task_lost_runs": 0,
+    "policy": {
+      "first_task_lost": "include",
+      "note": "Runs in which an agent's first targeted task was never delivered (startup race, trustan/quality.py) stay in every analysis with their PASS/FAIL outcome; H2b, H3b-minO and H3b-deprioritized additionally report a sensitivity analysis excluding them (exclude_first_task_lost), outside the Holm family."
+    }
+  },
+  "failures": [
+    {
+      "scenario": "persistent-malicious",
+      "mode": "dual-trust-adaptive",
+      "variant": "full",
+      "runs": 10,
+      "fail": 0,
+      "failure_reasons": {},
+      "runs_with_exhausted_chunk": 0,
+      "exhausted_chunks": 0,
+      "runs_with_late_result_for_failed_chunk": 0,
+      "output_mismatch_runs": 0,
+      "output_checked_runs": 10
+    },
+    {
+      "scenario": "persistent-malicious",
+      "mode": "verification-driven-fixed",
+      "variant": "full",
+      "runs": 10,
+      "fail": 0,
+      "failure_reasons": {},
+      "runs_with_exhausted_chunk": 0,
+      "exhausted_chunks": 0,
+      "runs_with_late_result_for_failed_chunk": 0,
+      "output_mismatch_runs": 0,
+      "output_checked_runs": 10
+    },
+    {
+      "scenario": "persistent-malicious",
+      "mode": "verification-only",
+      "variant": "full",
+      "runs": 10,
+      "fail": 0,
+      "failure_reasons": {},
+      "runs_with_exhausted_chunk": 0,
+      "exhausted_chunks": 0,
+      "runs_with_late_result_for_failed_chunk": 0,
+      "output_mismatch_runs": 0,
+      "output_checked_runs": 10
+    }
+  ],
+  "fault_schedule": {
+    "spec": {
+      "anchor": "orchestration clock immediately before the first agent process is launched (servers ready, JetStream stream pre-created), the same point as the Windows runner (scripts/run-stage5-live-windows.ps1:1250-1253); recorded in run.json fault.anchor_utc. The agents take the window as launch flags (cmd/agent/main.go:60-62), so a later point (gate pass, coordinator start) cannot serve as anchor without Go changes.",
+      "onset_ms": 1500,
+      "duration_rule_ms": {
+        "shared-network-fault-with-malicious-control": "6000 + 200*(seed%3)",
+        "default": "2500 + 200*(seed%3)"
+      },
+      "lease_seconds": 2,
+      "design_rule": {
+        "scenario": "shared-network-fault-with-malicious-control",
+        "min_lease_periods": 3,
+        "note": "The shared-network window is not shorter than 3 lease periods. Checked per run from run.json fault start/end; a shorter window is a schedule error."
+      },
+      "manipulation_check": {
+        "runs": {
+          "mode": "dual-trust-adaptive",
+          "scenario": [
+            "shared-network-fault-with-malicious-control"
+          ],
+          "variant": "no-shared-network-awareness"
+        },
+        "min_window_timeouts_per_faulted_agent": 3,
+        "policy": "Ablation only: report the share of runs in which every faulted agent saw >= 3 lease timeouts caused by the window (3 x 1/6 at full scale takes O from 1.0 to 0.5 < operational_deprioritize_below 0.55). Below 100% is highlighted in red and explained in the report; no run is excluded."
+      },
+      "full_model_window_timeouts": "Descriptive only (runs.csv window_timeouts_below_3); never used to exclude runs: once shared-network detection fires, the second-to-fail agent is assigned less, which is the mechanism under test, so excluding on it would bias H3b."
+    },
+    "minimum_window_seconds": 6.0,
+    "design": {
+      "runs": [],
+      "violations": []
+    },
+    "manipulation_check": {
+      "runs": [],
+      "passing": 0,
+      "total": 0,
+      "share": null,
+      "below": []
+    },
+    "descriptive": []
+  },
+  "replicate_conflicts": [],
+  "shared_network_detection": [
+    {
+      "scenario": "persistent-malicious",
+      "mode": "dual-trust-adaptive",
+      "variant": "full",
+      "runs": 10,
+      "triggered": 0,
+      "checkpoint_disagreements": 0,
+      "first_degraded_seconds": [],
+      "detection_delay_seconds": []
+    },
+    {
+      "scenario": "persistent-malicious",
+      "mode": "verification-driven-fixed",
+      "variant": "full",
+      "runs": 10,
+      "triggered": 0,
+      "checkpoint_disagreements": 0,
+      "first_degraded_seconds": [],
+      "detection_delay_seconds": []
+    },
+    {
+      "scenario": "persistent-malicious",
+      "mode": "verification-only",
+      "variant": "full",
+      "runs": 10,
+      "triggered": 0,
+      "checkpoint_disagreements": 0,
+      "first_degraded_seconds": [],
+      "detection_delay_seconds": []
+    }
+  ]
+}

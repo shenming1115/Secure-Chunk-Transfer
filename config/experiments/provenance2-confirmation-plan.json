@@ -1,0 +1,43 @@
+{
+  "schema": "frozen-provenance2-confirmation-v1",
+  "plan_id": "prospective-provenance2-20260924-r01",
+  "status": "FROZEN_NOT_EXECUTED_RUNNER_ADAPTER_REQUIRED",
+  "freeze_rule": "Changes to any treatment, fault schedule, analysis definition or source build require a new plan revision before execution.",
+  "build_revision": "cp2-provenance2-20260924",
+  "source_fingerprint_sha256": "57733b9961c0ea33afca172f0b016d85d85ddd78aa8a9e250e82e648cb99c201",
+  "paths": ["v3-encrypted-merkle-root", "v4-encrypted-erasure-merkle-root"],
+  "conditions": [
+    {"id": "historical-repeat3-legacy-wire", "policy": "dual-trust-adaptive-repeat3", "config": "config/scheduler.repeat3-candidate.json", "config_file_sha256": "8a0916c9f6bc4d023ad3d5c84fe37e1eddb7b738d26597c39662f119ee452789", "strict_agent_identity": false, "agent_actual_content_proof": false, "receiver_ed25519_receipt": false},
+    {"id": "provenance2-strict-wire", "policy": "dual-trust-provenance-v2", "config": "config/scheduler.provenance-v2.json", "config_file_sha256": "cf7af8f1471d52241288eee716e1f13c22a16ed6abc1563d365994a2ca5ec374", "resolved_config_digest": "d99c9bb06ca9f5ae1456cd144f289c1ac3126c14bc5ee9c51acba33bf11a5c31", "strict_agent_identity": true, "agent_actual_content_proof": true, "receiver_ed25519_receipt": true, "destination_id": "receiver-cp2", "receipt_protocol": 4, "content_claim_protocol": 3}
+  ],
+  "repetitions_per_cell": 20,
+  "planned_runs": 400,
+  "executed_runs": 0,
+  "input": {"generator": "ASCII abcdefgh repeated 524288 times", "bytes": 4194304, "sha256": "5991ea6877ba86b76bf98ff5cfea111a4dbec159c3e85b8ebba0992bcbdafec3", "chunk_bytes": 65536, "erasure_data_shards": 2, "erasure_parity_shards": 1},
+  "agents": ["a1", "a2", "a3", "a4"],
+  "agent_workers_each": 1,
+  "lease_seconds": 2,
+  "max_attempts": 12,
+  "run_deadline_seconds": 180,
+  "heartbeat_seconds": 1,
+  "network": {"transport": "localhost TCP HTTP and NATS JetStream", "tls": false, "baseline_added_delay_ms": 0, "baseline_added_loss": 0, "vm_validation": false},
+  "seed_pairing": {"first": 24018566, "last": 24018585, "same_seed_across_conditions": true, "schedule_shuffle_seed": 24018566, "schedule_algorithm": "existing formal-matrix runner System.Random shuffle, pinned PowerShell/.NET version captured in bundle"},
+  "scenarios": [
+    {"id": "clean", "fault": "none; all Agents honest"},
+    {"id": "slow-honest", "fault": "a1 adds 250ms before each fetch; no content tampering"},
+    {"id": "temporary-network-fault", "fault": "hold a1 and a2 second assigned-attempt responses until 2100ms after each publication, then release; actual onset/end timestamps retained; no content tampering"},
+    {"id": "forged-victim", "fault": "all Agents honest; hold publication of a1 first valid result for 250ms; inject 100 unsigned completed-result forgeries claiming its current assignment at 1ms spacing, invalid receipt MAC, no Agent key ID/signature/request ID; both conditions use identical hold; release legitimate result at 250ms", "not_exercised_rule": "if no a1 assignment or injection barrier cannot be established, keep the run as SCENARIO_NOT_EXERCISED, never silently remove it"},
+    {"id": "authenticated-intermittent-malicious", "fault": "a4 flips first uploaded representation byte on its local assigned-task ordinals 1,6,11,16,...; all other Agents honest; provenance condition signs actual changed bytes, baseline retains its historical claims", "censoring": "record actual malicious opportunities; insufficient opportunities are censored, not counted as successful detection"}
+  ],
+  "analysis": {
+    "units": "one fresh session per run; pair by path, scenario and seed; policy includes both identity/protocol treatment and evidence admissibility, not an isolated scoring-weight ablation",
+    "separate_outcomes": ["message rejection correctness", "Agent attribution correctness", "security-score and security-quarantine correctness", "completion and overhead"],
+    "primary_metrics": ["honest Agent SecurityTrust delta", "honest security quarantine count", "incorrect attribution count", "authenticated malicious quarantine recall", "post-quarantine assignment count"],
+    "secondary_metrics": ["unknown-attribution fraction", "detection latency in assignments and seconds", "retry/reassignment count", "completion fraction", "completion time", "CPU time", "peak RSS", "wire bytes"],
+    "summary": ["median/IQR", "mean/SD", "paired bootstrap 95% CI, 10000 draws, seed 24018566", "secondary Mann-Whitney U and Cliff delta", "precision/recall/F1/FPR with zero-denominator NA"],
+    "quarantine_definition": "only provenance-attributable security quarantine counts as malicious-Agent detection; operational cooldown and trusted-keyring administrative revocation reported separately",
+    "unknown_rule": "unknown origin and rejected forgeries are not true-positive detections of the claimed honest Agent; forged-victim has no malicious Agent recall denominator",
+    "failed_runs": "retain all 400 scheduled outcomes including failure, deadline, skip, scenario-not-exercised; completion fraction denominator is all scheduled runs; timing uses completed runs with an explicit separate censored/failure table; no success-only performance claim"
+  },
+  "execution_gate": "The current PowerShell formal runner rejects the new policy and lacks signed Receiver/Agent setup and a controlled forged-message hook. Do not bypass it or claim this plan was run. Add and validate a narrow adapter, record pinned runtime/binary/keyring-public digests, resolve the frozen baseline config, create a fresh timestamped matrix-plan.json and randomized-schedule.csv from these cells before execution. Never use existing historical matrix IDs or pool old/new runs."
+}

@@ -1,0 +1,131 @@
+{
+  "schema": "s2-linux-profile-v1",
+  "approved_for": null,
+  "review_receipt": null,
+  "s2_note": "S2 profile template (pre-registration S2 v0.3). Intentionally unrunnable: approved_for is null and every S2 value below is null until reviewed. resources/guard/timeouts/clock follow the formal profile template and also need reviewed values. s2_pilot_budgets_seconds: per pilot class (review B8), used only by kind s2-pilot with approved_for s2_pilot_candidate; netem pilots have no entry (not implemented). The HET rate and the plan budgets are not in the profile: they live in the lock appendix S2-LOCKED-PARAMETERS.json (pinned by S2-SHA256SUMS). s2_sut: the S2 build (commit, build-info.txt SHA-256, binary SHA-256s), pinned at lock. s2_analysis_commit: the reviewed s2/analysis commit.",
+  "clock": {
+    "uncertainty_seconds": null,
+    "evidence_sha256": null
+  },
+  "guard": {
+    "poll_seconds": null,
+    "max_sample_gap_seconds": null,
+    "mem_available_min_kib": null,
+    "cpu_some_avg10": null,
+    "memory_full_avg10": null,
+    "io_full_avg10": null,
+    "consecutive_samples": null
+  },
+  "timeouts": {
+    "command_seconds": null,
+    "fixture_seconds": null,
+    "teardown_seconds": null,
+    "startup_total_seconds": null
+  },
+  "s2_pilot_budgets_seconds": {
+    "het-calibration": null,
+    "het": null,
+    "het-static": null,
+    "temp-s1": null,
+    "slow3": null,
+    "g01": null,
+    "g02": null,
+    "g03": null,
+    "g04": null,
+    "g05": null,
+    "g06": null,
+    "g07": null,
+    "stc-check": null,
+    "stb-check": null
+  },
+  "s2_sut": {
+    "commit": null,
+    "build_info_sha256": null,
+    "binaries": {
+      "sender": null,
+      "agent": null,
+      "coordinator": null,
+      "receiver": null
+    }
+  },
+  "s2_analysis_commit": null,
+  "resources": {
+    "sg_sender": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    },
+    "sg_guard": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    },
+    "sg_fixture": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    },
+    "dc_guard": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    },
+    "dc_slice": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    },
+    "dc_fixture": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    },
+    "dc_prepare": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    },
+    "dc_nats": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    },
+    "dc_receiver": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    },
+    "dc_agent": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    },
+    "dc_coordinator": {
+      "cpu_percent": null,
+      "cpu_weight": null,
+      "memory_high_bytes": null,
+      "memory_max_bytes": null,
+      "tasks_max": null
+    }
+  }
+}

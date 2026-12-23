@@ -1,0 +1,7 @@
+{
+  "policy_version": "dual-trust-v2-diversity",
+  "enable_diversity_scheduling": true,
+  "diversity_replica_set_size": 3,
+  "diversity_max_per_domain": 0,
+  "diversity_allow_relaxation": true
+}

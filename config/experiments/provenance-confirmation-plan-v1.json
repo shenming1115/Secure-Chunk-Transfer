@@ -1,0 +1,38 @@
+{
+  "schema": "prospective-provenance-comparison-v1",
+  "status": "PLANNED_NOT_EXECUTED",
+  "matrix_id_prefix": "prospective-provenance1-20260924",
+  "repetitions_per_cell": 20,
+  "conditions": [
+    {"id": "historical-repeat3-legacy", "policy": "dual-trust-adaptive-repeat3", "strict_identity": false, "actual_content_proof": false},
+    {"id": "historical-repeat3-strict", "policy": "dual-trust-adaptive-repeat3", "strict_identity": true, "actual_content_proof": false},
+    {"id": "corrected-provenance1-strict", "policy": "dual-trust-provenance-v1", "strict_identity": true, "actual_content_proof": true}
+  ],
+  "prospective_runs": 300,
+  "input": {"generator": "ASCII abcdefgh repeated 524288 times", "bytes": 4194304, "sha256": "5991ea6877ba86b76bf98ff5cfea111a4dbec159c3e85b8ebba0992bcbdafec3", "manifest_version": 2, "chunk_bytes": 65536},
+  "agents": ["a1", "a2", "a3", "a4"],
+  "victim": "a1",
+  "malicious_agent_when_enabled": "a4",
+  "seeds": {"first": 24018566, "last": 24018585, "pair_same_seed_across_conditions": true},
+  "network": {"deployment": "localhost TCP and NATS JetStream", "baseline_added_delay_ms": 0, "baseline_added_loss": 0, "vm_validation": false},
+  "scenarios": [
+    {"id": "honest", "fault": "none"},
+    {"id": "forged-victim", "fault": "10000 unsigned result messages with unique request IDs claiming a1 on its first active assignment; invalid receipt MAC; a1 continues valid work", "delivery_schedule": "100 messages per second; record actual first/last injection timestamps; do not extend a completed run"},
+    {"id": "authenticated-corruption", "fault": "a4 flips first payload byte on every assigned delivery; new condition signs actual altered hash; historical conditions use historical metadata claim"},
+    {"id": "intermittent-malicious", "fault": "a4 flips first payload byte on local assignment ordinals 1,6,11,16,...; all other deliveries honest"},
+    {"id": "shared-network", "fault": "drop responses for a1,a2,a3 on local assignment ordinals 2,3,4; a4 unaffected and flips first byte on every delivery; no claim of tc/netem execution"}
+  ],
+  "historical_config_file_sha256": "8a0916c9f6bc4d023ad3d5c84fe37e1eddb7b738d26597c39662f119ee452789",
+  "corrected_config_file_sha256": "67b23d60e419c2528f3bc8d53497cb50a75cc0a31024a8f4c8b333f15fbc3aed",
+  "corrected_resolved_config_digest": "74814d5686815e2ca35ac5eedf15d78d3e060d2199da0984b5dd6444136e583e",
+  "analysis": {
+    "unit": "one fresh session per run; pair by scenario and seed",
+    "primary": ["incorrect Agent attribution count", "honest SecurityTrust delta", "honest security quarantine count", "authenticated malicious quarantine recall", "assignments after security quarantine"],
+    "separate_outcomes": ["message rejection correctness", "Agent attribution correctness", "security score and quarantine", "completion and overhead"],
+    "secondary": ["detection latency in assignments and wall time", "retry count", "unknown-attribution count", "completion time", "CPU", "peak RSS", "bytes transferred"],
+    "summary": ["median and IQR", "mean and SD", "paired bootstrap 95% CI with seed 24018566", "Mann-Whitney U as secondary unpaired descriptive test", "Cliff delta", "precision recall F1 FPR with explicit zero-denominator NA"],
+    "failures": "retain every scheduled run; failed or skipped runs remain in denominators and a separate outcome table; timeouts are censored at the frozen runner deadline; never impute them as completed timings",
+    "attribution": "unknown is not a true positive and never labels the claimed victim malicious"
+  },
+  "execution_gate": "NOT RUNNABLE AS AN EXISTING MATRIX. Before execution add a narrow runner adapter for signed identity/content proof and controlled forgery, freeze max attempts/lease/run deadline/Agent capacity and resolved baseline config digests, generate a fresh matrix-plan.json and randomized-schedule.csv, record source and binary digests. If any frozen item changes create a new plan revision. Do not reuse historical matrix IDs."
+}

@@ -1,0 +1,14 @@
+{
+  "large.bin": {
+    "priority": "background",
+    "weight": 1,
+    "max_inflight": 1,
+    "rate_bytes_per_second": 65536
+  },
+  "nested/urgent.txt": {
+    "priority": "urgent",
+    "weight": 2,
+    "max_inflight": 2,
+    "rate_bytes_per_second": 0
+  }
+}

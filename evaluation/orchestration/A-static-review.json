@@ -1,0 +1,300 @@
+{
+  "overall": "STATIC_SOURCE_CHECKS_PASS_RUNTIME_UNEXECUTED",
+  "utc": "2026-10-08T12:46:47.3201108Z",
+  "scope": "A_SG_FIXTURE_ONLY",
+  "checks": [
+    {
+      "name": "member-common.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact new delivery member."
+    },
+    {
+      "name": "encoding-common.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "UTF8 without BOM, LF, no NUL."
+    },
+    {
+      "name": "member-fixture64.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact new delivery member."
+    },
+    {
+      "name": "encoding-fixture64.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "UTF8 without BOM, LF, no NUL."
+    },
+    {
+      "name": "member-sg_batch.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact new delivery member."
+    },
+    {
+      "name": "encoding-sg_batch.py",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "UTF8 without BOM, LF, no NUL."
+    },
+    {
+      "name": "member-profile.TBD.json",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact new delivery member."
+    },
+    {
+      "name": "encoding-profile.TBD.json",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "UTF8 without BOM, LF, no NUL."
+    },
+    {
+      "name": "member-A-README.md",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact new delivery member."
+    },
+    {
+      "name": "encoding-A-README.md",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "UTF8 without BOM, LF, no NUL."
+    },
+    {
+      "name": "member-A-CROSSWALK.md",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact new delivery member."
+    },
+    {
+      "name": "encoding-A-CROSSWALK.md",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "UTF8 without BOM, LF, no NUL."
+    },
+    {
+      "name": "member-check-A.ps1",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact new delivery member."
+    },
+    {
+      "name": "encoding-check-A.ps1",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "UTF8 without BOM, LF, no NUL."
+    },
+    {
+      "name": "frozen-health-api",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "internal/sender/server.go:151,164-166; no hash endpoint assumed."
+    },
+    {
+      "name": "frozen-public-chunk-api",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "server.go:174-195,250-262; query range and exact byte length."
+    },
+    {
+      "name": "frozen-sender-cli",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "cmd/sender/main.go:28-29,188-189; legacy public serving."
+    },
+    {
+      "name": "frozen-commit",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "No Go/source changes."
+    },
+    {
+      "name": "analysis-commit",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Exact consumer contract pinned."
+    },
+    {
+      "name": "fixture-size-and-public-recipe",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "D3 public64MiB same1MiB key/IV; no secret."
+    },
+    {
+      "name": "three-explicit-samples",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "First/middle/last256KiB bytes and sourceSHA."
+    },
+    {
+      "name": "fixture-bounded-worker",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "OpenSSL inside typed resource-verified transient unit."
+    },
+    {
+      "name": "argv-no-shell",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "List argv; no SSH/shell interpolation."
+    },
+    {
+      "name": "four-field-failure",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "UTC/location/redacted operation/exit+STOP."
+    },
+    {
+      "name": "evidence-preserved-private",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Unique private evidence; no deletion."
+    },
+    {
+      "name": "mandatory-tbd",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "No production resource defaults."
+    },
+    {
+      "name": "null-approval",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Template intentionally unrunnable."
+    },
+    {
+      "name": "null-budgets",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "No historical120 or invented pilot budget."
+    },
+    {
+      "name": "null-profile-sg_sender",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "All resources explicitlyTBD."
+    },
+    {
+      "name": "null-profile-sg_guard",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "All resources explicitlyTBD."
+    },
+    {
+      "name": "null-profile-sg_fixture",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "All resources explicitlyTBD."
+    },
+    {
+      "name": "null-profile-dc_guard",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "All resources explicitlyTBD."
+    },
+    {
+      "name": "null-profile-dc_slice",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "All resources explicitlyTBD."
+    },
+    {
+      "name": "null-profile-dc_fixture",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "All resources explicitlyTBD."
+    },
+    {
+      "name": "null-profile-dc_prepare",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "All resources explicitlyTBD."
+    },
+    {
+      "name": "null-profile-dc_nats",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "All resources explicitlyTBD."
+    },
+    {
+      "name": "null-profile-dc_receiver",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "All resources explicitlyTBD."
+    },
+    {
+      "name": "null-profile-dc_agent",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "All resources explicitlyTBD."
+    },
+    {
+      "name": "null-profile-dc_coordinator",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "All resources explicitlyTBD."
+    },
+    {
+      "name": "manual-lifetime-4h",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Explicit1..14400; no auto-renew."
+    },
+    {
+      "name": "guard-death-independent",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Dependent live guard and stoppost; no active-exited guard."
+    },
+    {
+      "name": "bird-readonly",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Whole state/session-since row; show only."
+    },
+    {
+      "name": "guard-compact-full-anomaly",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Healthy summary plus CPU/OOM/monotonic metrics; anomaly full snapshot and last outputs."
+    },
+    {
+      "name": "readonly-raw-byte-hash",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Hash original output bytes, strict UTF8 parser; timeout bytes retained."
+    },
+    {
+      "name": "ufw-canonical-tokens",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Reviewer-verified canonical order and deletion without comment; restore validation retained."
+    },
+    {
+      "name": "ufw-raw-added-evidence",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Pilot will preserve actual show-added raw output; no execution now."
+    },
+    {
+      "name": "reviewer-fixture-receipt",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Expected64MiB SHA is reviewer report, not this checker runtime verification."
+    },
+    {
+      "name": "guard-clock-gap",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Gap/step not healthy."
+    },
+    {
+      "name": "kernel-parse-and-throttle",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "CPU/OOM/PSI/MemAvailable parsed; no missing-zero."
+    },
+    {
+      "name": "sender-separate-counters",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Separate Sender unit counters; own cap only."
+    },
+    {
+      "name": "typed-resource-verification",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Bus uint64, percent to usec/sec."
+    },
+    {
+      "name": "owned-identity-stop",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "No name/PID-only sweep."
+    },
+    {
+      "name": "exact-ufw-ownership",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Manual review+hash+uniquecomment; changedrules retained."
+    },
+    {
+      "name": "sg-only-bind-source",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "No public NATS/Receiver/unrelated networking."
+    },
+    {
+      "name": "begin-end-receipts",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Only batch start/end human handoff; absentlogs UNKNOWN."
+    },
+    {
+      "name": "graceful-stop-counter-order",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "Request then bounded wait; guard captures end counters before own Sender stop; identity-verified hard fallback."
+    },
+    {
+      "name": "powershell-checker-syntax",
+      "status": "PASS_STATIC_ONLY",
+      "evidence": "OnlyPS parser, no Python/Bash."
+    }
+  ],
+  "check_count": 57,
+  "member_count": 7,
+  "design_sha256": "759ae766d84bf14d2eaa528a2e5d4f4755e909d205a6b7977c6b4f3a974cd01e",
+  "python_syntax": "NOT_EXECUTED",
+  "bash_python_systemd_vm": "NOT_EXECUTED",
+  "server_baseline": "UNKNOWN",
+  "runtime_authorized": false,
+  "manifest_sha256": "5e87a3acf61d32ae714d4e0d105cf458a16158c56513aebc358618a7428a7fbf"
+}

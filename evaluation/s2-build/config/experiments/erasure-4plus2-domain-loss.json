@@ -1,0 +1,28 @@
+{
+  "schema_version": "cp2-controlled-scenario/v1",
+  "scenario_id": "erasure-4plus2-domain-loss",
+  "scenario_family": "erasure-domain-resilience",
+  "description": "4+2 erasure transfer with two unavailable Agents in one declared failure domain.",
+  "environment": "local controlled experiment",
+  "input_file": {"generator": "deterministic-pattern-v1", "size_bytes": 16777216, "content_seed": 24018566},
+  "chunk_size_bytes": 262144,
+  "agents": [
+    {"agent_id": "domain-loss-agent-a", "replica_set": "r1", "failure_domain": "domain-lost", "concurrency": 2},
+    {"agent_id": "domain-loss-agent-b", "replica_set": "r1", "failure_domain": "domain-lost", "concurrency": 2},
+    {"agent_id": "domain-good-agent-a", "replica_set": "r1", "failure_domain": "domain-b", "concurrency": 2},
+    {"agent_id": "domain-good-agent-b", "replica_set": "r1", "failure_domain": "domain-c", "concurrency": 2},
+    {"agent_id": "healthy-extra-4", "replica_set": "r1", "failure_domain": "domain-d", "concurrency": 2},
+    {"agent_id": "healthy-extra-5", "replica_set": "r1", "failure_domain": "domain-e", "concurrency": 2}
+  ],
+  "modes": ["performance-only", "verification-only", "verification-driven-fixed", "dual-trust-adaptive", "dual-trust-adaptive-prediction"],
+  "fault_plan": [
+    {"fault_id": "domain-loss-a", "kind": "withholding", "agent_id": "domain-loss-agent-a", "class": "operational", "rate": 1.0},
+    {"fault_id": "domain-loss-b", "kind": "withholding", "agent_id": "domain-loss-agent-b", "class": "operational", "rate": 1.0}
+  ],
+  "repetitions": 20,
+  "warmup": {"runs": 1, "discard_from_aggregation": true},
+  "runtime": {"lease_ms": 2000, "timeout_ms": 120000, "retry_limit": 10, "tick_ms": 250, "concurrency": 2},
+  "features": {"encryption": true, "merkle_mode": "merkle-root", "capability_mode": "disabled", "identity_mode": "legacy-authenticated", "storage_profile": "erasure-coded", "erasure_data_shards": 4, "erasure_parity_shards": 2, "diversity_enabled": true, "diversity_replica_set_size": 6, "diversity_max_per_domain": 2, "diversity_allow_relaxation": true, "network_profile": "loopback-controlled"},
+  "seed": 24022566,
+  "fault_oracle": {"available": true, "agents": [{"agent_id": "domain-loss-agent-a", "class": "operational", "label": "unavailable"}, {"agent_id": "domain-loss-agent-b", "class": "operational", "label": "unavailable"}, {"agent_id": "domain-good-agent-a", "class": "healthy", "label": "honest"}, {"agent_id": "domain-good-agent-b", "class": "healthy", "label": "honest"}, {"agent_id": "healthy-extra-4", "class": "healthy", "label": "honest"}, {"agent_id": "healthy-extra-5", "class": "healthy", "label": "honest"}]}
+}

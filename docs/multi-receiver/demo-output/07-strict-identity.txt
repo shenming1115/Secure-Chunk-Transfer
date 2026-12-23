@@ -1,0 +1,34 @@
+$ scripts/multi-receiver-demo.sh -S
+[demo 13:15:15] work directory: /tmp/claude-0/-home-user-capstone-transfer/3db9216b-f39a-50f9-b69c-196a6c5df62b/scratchpad/run-07-strict-identity
+[demo 13:15:15] building binaries
+[demo 13:15:16] starting NATS JetStream on 127.0.0.1:24222
+[demo 13:15:16] creating 8 MiB random source file
+[demo 13:15:16] source sha256=c6a19d9a75aee42675c4453123e070244d496bb649499e57ac70eb5004153b45
+[demo 13:15:17] strict identity: Agent signatures + scoped capabilities enabled
+[demo 13:15:17] starting sender (key envelopes for: r1,r2,r3)
+[demo 13:15:17] manifest recipients: ["r1","r2","r3"]  envelopes: 3  chunks: 32
+[demo 13:15:17] started 3 receivers
+[demo 13:15:17] started 3 agents
+[demo 13:15:18] starting coordinator: -receivers r1=http://127.0.0.1:29001,r2=http://127.0.0.1:29002,r3=http://127.0.0.1:29003
+[demo 13:15:20] coordinator exit code: 0
+  MULTI_RECEIVER session=9898923bc4a93771b10ed5c036c31189 receivers=r1,r2,r3 mode=dual-trust-adaptive policy=dual-trust-adaptive
+  LANE_FINAL_VERIFY_OK receiver=r1 session=9898923bc4a93771b10ed5c036c31189 blake3=5a4313289e8b8277f5e5365f71110fe833504a99ec7e4000d5b4067898d6c5c7
+  LANE_FINAL_VERIFY_OK receiver=r2 session=9898923bc4a93771b10ed5c036c31189 blake3=5a4313289e8b8277f5e5365f71110fe833504a99ec7e4000d5b4067898d6c5c7
+  LANE_FINAL_VERIFY_OK receiver=r3 session=9898923bc4a93771b10ed5c036c31189 blake3=5a4313289e8b8277f5e5365f71110fe833504a99ec7e4000d5b4067898d6c5c7
+  LANE_SUMMARY receiver=r1 status=verified reason= total=32 completed=32 rejected=0 failed=0 stale=0 timeouts=0 requeues=0 blake3=5a4313289e8b8277f5e5365f71110fe833504a99ec7e4000d5b4067898d6c5c7
+  LANE_SUMMARY receiver=r2 status=verified reason= total=32 completed=32 rejected=0 failed=0 stale=0 timeouts=0 requeues=0 blake3=5a4313289e8b8277f5e5365f71110fe833504a99ec7e4000d5b4067898d6c5c7
+  LANE_SUMMARY receiver=r3 status=verified reason= total=32 completed=32 rejected=0 failed=0 stale=0 timeouts=0 requeues=0 blake3=5a4313289e8b8277f5e5365f71110fe833504a99ec7e4000d5b4067898d6c5c7
+  agent summary agent=a1 state=healthy assigned=33 completed=33 rejected=0 failed=0 timeout=0 stale=0 quarantined=false security_trust=1.000 operational_reliability=1.000 performance_score=0.946
+  agent summary agent=a2 state=healthy assigned=31 completed=31 rejected=0 failed=0 timeout=0 stale=0 quarantined=false security_trust=1.000 operational_reliability=1.000 performance_score=0.951
+  agent summary agent=a3 state=healthy assigned=32 completed=32 rejected=0 failed=0 timeout=0 stale=0 quarantined=false security_trust=1.000 operational_reliability=1.000 performance_score=0.958
+  MULTI_RECEIVER_FINAL_OK session=9898923bc4a93771b10ed5c036c31189 verified=3/3
+agent chunk cache: hits=31 misses(Sender fetches)=65 lane_assignments=96
+
+RECV   STATUS     SHA256                                                             MATCH
+r1     verified   c6a19d9a75aee42675c4453123e070244d496bb649499e57ac70eb5004153b45   YES
+r2     verified   c6a19d9a75aee42675c4453123e070244d496bb649499e57ac70eb5004153b45   YES
+r3     verified   c6a19d9a75aee42675c4453123e070244d496bb649499e57ac70eb5004153b45   YES
+source sha256: c6a19d9a75aee42675c4453123e070244d496bb649499e57ac70eb5004153b45
+receivers with matching SHA-256: 3/3
+RESULT: PASS
+[exit code 0]

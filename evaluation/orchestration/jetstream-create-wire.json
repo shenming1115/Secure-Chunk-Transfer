@@ -1,0 +1,19 @@
+{
+  "name": "SECURE_TRANSFER",
+  "subjects": ["transfer.task", "transfer.task.*", "transfer.result", "transfer.dlq"],
+  "retention": "limits",
+  "max_consumers": 0,
+  "max_msgs": 0,
+  "max_bytes": 0,
+  "discard": "old",
+  "max_age": 86400000000000,
+  "max_msgs_per_subject": 0,
+  "storage": "file",
+  "num_replicas": 0,
+  "duplicate_window": 600000000000,
+  "compression": "none",
+  "allow_direct": false,
+  "mirror_direct": false,
+  "consumer_limits": {},
+  "allow_msg_ttl": false
+}

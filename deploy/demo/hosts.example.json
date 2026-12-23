@@ -1,0 +1,34 @@
+{
+  "hosts": [
+    {
+      "id": "r1",
+      "os": "linux",
+      "ssh_host": "192.0.2.10",
+      "ssh_port": 22,
+      "ssh_user": "FILL_ME",
+      "receiver_listen": "127.0.0.1:9101",
+      "public_url": "http://127.0.0.1:9101",
+      "workdir": "/opt/capstone-demo/r1"
+    },
+    {
+      "id": "r2",
+      "os": "linux",
+      "ssh_host": "192.0.2.20",
+      "ssh_port": 40929,
+      "ssh_user": "root",
+      "receiver_listen": "0.0.0.0:9101",
+      "public_url": "http://192.0.2.20:9101",
+      "workdir": "/opt/capstone-demo/r2"
+    },
+    {
+      "id": "r3",
+      "os": "windows",
+      "ssh_host": "192.0.2.30",
+      "ssh_port": 40930,
+      "ssh_user": "capdemo",
+      "receiver_listen": "0.0.0.0:9101",
+      "public_url": "http://192.0.2.30:9101",
+      "workdir": "C:\\CapstoneDemo\\receivers\\r3"
+    }
+  ]
+}

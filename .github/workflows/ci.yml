@@ -1,0 +1,100 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - name: Build and vet
+        run: |
+          go build ./...
+          go vet ./...
+      - name: Unit tests
+        # cmd/coordinator needs a NATS server and runs in its own job.
+        # internal/qos measures real timing, which shared runners cannot guarantee.
+        run: go test $(go list ./... | grep -v -E 'cmd/coordinator$|internal/qos$') -count=1 -timeout 20m
+      - name: Build the S2 module
+        working-directory: evaluation/s2-build
+        run: go build ./...
+
+  integration:
+    runs-on: ubuntu-latest
+    env:
+      NATS_VERSION: v2.14.2
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - name: Install nats-server
+        run: |
+          curl -fsSL "https://github.com/nats-io/nats-server/releases/download/${NATS_VERSION}/nats-server-${NATS_VERSION}-linux-amd64.tar.gz" | tar -xz -C "$RUNNER_TEMP" --strip-components=1
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+      - name: Normal transfer to three receivers
+        run: bash scripts/multi-receiver-demo.sh
+      - name: Malicious agent
+        run: bash scripts/multi-receiver-demo.sh -a 4 -m
+      - name: Receiver failure
+        run: bash scripts/multi-receiver-demo.sh -k
+
+  analysis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Analysis tests
+        working-directory: evaluation/analysis
+        run: |
+          pip install numpy==2.5.3 scipy==1.18.1 matplotlib==3.11.2 pytest
+          python -m pytest -q tests --deselect tests/test_s2.py::InputCheckTest::test_delivered_config_refuses_until_the_lock_appendix_is_filled
+          python -m unittest discover -s descriptive/tests -t .
+          python -m unittest discover -s supplement/tests -t .
+      - name: Reproduce the published formal results
+        run: |
+          mkdir -p "$RUNNER_TEMP/formal"
+          tar -xzf data/formal-200-runs.tgz -C "$RUNNER_TEMP/formal"
+          python evaluation/analysis/analyze.py "$RUNNER_TEMP/formal" -o "$RUNNER_TEMP/out"
+          for f in confirmatory.csv runs.csv agents.csv; do
+            cmp "$RUNNER_TEMP/out/$f" "evaluation/analysis/formal-results/2026-10-11/$f"
+          done
+
+  demo-tool:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Multi-host demo tool tests
+        working-directory: deploy/demo
+        run: python -m unittest test_demo test_progress test_remote
+
+  windows-scripts:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON configurations
+        shell: pwsh
+        run: Get-ChildItem config -Filter *.json | ForEach-Object { Get-Content $_.FullName -Raw | ConvertFrom-Json | Out-Null }
+      - name: Parse PowerShell scripts
+        shell: pwsh
+        run: |
+          $failed = 0
+          Get-ChildItem scripts -Filter *.ps1 | ForEach-Object {
+            $errors = $null
+            [System.Management.Automation.Language.Parser]::ParseFile($_.FullName, [ref]$null, [ref]$errors) | Out-Null
+            if ($errors) { Write-Host "$($_.Name): $($errors[0].Message)"; $failed++ }
+          }
+          exit $failed

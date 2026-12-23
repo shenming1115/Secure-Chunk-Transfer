@@ -1,0 +1,31 @@
+{
+  "nats_url": "nats://127.0.0.1:4222",
+  "receiver_listen": ":9001",
+  "receiver_url": "http://127.0.0.1:9001",
+  "secret": "dev-secret",
+  "scenario": "normal",
+  "mode": "verification-driven",
+  "file_size_mb": 4,
+  "chunk_size_kb": 256,
+  "timeout_seconds": 120,
+  "agent_count": 2,
+  "jetstream": true,
+  "strict_targeting": true,
+  "receiver_ledger": "results/receiver-ledger.json",
+  "manifest_key_id": "hmac-2026-08",
+  "receiver_keyring": "config/receiver-keyring.example.json",
+  "diagnostics": {
+    "coordinator": "127.0.0.1:6060",
+    "receiver": "127.0.0.1:6061",
+    "agent": "127.0.0.1:6062"
+  },
+  "scheduler_config": "config/scheduler.example.json",
+  "checkpoint": "results/coordinator-checkpoint.json",
+  "event_log": "results/events.jsonl",
+  "network_profile": {
+    "delay_ms": 50,
+    "jitter_ms": 5,
+    "loss_percent": 1,
+    "rate_mbit": 100
+  }
+}

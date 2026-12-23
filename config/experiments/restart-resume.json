@@ -1,0 +1,21 @@
+{
+  "schema_version": "cp2-controlled-scenario/v1",
+  "scenario_id": "coordinator-restart-resume",
+  "scenario_family": "restart-resume",
+  "description": "Deterministic Coordinator crash and checkpoint resume during a larger local transfer.",
+  "environment": "local controlled experiment",
+  "input_file": {"generator": "deterministic-pattern-v1", "size_bytes": 67108864, "content_seed": 24018566},
+  "chunk_size_bytes": 262144,
+  "agents": [
+    {"agent_id": "agent-good", "replica_set": "r1", "failure_domain": "local-a", "concurrency": 2},
+    {"agent_id": "agent-good-2", "replica_set": "r1", "failure_domain": "local-b", "concurrency": 2}
+  ],
+  "modes": ["performance-only", "verification-only", "verification-driven-fixed", "dual-trust-adaptive", "dual-trust-adaptive-prediction"],
+  "fault_plan": [{"fault_id": "restart-coordinator", "kind": "restart_resume", "class": "operational", "first_n": 1}],
+  "repetitions": 20,
+  "warmup": {"runs": 1, "discard_from_aggregation": true},
+  "runtime": {"lease_ms": 5000, "timeout_ms": 120000, "retry_limit": 8, "tick_ms": 250, "concurrency": 2},
+  "features": {"encryption": false, "merkle_mode": "full-list", "capability_mode": "disabled", "identity_mode": "legacy-authenticated", "storage_profile": "replicated", "diversity_enabled": false, "network_profile": "loopback-controlled"},
+  "seed": 24021566,
+  "fault_oracle": {"available": true, "agents": [{"agent_id": "agent-good", "class": "healthy", "label": "honest"}, {"agent_id": "agent-good-2", "class": "healthy", "label": "honest"}], "notes": "The restart is an operational campaign event, not a malicious Agent label."}
+}

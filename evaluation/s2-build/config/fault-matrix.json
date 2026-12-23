@@ -1,0 +1,35 @@
+{
+  "version": "fault-matrix-v2",
+  "live_scenarios": [
+    "normal",
+    "persistent-malicious",
+    "on-off-malicious",
+    "tampered-chunk",
+    "modified-metadata",
+    "stale-chunk",
+    "receipt-replay",
+    "forged-completion",
+    "agent-impersonation",
+    "slow-honest",
+    "temporary-timeout",
+    "shared-network-degradation",
+    "delayed-result"
+  ],
+  "component_scenarios": {
+    "agent-restart": "worker and JetStream durable-consumer recovery tests",
+    "coordinator-restart": "internal/scheduler checkpoint resume tests",
+    "receiver-restart": "receiver ledger restore and byte revalidation tests",
+    "ledger-tampering": "receiver output/ledger tamper restart rejection test",
+    "duplicate-jetstream-delivery": "scheduler duplicate result and receiver duplicate commit idempotency tests",
+    "out-of-order-result": "scheduler stale-attempt and late-result invariant tests"
+  },
+  "formal_repetitions": 20,
+  "preferred_repetitions": 30,
+  "ground_truth_labels": [
+    "honest",
+    "slow-honest",
+    "intermittently-unavailable",
+    "persistently-malicious",
+    "on-off-malicious"
+  ]
+}

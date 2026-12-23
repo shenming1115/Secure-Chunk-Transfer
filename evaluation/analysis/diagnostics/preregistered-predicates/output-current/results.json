@@ -1,0 +1,2535 @@
+{
+  "runs_total": 28,
+  "runs_valid": 28,
+  "runs_pass": 28,
+  "runs_fail": 0,
+  "runs_incomplete": 0,
+  "incomplete": [],
+  "holm_family": [
+    "H2b",
+    "H3b-deprioritized",
+    "H3b-minO"
+  ],
+  "results": [
+    {
+      "id": "H1[verification-only]",
+      "kind": "property",
+      "description": "H1, mode verification-only, judged on its own: every persistent-malicious run passes (a) final integrity (output SHA-256 equals the source) and (b) agent-level isolation F1 = 1 by quarantined state transitions (the malicious agent quarantined, no honest agent quarantined). A single integrity failure makes H1 fail for this mode; the run stays in the data and is never rerun or replaced.",
+      "predicate": "h1_integrity_and_isolation",
+      "role": "",
+      "counts_toward_hypothesis": true,
+      "runs": {
+        "mode": "verification-only",
+        "scenario": [
+          "persistent-malicious"
+        ]
+      },
+      "selected": 2,
+      "successes": 2,
+      "trials": 2,
+      "not_applicable": 0,
+      "not_evaluable": {},
+      "proportion": {
+        "successes": 2,
+        "trials": 2,
+        "estimate": 1.0,
+        "ci_low": 0.15811388300841903,
+        "ci_high": 1.0
+      },
+      "expected_runs": 20,
+      "all_hold": true,
+      "meets_target": false,
+      "integrity_failures": [],
+      "s_drop_evidence": {},
+      "rows": [
+        {
+          "run_id": "persistent-malicious-verification-only-full-r1",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r2",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        }
+      ],
+      "test": "none (property; Clopper-Pearson 95% interval only)"
+    },
+    {
+      "id": "H1[verification-driven-fixed]",
+      "kind": "property",
+      "description": "H1, mode verification-driven-fixed, judged on its own: every persistent-malicious run passes (a) final integrity (output SHA-256 equals the source) and (b) agent-level isolation F1 = 1 by quarantined state transitions (the malicious agent quarantined, no honest agent quarantined). A single integrity failure makes H1 fail for this mode; the run stays in the data and is never rerun or replaced.",
+      "predicate": "h1_integrity_and_isolation",
+      "role": "",
+      "counts_toward_hypothesis": true,
+      "runs": {
+        "mode": "verification-driven-fixed",
+        "scenario": [
+          "persistent-malicious"
+        ]
+      },
+      "selected": 2,
+      "successes": 2,
+      "trials": 2,
+      "not_applicable": 0,
+      "not_evaluable": {},
+      "proportion": {
+        "successes": 2,
+        "trials": 2,
+        "estimate": 1.0,
+        "ci_low": 0.15811388300841903,
+        "ci_high": 1.0
+      },
+      "expected_runs": 20,
+      "all_hold": true,
+      "meets_target": false,
+      "integrity_failures": [],
+      "s_drop_evidence": {},
+      "rows": [
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r1",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r2",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        }
+      ],
+      "test": "none (property; Clopper-Pearson 95% interval only)"
+    },
+    {
+      "id": "H1[dual-trust-adaptive]",
+      "kind": "property",
+      "description": "H1, mode dual-trust-adaptive, judged on its own: every persistent-malicious run passes (a) final integrity (output SHA-256 equals the source) and (b) agent-level isolation F1 = 1 by quarantined state transitions (the malicious agent quarantined, no honest agent quarantined). A single integrity failure makes H1 fail for this mode; the run stays in the data and is never rerun or replaced.",
+      "predicate": "h1_integrity_and_isolation",
+      "role": "",
+      "counts_toward_hypothesis": true,
+      "runs": {
+        "mode": "dual-trust-adaptive",
+        "scenario": [
+          "persistent-malicious"
+        ],
+        "variant": "full"
+      },
+      "selected": 2,
+      "successes": 2,
+      "trials": 2,
+      "not_applicable": 0,
+      "not_evaluable": {},
+      "proportion": {
+        "successes": 2,
+        "trials": 2,
+        "estimate": 1.0,
+        "ci_low": 0.15811388300841903,
+        "ci_high": 1.0
+      },
+      "expected_runs": 20,
+      "all_hold": true,
+      "meets_target": false,
+      "integrity_failures": [],
+      "s_drop_evidence": {},
+      "rows": [
+        {
+          "run_id": "persistent-malicious-dual-trust-adaptive-full-r1",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        },
+        {
+          "run_id": "persistent-malicious-dual-trust-adaptive-full-r2",
+          "outcome": "PASS",
+          "holds": true,
+          "integrity": true,
+          "isolation_f1_is_1": true,
+          "honest_quarantined": []
+        }
+      ],
+      "test": "none (property; Clopper-Pearson 95% interval only)"
+    },
+    {
+      "id": "H1-negative-control[performance-only]",
+      "kind": "property",
+      "description": "Same predicate as H1 under performance-only; reported as a negative control only.",
+      "predicate": "h1_integrity_and_isolation",
+      "role": "negative control (reported separately, does not count toward H1)",
+      "counts_toward_hypothesis": false,
+      "runs": {
+        "mode": "performance-only",
+        "scenario": [
+          "persistent-malicious"
+        ]
+      },
+      "selected": 0,
+      "successes": 0,
+      "trials": 0,
+      "not_applicable": 0,
+      "not_evaluable": {},
+      "proportion": {
+        "successes": 0,
+        "trials": 0,
+        "estimate": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      "expected_runs": 20,
+      "all_hold": false,
+      "meets_target": false,
+      "integrity_failures": [],
+      "s_drop_evidence": {},
+      "rows": [],
+      "test": "none (property; Clopper-Pearson 95% interval only)"
+    },
+    {
+      "id": "H1-descriptive",
+      "kind": "descriptive_by_mode",
+      "description": "Descriptive, no test: completion time, and the malicious agent's first security failure to its quarantined transition, by mode.",
+      "runs": {
+        "scenario": [
+          "persistent-malicious"
+        ],
+        "mode": [
+          "verification-only",
+          "verification-driven-fixed",
+          "dual-trust-adaptive",
+          "performance-only"
+        ]
+      },
+      "by_mode": {
+        "dual-trust-adaptive": {
+          "runs": 2,
+          "completion_seconds": [
+            0.134756,
+            0.166835
+          ],
+          "security_failure_to_quarantine_seconds": [
+            0.007095,
+            0.010571
+          ],
+          "malicious_never_quarantined": 0,
+          "completion_seconds_median": 0.1507955,
+          "security_failure_to_quarantine_seconds_median": 0.008833,
+          "completion_seconds_range": [
+            0.134756,
+            0.166835
+          ],
+          "security_failure_to_quarantine_seconds_range": [
+            0.007095,
+            0.010571
+          ]
+        },
+        "verification-driven-fixed": {
+          "runs": 2,
+          "completion_seconds": [
+            0.157284,
+            0.154931
+          ],
+          "security_failure_to_quarantine_seconds": [
+            0.010931,
+            0.008498
+          ],
+          "malicious_never_quarantined": 0,
+          "completion_seconds_median": 0.1561075,
+          "security_failure_to_quarantine_seconds_median": 0.009714500000000001,
+          "completion_seconds_range": [
+            0.154931,
+            0.157284
+          ],
+          "security_failure_to_quarantine_seconds_range": [
+            0.008498,
+            0.010931
+          ]
+        },
+        "verification-only": {
+          "runs": 2,
+          "completion_seconds": [
+            0.145659,
+            0.148369
+          ],
+          "security_failure_to_quarantine_seconds": [
+            0.014235,
+            0.007876
+          ],
+          "malicious_never_quarantined": 0,
+          "completion_seconds_median": 0.147014,
+          "security_failure_to_quarantine_seconds_median": 0.0110555,
+          "completion_seconds_range": [
+            0.145659,
+            0.148369
+          ],
+          "security_failure_to_quarantine_seconds_range": [
+            0.007876,
+            0.014235
+          ]
+        }
+      },
+      "note": "descriptive; no test"
+    },
+    {
+      "id": "H2a[verification-only]",
+      "kind": "property",
+      "description": "H2a, mode verification-only, judged on its own, temporary-timeout-and-recovery only: the faulted agent's \u0394S = 0 and it is never quarantined. Any \u0394S > 0 is traced to the security evidence in events.jsonl that lowered S and reported with its rate. If the decision traces of a mode carry no S, \u0394S is reported as not computable; no other metric is substituted.",
+      "predicate": "h2a_faulted_delta_s_zero_not_quarantined",
+      "role": "",
+      "counts_toward_hypothesis": true,
+      "runs": {
+        "mode": "verification-only",
+        "scenario": [
+          "temporary-timeout-and-recovery"
+        ]
+      },
+      "selected": 0,
+      "successes": 0,
+      "trials": 0,
+      "not_applicable": 0,
+      "not_evaluable": {},
+      "proportion": {
+        "successes": 0,
+        "trials": 0,
+        "estimate": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      "expected_runs": 20,
+      "all_hold": false,
+      "meets_target": false,
+      "integrity_failures": [],
+      "s_drop_evidence": {},
+      "rows": [],
+      "test": "none (property; Clopper-Pearson 95% interval only)"
+    },
+    {
+      "id": "H2a[verification-driven-fixed]",
+      "kind": "property",
+      "description": "H2a, mode verification-driven-fixed, judged on its own, temporary-timeout-and-recovery only: the faulted agent's \u0394S = 0 and it is never quarantined. Any \u0394S > 0 is traced to the security evidence in events.jsonl that lowered S and reported with its rate. If the decision traces of a mode carry no S, \u0394S is reported as not computable; no other metric is substituted.",
+      "predicate": "h2a_faulted_delta_s_zero_not_quarantined",
+      "role": "",
+      "counts_toward_hypothesis": true,
+      "runs": {
+        "mode": "verification-driven-fixed",
+        "scenario": [
+          "temporary-timeout-and-recovery"
+        ]
+      },
+      "selected": 2,
+      "successes": 2,
+      "trials": 2,
+      "not_applicable": 0,
+      "not_evaluable": {},
+      "proportion": {
+        "successes": 2,
+        "trials": 2,
+        "estimate": 1.0,
+        "ci_low": 0.15811388300841903,
+        "ci_high": 1.0
+      },
+      "expected_runs": 20,
+      "all_hold": true,
+      "meets_target": false,
+      "integrity_failures": [],
+      "s_drop_evidence": {},
+      "rows": [
+        {
+          "run_id": "temporary-timeout-and-recovery-verification-driven-fixed-full-r1",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "temporary-timeout-and-recovery-verification-driven-fixed-full-r2",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        }
+      ],
+      "test": "none (property; Clopper-Pearson 95% interval only)"
+    },
+    {
+      "id": "H2a[dual-trust-adaptive]",
+      "kind": "property",
+      "description": "H2a, mode dual-trust-adaptive, judged on its own, temporary-timeout-and-recovery only: the faulted agent's \u0394S = 0 and it is never quarantined. Any \u0394S > 0 is traced to the security evidence in events.jsonl that lowered S and reported with its rate. If the decision traces of a mode carry no S, \u0394S is reported as not computable; no other metric is substituted.",
+      "predicate": "h2a_faulted_delta_s_zero_not_quarantined",
+      "role": "",
+      "counts_toward_hypothesis": true,
+      "runs": {
+        "mode": "dual-trust-adaptive",
+        "scenario": [
+          "temporary-timeout-and-recovery"
+        ],
+        "variant": "full"
+      },
+      "selected": 2,
+      "successes": 2,
+      "trials": 2,
+      "not_applicable": 0,
+      "not_evaluable": {},
+      "proportion": {
+        "successes": 2,
+        "trials": 2,
+        "estimate": 1.0,
+        "ci_low": 0.15811388300841903,
+        "ci_high": 1.0
+      },
+      "expected_runs": 20,
+      "all_hold": true,
+      "meets_target": false,
+      "integrity_failures": [],
+      "s_drop_evidence": {},
+      "rows": [
+        {
+          "run_id": "temporary-timeout-and-recovery-dual-trust-adaptive-full-r1",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        },
+        {
+          "run_id": "temporary-timeout-and-recovery-dual-trust-adaptive-full-r2",
+          "outcome": "PASS",
+          "holds": true,
+          "s_dropped": {},
+          "faulted_quarantined": []
+        }
+      ],
+      "test": "none (property; Clopper-Pearson 95% interval only)"
+    },
+    {
+      "id": "H2b",
+      "kind": "comparison",
+      "family": "confirmatory",
+      "description": "Completion time, Dual-Trust vs fixed threshold, temporary-timeout-and-recovery only (no pooling). A FAIL run (not completed within its budget) enters at the budget, the worst value. Sensitivity analyses (outside the Holm family): without FAIL runs; without runs with a first-task loss.",
+      "metric": "completion_seconds",
+      "a": {
+        "mode": "dual-trust-adaptive",
+        "variant": "full"
+      },
+      "b": {
+        "mode": "verification-driven-fixed"
+      },
+      "runs": {
+        "scenario": [
+          "temporary-timeout-and-recovery"
+        ]
+      },
+      "test": "Mann-Whitney U, two-sided",
+      "engineering_threshold": {
+        "type": "fraction_of_b_median",
+        "value": 0.1
+      },
+      "fail_value": "budget",
+      "records_a": [
+        {
+          "run_id": "temporary-timeout-and-recovery-dual-trust-adaptive-full-r1",
+          "outcome": "PASS",
+          "value": 18.117854,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "temporary-timeout-and-recovery-dual-trust-adaptive-full-r2",
+          "outcome": "PASS",
+          "value": 16.76505,
+          "source": "measured",
+          "first_task_lost": false
+        }
+      ],
+      "records_b": [
+        {
+          "run_id": "temporary-timeout-and-recovery-verification-driven-fixed-full-r1",
+          "outcome": "PASS",
+          "value": 17.094726,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "temporary-timeout-and-recovery-verification-driven-fixed-full-r2",
+          "outcome": "PASS",
+          "value": 16.785386,
+          "source": "measured",
+          "first_task_lost": false
+        }
+      ],
+      "excluded_a": [],
+      "excluded_b": [],
+      "fail_at_budget_a": 0,
+      "fail_at_budget_b": 0,
+      "n_a": 2,
+      "n_b": 2,
+      "values_a": [
+        18.117854,
+        16.76505
+      ],
+      "values_b": [
+        17.094726,
+        16.785386
+      ],
+      "median_a": 17.441451999999998,
+      "median_b": 16.940056,
+      "u": 2.0,
+      "p_value": 1.0,
+      "median_difference": {
+        "estimate": 0.5013959999999997,
+        "ci_low": -0.32967600000000274,
+        "ci_high": 1.3324680000000022,
+        "resamples": 10000,
+        "seed": 24018566
+      },
+      "engineering_threshold_value": 1.6940056,
+      "engineering_meaningful": false,
+      "sensitivity": [
+        {
+          "n_a": 2,
+          "n_b": 2,
+          "values_a": [
+            18.117854,
+            16.76505
+          ],
+          "values_b": [
+            17.094726,
+            16.785386
+          ],
+          "median_a": 17.441451999999998,
+          "median_b": 16.940056,
+          "u": 2.0,
+          "p_value": 1.0,
+          "median_difference": {
+            "estimate": 0.5013959999999997,
+            "ci_low": -0.32967600000000274,
+            "ci_high": 1.3324680000000022,
+            "resamples": 10000,
+            "seed": 24018566
+          },
+          "engineering_threshold_value": 1.6940056,
+          "engineering_meaningful": false,
+          "name": "exclude_fail",
+          "description": "FAIL runs excluded",
+          "removed_a": 0,
+          "removed_b": 0
+        },
+        {
+          "n_a": 2,
+          "n_b": 2,
+          "values_a": [
+            18.117854,
+            16.76505
+          ],
+          "values_b": [
+            17.094726,
+            16.785386
+          ],
+          "median_a": 17.441451999999998,
+          "median_b": 16.940056,
+          "u": 2.0,
+          "p_value": 1.0,
+          "median_difference": {
+            "estimate": 0.5013959999999997,
+            "ci_low": -0.32967600000000274,
+            "ci_high": 1.3324680000000022,
+            "resamples": 10000,
+            "seed": 24018566
+          },
+          "engineering_threshold_value": 1.6940056,
+          "engineering_meaningful": false,
+          "name": "exclude_first_task_lost",
+          "description": "runs with first-task loss excluded",
+          "removed_a": 0,
+          "removed_b": 0
+        }
+      ],
+      "holm": {
+        "p": 1.0,
+        "p_holm": 1.0,
+        "reject": false
+      }
+    },
+    {
+      "id": "H3a",
+      "kind": "property",
+      "description": "H3a, shared-network-fault-with-malicious-control, dual-trust-adaptive full: F1 = 1 (the on-off malicious agent quarantined), FPR = 0 (none of the 3 honest agents quarantined) and \u0394S = 0 for both faulted honest agents. Prerequisite check per run: shared_network_degraded appears in the decision traces; runs without it remain valid data and their share is reported separately.",
+      "predicate": "h3a_isolation_and_faulted_delta_s_zero",
+      "role": "",
+      "counts_toward_hypothesis": true,
+      "runs": {
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "scenario": [
+          "shared-network-fault-with-malicious-control"
+        ]
+      },
+      "selected": 7,
+      "successes": 0,
+      "trials": 7,
+      "not_applicable": 0,
+      "not_evaluable": {},
+      "proportion": {
+        "successes": 0,
+        "trials": 7,
+        "estimate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.40961639722500337
+      },
+      "expected_runs": 20,
+      "all_hold": false,
+      "meets_target": false,
+      "integrity_failures": [],
+      "s_drop_evidence": {},
+      "rows": [
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r1",
+          "outcome": "PASS",
+          "holds": false,
+          "s_dropped": {},
+          "isolation_f1_is_1": false,
+          "honest_quarantined": [],
+          "shared_network_triggered": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r2",
+          "outcome": "PASS",
+          "holds": false,
+          "s_dropped": {},
+          "isolation_f1_is_1": false,
+          "honest_quarantined": [],
+          "shared_network_triggered": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r3",
+          "outcome": "PASS",
+          "holds": false,
+          "s_dropped": {},
+          "isolation_f1_is_1": false,
+          "honest_quarantined": [],
+          "shared_network_triggered": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r4",
+          "outcome": "PASS",
+          "holds": false,
+          "s_dropped": {},
+          "isolation_f1_is_1": false,
+          "honest_quarantined": [],
+          "shared_network_triggered": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r5",
+          "outcome": "PASS",
+          "holds": false,
+          "s_dropped": {},
+          "isolation_f1_is_1": false,
+          "honest_quarantined": [],
+          "shared_network_triggered": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r1",
+          "outcome": "PASS",
+          "holds": false,
+          "s_dropped": {},
+          "isolation_f1_is_1": false,
+          "honest_quarantined": [],
+          "shared_network_triggered": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r2",
+          "outcome": "PASS",
+          "holds": false,
+          "s_dropped": {},
+          "isolation_f1_is_1": false,
+          "honest_quarantined": [],
+          "shared_network_triggered": true
+        }
+      ],
+      "test": "none (property; Clopper-Pearson 95% interval only)",
+      "prerequisite_shared_network": {
+        "triggered": 7,
+        "not_triggered": [],
+        "unknown": 0
+      }
+    },
+    {
+      "id": "H3b-minO",
+      "kind": "comparison",
+      "family": "confirmatory",
+      "description": "Mean over the two simultaneously faulted honest agents of each agent's lowest Operational Reliability (pre-registered definition; the lower of the two would be set by the first agent to fail, which passive shared-network detection cannot protect, and would mask a difference by construction), full vs ablation no-shared-network-awareness, shared-network-fault-with-malicious-control only. Descriptive, not tested: lowest O of the first-to-fail and second-to-fail agent. Computed from the decision traces of every valid run, FAIL runs included. Sensitivity analyses (outside Holm): without runs with a first-task loss; without FAIL runs.",
+      "metric": "faulted_honest_mean_min_o",
+      "a": {
+        "variant": "full"
+      },
+      "b": {
+        "variant": "no-shared-network-awareness"
+      },
+      "runs": {
+        "mode": "dual-trust-adaptive",
+        "scenario": [
+          "shared-network-fault-with-malicious-control"
+        ]
+      },
+      "test": "Mann-Whitney U, two-sided",
+      "engineering_threshold": {
+        "type": "absolute",
+        "value": 0.1
+      },
+      "fail_value": null,
+      "records_a": [
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r1",
+          "outcome": "PASS",
+          "value": 0.7666666666666667,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r2",
+          "outcome": "PASS",
+          "value": 0.7833333333333334,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r3",
+          "outcome": "PASS",
+          "value": 0.7666666666666667,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r4",
+          "outcome": "PASS",
+          "value": 0.8,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r5",
+          "outcome": "PASS",
+          "value": 0.8500000000000001,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r1",
+          "outcome": "PASS",
+          "value": 0.8500000000000001,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r2",
+          "outcome": "PASS",
+          "value": 0.7666666666666667,
+          "source": "measured",
+          "first_task_lost": false
+        }
+      ],
+      "records_b": [
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r1",
+          "outcome": "PASS",
+          "value": 1.6653345369377348e-16,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r2",
+          "outcome": "PASS",
+          "value": 1.6653345369377348e-16,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r3",
+          "outcome": "PASS",
+          "value": 1.6653345369377348e-16,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r4",
+          "outcome": "PASS",
+          "value": 1.6653345369377348e-16,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r5",
+          "outcome": "PASS",
+          "value": 1.6653345369377348e-16,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r1",
+          "outcome": "PASS",
+          "value": 1.6653345369377348e-16,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r2",
+          "outcome": "PASS",
+          "value": 1.6653345369377348e-16,
+          "source": "measured",
+          "first_task_lost": false
+        }
+      ],
+      "excluded_a": [],
+      "excluded_b": [],
+      "fail_at_budget_a": 0,
+      "fail_at_budget_b": 0,
+      "n_a": 7,
+      "n_b": 7,
+      "values_a": [
+        0.7666666666666667,
+        0.7833333333333334,
+        0.7666666666666667,
+        0.8,
+        0.8500000000000001,
+        0.8500000000000001,
+        0.7666666666666667
+      ],
+      "values_b": [
+        1.6653345369377348e-16,
+        1.6653345369377348e-16,
+        1.6653345369377348e-16,
+        1.6653345369377348e-16,
+        1.6653345369377348e-16,
+        1.6653345369377348e-16,
+        1.6653345369377348e-16
+      ],
+      "median_a": 0.7833333333333334,
+      "median_b": 1.6653345369377348e-16,
+      "u": 49.0,
+      "p_value": 0.0009826138616711895,
+      "median_difference": {
+        "estimate": 0.7833333333333332,
+        "ci_low": 0.7666666666666666,
+        "ci_high": 0.8499999999999999,
+        "resamples": 10000,
+        "seed": 24018566
+      },
+      "engineering_threshold_value": 0.1,
+      "engineering_meaningful": true,
+      "fail_order_min_o": {
+        "a": {
+          "first_to_fail": {
+            "n": 7,
+            "median": 0.6333333333333334,
+            "min": 0.6000000000000001,
+            "max": 0.7666666666666667,
+            "values": [
+              0.6000000000000001,
+              0.6333333333333334,
+              0.6000000000000001,
+              0.7333333333333334,
+              0.7666666666666667,
+              0.7666666666666667,
+              0.6000000000000001
+            ]
+          },
+          "second_to_fail": {
+            "n": 7,
+            "median": 0.9333333333333333,
+            "min": 0.8666666666666667,
+            "max": 0.9333333333333333,
+            "values": [
+              0.9333333333333333,
+              0.9333333333333333,
+              0.9333333333333333,
+              0.8666666666666667,
+              0.9333333333333333,
+              0.9333333333333333,
+              0.9333333333333333
+            ]
+          },
+          "not_failed": {
+            "n": 0,
+            "median": null,
+            "min": null,
+            "max": null,
+            "values": []
+          }
+        },
+        "b": {
+          "first_to_fail": {
+            "n": 7,
+            "median": 1.6653345369377348e-16,
+            "min": 1.6653345369377348e-16,
+            "max": 1.6653345369377348e-16,
+            "values": [
+              1.6653345369377348e-16,
+              1.6653345369377348e-16,
+              1.6653345369377348e-16,
+              1.6653345369377348e-16,
+              1.6653345369377348e-16,
+              1.6653345369377348e-16,
+              1.6653345369377348e-16
+            ]
+          },
+          "second_to_fail": {
+            "n": 7,
+            "median": 1.6653345369377348e-16,
+            "min": 1.6653345369377348e-16,
+            "max": 1.6653345369377348e-16,
+            "values": [
+              1.6653345369377348e-16,
+              1.6653345369377348e-16,
+              1.6653345369377348e-16,
+              1.6653345369377348e-16,
+              1.6653345369377348e-16,
+              1.6653345369377348e-16,
+              1.6653345369377348e-16
+            ]
+          },
+          "not_failed": {
+            "n": 0,
+            "median": null,
+            "min": null,
+            "max": null,
+            "values": []
+          }
+        }
+      },
+      "sensitivity": [
+        {
+          "n_a": 7,
+          "n_b": 7,
+          "values_a": [
+            0.7666666666666667,
+            0.7833333333333334,
+            0.7666666666666667,
+            0.8,
+            0.8500000000000001,
+            0.8500000000000001,
+            0.7666666666666667
+          ],
+          "values_b": [
+            1.6653345369377348e-16,
+            1.6653345369377348e-16,
+            1.6653345369377348e-16,
+            1.6653345369377348e-16,
+            1.6653345369377348e-16,
+            1.6653345369377348e-16,
+            1.6653345369377348e-16
+          ],
+          "median_a": 0.7833333333333334,
+          "median_b": 1.6653345369377348e-16,
+          "u": 49.0,
+          "p_value": 0.0009826138616711895,
+          "median_difference": {
+            "estimate": 0.7833333333333332,
+            "ci_low": 0.7666666666666666,
+            "ci_high": 0.8499999999999999,
+            "resamples": 10000,
+            "seed": 24018566
+          },
+          "engineering_threshold_value": 0.1,
+          "engineering_meaningful": true,
+          "name": "exclude_first_task_lost",
+          "description": "runs with first-task loss excluded",
+          "removed_a": 0,
+          "removed_b": 0
+        },
+        {
+          "n_a": 7,
+          "n_b": 7,
+          "values_a": [
+            0.7666666666666667,
+            0.7833333333333334,
+            0.7666666666666667,
+            0.8,
+            0.8500000000000001,
+            0.8500000000000001,
+            0.7666666666666667
+          ],
+          "values_b": [
+            1.6653345369377348e-16,
+            1.6653345369377348e-16,
+            1.6653345369377348e-16,
+            1.6653345369377348e-16,
+            1.6653345369377348e-16,
+            1.6653345369377348e-16,
+            1.6653345369377348e-16
+          ],
+          "median_a": 0.7833333333333334,
+          "median_b": 1.6653345369377348e-16,
+          "u": 49.0,
+          "p_value": 0.0009826138616711895,
+          "median_difference": {
+            "estimate": 0.7833333333333332,
+            "ci_low": 0.7666666666666666,
+            "ci_high": 0.8499999999999999,
+            "resamples": 10000,
+            "seed": 24018566
+          },
+          "engineering_threshold_value": 0.1,
+          "engineering_meaningful": true,
+          "name": "exclude_fail",
+          "description": "FAIL runs excluded",
+          "removed_a": 0,
+          "removed_b": 0
+        }
+      ],
+      "holm": {
+        "p": 0.0009826138616711895,
+        "p_holm": 0.0029478415850135685,
+        "reject": true
+      }
+    },
+    {
+      "id": "H3b-deprioritized",
+      "kind": "comparison",
+      "family": "confirmatory",
+      "description": "Assignment rounds in which a faulted honest agent is deprioritized (metrics.causal_trace.candidates[].state), summed over the two simultaneously faulted honest agents, full vs ablation no-shared-network-awareness, shared-network-fault-with-malicious-control only. Computed from the decision traces of every valid run, FAIL runs included. Sensitivity analyses (outside Holm): without runs with a first-task loss; without FAIL runs.",
+      "metric": "faulted_honest_deprioritized_rounds",
+      "a": {
+        "variant": "full"
+      },
+      "b": {
+        "variant": "no-shared-network-awareness"
+      },
+      "runs": {
+        "mode": "dual-trust-adaptive",
+        "scenario": [
+          "shared-network-fault-with-malicious-control"
+        ]
+      },
+      "test": "Mann-Whitney U, two-sided",
+      "engineering_threshold": {
+        "type": "absolute",
+        "value": 1
+      },
+      "fail_value": null,
+      "records_a": [
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r1",
+          "outcome": "PASS",
+          "value": 0,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r2",
+          "outcome": "PASS",
+          "value": 0,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r3",
+          "outcome": "PASS",
+          "value": 0,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r4",
+          "outcome": "PASS",
+          "value": 0,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r5",
+          "outcome": "PASS",
+          "value": 0,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r1",
+          "outcome": "PASS",
+          "value": 0,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r2",
+          "outcome": "PASS",
+          "value": 0,
+          "source": "measured",
+          "first_task_lost": false
+        }
+      ],
+      "records_b": [
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r1",
+          "outcome": "PASS",
+          "value": 105,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r2",
+          "outcome": "PASS",
+          "value": 94,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r3",
+          "outcome": "PASS",
+          "value": 110,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r4",
+          "outcome": "PASS",
+          "value": 90,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r5",
+          "outcome": "PASS",
+          "value": 110,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r1",
+          "outcome": "PASS",
+          "value": 96,
+          "source": "measured",
+          "first_task_lost": false
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r2",
+          "outcome": "PASS",
+          "value": 96,
+          "source": "measured",
+          "first_task_lost": false
+        }
+      ],
+      "excluded_a": [],
+      "excluded_b": [],
+      "fail_at_budget_a": 0,
+      "fail_at_budget_b": 0,
+      "n_a": 7,
+      "n_b": 7,
+      "values_a": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "values_b": [
+        105.0,
+        94.0,
+        110.0,
+        90.0,
+        110.0,
+        96.0,
+        96.0
+      ],
+      "median_a": 0.0,
+      "median_b": 96.0,
+      "u": 0.0,
+      "p_value": 0.001027148423571817,
+      "median_difference": {
+        "estimate": -96.0,
+        "ci_low": -110.0,
+        "ci_high": -94.0,
+        "resamples": 10000,
+        "seed": 24018566
+      },
+      "engineering_threshold_value": 1.0,
+      "engineering_meaningful": true,
+      "sensitivity": [
+        {
+          "n_a": 7,
+          "n_b": 7,
+          "values_a": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "values_b": [
+            105.0,
+            94.0,
+            110.0,
+            90.0,
+            110.0,
+            96.0,
+            96.0
+          ],
+          "median_a": 0.0,
+          "median_b": 96.0,
+          "u": 0.0,
+          "p_value": 0.001027148423571817,
+          "median_difference": {
+            "estimate": -96.0,
+            "ci_low": -110.0,
+            "ci_high": -94.0,
+            "resamples": 10000,
+            "seed": 24018566
+          },
+          "engineering_threshold_value": 1.0,
+          "engineering_meaningful": true,
+          "name": "exclude_first_task_lost",
+          "description": "runs with first-task loss excluded",
+          "removed_a": 0,
+          "removed_b": 0
+        },
+        {
+          "n_a": 7,
+          "n_b": 7,
+          "values_a": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "values_b": [
+            105.0,
+            94.0,
+            110.0,
+            90.0,
+            110.0,
+            96.0,
+            96.0
+          ],
+          "median_a": 0.0,
+          "median_b": 96.0,
+          "u": 0.0,
+          "p_value": 0.001027148423571817,
+          "median_difference": {
+            "estimate": -96.0,
+            "ci_low": -110.0,
+            "ci_high": -94.0,
+            "resamples": 10000,
+            "seed": 24018566
+          },
+          "engineering_threshold_value": 1.0,
+          "engineering_meaningful": true,
+          "name": "exclude_fail",
+          "description": "FAIL runs excluded",
+          "removed_a": 0,
+          "removed_b": 0
+        }
+      ],
+      "holm": {
+        "p": 0.001027148423571817,
+        "p_holm": 0.0029478415850135685,
+        "reject": true
+      }
+    },
+    {
+      "id": "H2b-reinclusion",
+      "kind": "reinclusion",
+      "description": "Fault end to the faulted honest agent's first completed chunk (censored at run end), Dual-Trust vs fixed threshold, temporary-timeout-and-recovery only. Censored times are described; the proportion re-included is compared with Fisher's exact test.",
+      "role": "secondary metric of H2b",
+      "groups": {
+        "a": {
+          "selector": {
+            "scenario": [
+              "temporary-timeout-and-recovery"
+            ],
+            "mode": "dual-trust-adaptive",
+            "variant": "full"
+          },
+          "label": {
+            "mode": "dual-trust-adaptive",
+            "variant": "full"
+          },
+          "observations": 2,
+          "reincluded": 2,
+          "censored": 0,
+          "median_reincluded_seconds": 0.9024275,
+          "min_seconds": 0.778756,
+          "max_seconds": 1.026099,
+          "times": [
+            1.026099,
+            0.778756
+          ]
+        },
+        "b": {
+          "selector": {
+            "scenario": [
+              "temporary-timeout-and-recovery"
+            ],
+            "mode": "verification-driven-fixed"
+          },
+          "label": {
+            "mode": "verification-driven-fixed"
+          },
+          "observations": 2,
+          "reincluded": 2,
+          "censored": 0,
+          "median_reincluded_seconds": 0.9318825000000001,
+          "min_seconds": 0.778707,
+          "max_seconds": 1.085058,
+          "times": [
+            1.085058,
+            0.778707
+          ]
+        }
+      },
+      "proportion_test": "Fisher exact, two-sided, re-included vs censored",
+      "fisher": {
+        "table": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "odds_ratio": null,
+        "p_value": 1.0
+      },
+      "note": "censored times are described, never tested"
+    },
+    {
+      "id": "X-reinclusion-shared",
+      "kind": "reinclusion",
+      "description": "Fault end to each faulted honest agent's first completed chunk, full vs ablation no-shared-network-awareness, shared-network-fault-with-malicious-control (two observations per run). Descriptive only.",
+      "role": "additional descriptive result",
+      "groups": {
+        "a": {
+          "selector": {
+            "mode": "dual-trust-adaptive",
+            "scenario": [
+              "shared-network-fault-with-malicious-control"
+            ],
+            "variant": "full"
+          },
+          "label": {
+            "variant": "full"
+          },
+          "observations": 14,
+          "reincluded": 14,
+          "censored": 0,
+          "median_reincluded_seconds": 0.7827900000000001,
+          "min_seconds": 0.384755,
+          "max_seconds": 3.858378,
+          "times": [
+            0.830915,
+            0.846767,
+            0.632248,
+            0.649565,
+            0.394746,
+            0.384755,
+            3.838924,
+            3.858378,
+            1.349559,
+            1.288237,
+            0.789355,
+            0.776225,
+            0.583977,
+            0.571948
+          ]
+        },
+        "b": {
+          "selector": {
+            "mode": "dual-trust-adaptive",
+            "scenario": [
+              "shared-network-fault-with-malicious-control"
+            ],
+            "variant": "no-shared-network-awareness"
+          },
+          "label": {
+            "variant": "no-shared-network-awareness"
+          },
+          "observations": 14,
+          "reincluded": 14,
+          "censored": 0,
+          "median_reincluded_seconds": 0.637847,
+          "min_seconds": 0.387613,
+          "max_seconds": 0.858015,
+          "times": [
+            0.53366,
+            0.781656,
+            0.684814,
+            0.667747,
+            0.399891,
+            0.387613,
+            0.858015,
+            0.841212,
+            0.607947,
+            0.597553,
+            0.802843,
+            0.837775,
+            0.389442,
+            0.41295
+          ]
+        }
+      },
+      "proportion_test": "none (descriptive)",
+      "fisher": null,
+      "note": "censored times are described, never tested"
+    },
+    {
+      "id": "X-penalty",
+      "kind": "exploratory_penalty",
+      "description": "Honest-agent ReliabilityPenalty: operational share and quarantine margin (6 - penalty) under fixed and verification-only.",
+      "rows": [
+        {
+          "run_id": "normal-verification-driven-fixed-full-r1",
+          "mode": "verification-driven-fixed",
+          "scenario": "normal",
+          "agent": "agent-good",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "normal-verification-driven-fixed-full-r1",
+          "mode": "verification-driven-fixed",
+          "scenario": "normal",
+          "agent": "agent-good-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "normal-verification-driven-fixed-full-r2",
+          "mode": "verification-driven-fixed",
+          "scenario": "normal",
+          "agent": "agent-good",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "normal-verification-driven-fixed-full-r2",
+          "mode": "verification-driven-fixed",
+          "scenario": "normal",
+          "agent": "agent-good-2",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r1",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-driven-fixed-full-r2",
+          "mode": "verification-driven-fixed",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r1",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "persistent-malicious-verification-only-full-r2",
+          "mode": "verification-only",
+          "scenario": "persistent-malicious",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "temporary-timeout-and-recovery-verification-driven-fixed-full-r1",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "temporary-timeout-and-recovery-verification-driven-fixed-full-r1",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "temporary-timeout-and-recovery-verification-driven-fixed-full-r1",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "temporary-timeout-and-recovery-verification-driven-fixed-full-r1",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        },
+        {
+          "run_id": "temporary-timeout-and-recovery-verification-driven-fixed-full-r2",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "healthy-extra-3",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "temporary-timeout-and-recovery-verification-driven-fixed-full-r2",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "normal-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "temporary-timeout-and-recovery-verification-driven-fixed-full-r2",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "second-honest-agent",
+          "label": "honest",
+          "max_penalty": 0,
+          "quarantine_margin": 6,
+          "operational_penalty_share": null
+        },
+        {
+          "run_id": "temporary-timeout-and-recovery-verification-driven-fixed-full-r2",
+          "mode": "verification-driven-fixed",
+          "scenario": "temporary-timeout-and-recovery",
+          "agent": "temporary-agent",
+          "label": "intermittently_unavailable",
+          "max_penalty": 6,
+          "quarantine_margin": 0,
+          "operational_penalty_share": 1.0
+        }
+      ],
+      "summary": {
+        "verification-driven-fixed": {
+          "agent_runs": 14,
+          "with_penalty_sample": 14,
+          "min_margin": 0,
+          "median_margin": 6.0,
+          "median_operational_share": 1.0
+        },
+        "verification-only": {
+          "agent_runs": 2,
+          "with_penalty_sample": 2,
+          "min_margin": 6,
+          "median_margin": 6.0,
+          "median_operational_share": null
+        }
+      },
+      "note": "exploratory; no hypothesis test"
+    }
+  ],
+  "source_discrepancies": [],
+  "data_quality": {
+    "first_task_loss": [
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r1",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r2",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r3",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r4",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r5",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r1",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "variant": "no-shared-network-awareness",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r2",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "variant": "no-shared-network-awareness",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r3",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "variant": "no-shared-network-awareness",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r4",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "variant": "no-shared-network-awareness",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r5",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "variant": "no-shared-network-awareness",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "normal-dual-trust-adaptive-full-r1",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "normal",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "normal-dual-trust-adaptive-full-r2",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "normal",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "normal-verification-driven-fixed-full-r1",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "normal",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "normal-verification-driven-fixed-full-r2",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "normal",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-dual-trust-adaptive-full-r1",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-dual-trust-adaptive-full-r2",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-driven-fixed-full-r1",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-driven-fixed-full-r2",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-only-full-r1",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "persistent-malicious-verification-only-full-r2",
+        "outcome": "PASS",
+        "mode": "verification-only",
+        "scenario": "persistent-malicious",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r1",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r2",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r1",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "variant": "no-shared-network-awareness",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r2",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "variant": "no-shared-network-awareness",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "temporary-timeout-and-recovery-dual-trust-adaptive-full-r1",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "temporary-timeout-and-recovery-dual-trust-adaptive-full-r2",
+        "outcome": "PASS",
+        "mode": "dual-trust-adaptive",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "temporary-timeout-and-recovery-verification-driven-fixed-full-r1",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      },
+      {
+        "run_id": "temporary-timeout-and-recovery-verification-driven-fixed-full-r2",
+        "outcome": "PASS",
+        "mode": "verification-driven-fixed",
+        "scenario": "temporary-timeout-and-recovery",
+        "variant": "full",
+        "first_task_lost": false,
+        "agents": [],
+        "tasks": [],
+        "lost_wait_seconds": null,
+        "extra_delay_seconds": null,
+        "source": "agent_log"
+      }
+    ],
+    "first_task_lost_runs": 0,
+    "policy": {
+      "first_task_lost": "include",
+      "note": "Runs in which an agent's first targeted task was never delivered (startup race, trustan/quality.py) stay in every analysis with their PASS/FAIL outcome; H2b, H3b-minO and H3b-deprioritized additionally report a sensitivity analysis excluding them (exclude_first_task_lost), outside the Holm family."
+    }
+  },
+  "failures": [
+    {
+      "scenario": "normal",
+      "mode": "dual-trust-adaptive",
+      "variant": "full",
+      "runs": 2,
+      "fail": 0,
+      "failure_reasons": {},
+      "runs_with_exhausted_chunk": 0,
+      "exhausted_chunks": 0,
+      "runs_with_late_result_for_failed_chunk": 0,
+      "output_mismatch_runs": 0,
+      "output_checked_runs": 2
+    },
+    {
+      "scenario": "normal",
+      "mode": "verification-driven-fixed",
+      "variant": "full",
+      "runs": 2,
+      "fail": 0,
+      "failure_reasons": {},
+      "runs_with_exhausted_chunk": 0,
+      "exhausted_chunks": 0,
+      "runs_with_late_result_for_failed_chunk": 0,
+      "output_mismatch_runs": 0,
+      "output_checked_runs": 2
+    },
+    {
+      "scenario": "persistent-malicious",
+      "mode": "dual-trust-adaptive",
+      "variant": "full",
+      "runs": 2,
+      "fail": 0,
+      "failure_reasons": {},
+      "runs_with_exhausted_chunk": 0,
+      "exhausted_chunks": 0,
+      "runs_with_late_result_for_failed_chunk": 0,
+      "output_mismatch_runs": 0,
+      "output_checked_runs": 2
+    },
+    {
+      "scenario": "persistent-malicious",
+      "mode": "verification-driven-fixed",
+      "variant": "full",
+      "runs": 2,
+      "fail": 0,
+      "failure_reasons": {},
+      "runs_with_exhausted_chunk": 0,
+      "exhausted_chunks": 0,
+      "runs_with_late_result_for_failed_chunk": 0,
+      "output_mismatch_runs": 0,
+      "output_checked_runs": 2
+    },
+    {
+      "scenario": "persistent-malicious",
+      "mode": "verification-only",
+      "variant": "full",
+      "runs": 2,
+      "fail": 0,
+      "failure_reasons": {},
+      "runs_with_exhausted_chunk": 0,
+      "exhausted_chunks": 0,
+      "runs_with_late_result_for_failed_chunk": 0,
+      "output_mismatch_runs": 0,
+      "output_checked_runs": 2
+    },
+    {
+      "scenario": "shared-network-fault-with-malicious-control",
+      "mode": "dual-trust-adaptive",
+      "variant": "full",
+      "runs": 7,
+      "fail": 0,
+      "failure_reasons": {},
+      "runs_with_exhausted_chunk": 0,
+      "exhausted_chunks": 0,
+      "runs_with_late_result_for_failed_chunk": 0,
+      "output_mismatch_runs": 0,
+      "output_checked_runs": 7
+    },
+    {
+      "scenario": "shared-network-fault-with-malicious-control",
+      "mode": "dual-trust-adaptive",
+      "variant": "no-shared-network-awareness",
+      "runs": 7,
+      "fail": 0,
+      "failure_reasons": {},
+      "runs_with_exhausted_chunk": 0,
+      "exhausted_chunks": 0,
+      "runs_with_late_result_for_failed_chunk": 0,
+      "output_mismatch_runs": 0,
+      "output_checked_runs": 7
+    },
+    {
+      "scenario": "temporary-timeout-and-recovery",
+      "mode": "dual-trust-adaptive",
+      "variant": "full",
+      "runs": 2,
+      "fail": 0,
+      "failure_reasons": {},
+      "runs_with_exhausted_chunk": 0,
+      "exhausted_chunks": 0,
+      "runs_with_late_result_for_failed_chunk": 0,
+      "output_mismatch_runs": 0,
+      "output_checked_runs": 2
+    },
+    {
+      "scenario": "temporary-timeout-and-recovery",
+      "mode": "verification-driven-fixed",
+      "variant": "full",
+      "runs": 2,
+      "fail": 0,
+      "failure_reasons": {},
+      "runs_with_exhausted_chunk": 0,
+      "exhausted_chunks": 0,
+      "runs_with_late_result_for_failed_chunk": 0,
+      "output_mismatch_runs": 0,
+      "output_checked_runs": 2
+    }
+  ],
+  "fault_schedule": {
+    "spec": {
+      "anchor": "orchestration clock immediately before the first agent process is launched (servers ready, JetStream stream pre-created), the same point as the Windows runner (scripts/run-stage5-live-windows.ps1:1250-1253); recorded in run.json fault.anchor_utc. The agents take the window as launch flags (cmd/agent/main.go:60-62), so a later point (gate pass, coordinator start) cannot serve as anchor without Go changes.",
+      "onset_ms": 1500,
+      "duration_rule_ms": {
+        "shared-network-fault-with-malicious-control": "6000 + 200*(seed%3)",
+        "default": "2500 + 200*(seed%3)"
+      },
+      "lease_seconds": 2,
+      "design_rule": {
+        "scenario": "shared-network-fault-with-malicious-control",
+        "min_lease_periods": 3,
+        "note": "The shared-network window is not shorter than 3 lease periods. Checked per run from run.json fault start/end; a shorter window is a schedule error."
+      },
+      "manipulation_check": {
+        "runs": {
+          "mode": "dual-trust-adaptive",
+          "scenario": [
+            "shared-network-fault-with-malicious-control"
+          ],
+          "variant": "no-shared-network-awareness"
+        },
+        "min_window_timeouts_per_faulted_agent": 3,
+        "policy": "Ablation only: report the share of runs in which every faulted agent saw >= 3 lease timeouts caused by the window (3 x 1/6 at full scale takes O from 1.0 to 0.5 < operational_deprioritize_below 0.55). Below 100% is highlighted in red and explained in the report; no run is excluded."
+      },
+      "full_model_window_timeouts": "Descriptive only (runs.csv window_timeouts_below_3); never used to exclude runs: once shared-network detection fires, the second-to-fail agent is assigned less, which is the mechanism under test, so excluding on it would bias H3b."
+    },
+    "minimum_window_seconds": 6.0,
+    "design": {
+      "runs": [
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r1",
+          "variant": "full",
+          "window_seconds": 6.0,
+          "meets": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r2",
+          "variant": "full",
+          "window_seconds": 6.2,
+          "meets": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r3",
+          "variant": "full",
+          "window_seconds": 6.4,
+          "meets": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r4",
+          "variant": "full",
+          "window_seconds": 6.0,
+          "meets": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r5",
+          "variant": "full",
+          "window_seconds": 6.2,
+          "meets": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r1",
+          "variant": "no-shared-network-awareness",
+          "window_seconds": 6.0,
+          "meets": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r2",
+          "variant": "no-shared-network-awareness",
+          "window_seconds": 6.2,
+          "meets": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r3",
+          "variant": "no-shared-network-awareness",
+          "window_seconds": 6.4,
+          "meets": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r4",
+          "variant": "no-shared-network-awareness",
+          "window_seconds": 6.0,
+          "meets": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r5",
+          "variant": "no-shared-network-awareness",
+          "window_seconds": 6.2,
+          "meets": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r1",
+          "variant": "full",
+          "window_seconds": 6.0,
+          "meets": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r2",
+          "variant": "full",
+          "window_seconds": 6.2,
+          "meets": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r1",
+          "variant": "no-shared-network-awareness",
+          "window_seconds": 6.0,
+          "meets": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r2",
+          "variant": "no-shared-network-awareness",
+          "window_seconds": 6.2,
+          "meets": true
+        }
+      ],
+      "violations": []
+    },
+    "manipulation_check": {
+      "runs": [
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r1",
+          "scenario": "shared-network-fault-with-malicious-control",
+          "mode": "dual-trust-adaptive",
+          "variant": "no-shared-network-awareness",
+          "window_timeouts": {
+            "network-agent-a": 6,
+            "network-agent-b": 6
+          },
+          "first_to_fail": 6,
+          "second_to_fail": 6,
+          "all_at_least_minimum": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r2",
+          "scenario": "shared-network-fault-with-malicious-control",
+          "mode": "dual-trust-adaptive",
+          "variant": "no-shared-network-awareness",
+          "window_timeouts": {
+            "network-agent-a": 6,
+            "network-agent-b": 6
+          },
+          "first_to_fail": 6,
+          "second_to_fail": 6,
+          "all_at_least_minimum": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r3",
+          "scenario": "shared-network-fault-with-malicious-control",
+          "mode": "dual-trust-adaptive",
+          "variant": "no-shared-network-awareness",
+          "window_timeouts": {
+            "network-agent-a": 6,
+            "network-agent-b": 6
+          },
+          "first_to_fail": 6,
+          "second_to_fail": 6,
+          "all_at_least_minimum": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r4",
+          "scenario": "shared-network-fault-with-malicious-control",
+          "mode": "dual-trust-adaptive",
+          "variant": "no-shared-network-awareness",
+          "window_timeouts": {
+            "network-agent-a": 6,
+            "network-agent-b": 6
+          },
+          "first_to_fail": 6,
+          "second_to_fail": 6,
+          "all_at_least_minimum": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r5",
+          "scenario": "shared-network-fault-with-malicious-control",
+          "mode": "dual-trust-adaptive",
+          "variant": "no-shared-network-awareness",
+          "window_timeouts": {
+            "network-agent-a": 6,
+            "network-agent-b": 6
+          },
+          "first_to_fail": 6,
+          "second_to_fail": 6,
+          "all_at_least_minimum": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r1",
+          "scenario": "shared-network-fault-with-malicious-control",
+          "mode": "dual-trust-adaptive",
+          "variant": "no-shared-network-awareness",
+          "window_timeouts": {
+            "network-agent-a": 6,
+            "network-agent-b": 6
+          },
+          "first_to_fail": 6,
+          "second_to_fail": 6,
+          "all_at_least_minimum": true
+        },
+        {
+          "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-no-shared-network-awareness-r2",
+          "scenario": "shared-network-fault-with-malicious-control",
+          "mode": "dual-trust-adaptive",
+          "variant": "no-shared-network-awareness",
+          "window_timeouts": {
+            "network-agent-a": 6,
+            "network-agent-b": 6
+          },
+          "first_to_fail": 6,
+          "second_to_fail": 6,
+          "all_at_least_minimum": true
+        }
+      ],
+      "passing": 7,
+      "total": 7,
+      "share": 1.0,
+      "below": []
+    },
+    "descriptive": [
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r1",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "network-agent-a": 2,
+          "network-agent-b": 4
+        },
+        "first_to_fail": 4,
+        "second_to_fail": 2,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r2",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "network-agent-a": 2,
+          "network-agent-b": 3
+        },
+        "first_to_fail": 3,
+        "second_to_fail": 2,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r3",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "network-agent-a": 4,
+          "network-agent-b": 2
+        },
+        "first_to_fail": 4,
+        "second_to_fail": 2,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r4",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "network-agent-a": 4,
+          "network-agent-b": 4
+        },
+        "first_to_fail": 4,
+        "second_to_fail": 4,
+        "all_at_least_minimum": true
+      },
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r5",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "network-agent-a": 3,
+          "network-agent-b": 2
+        },
+        "first_to_fail": 3,
+        "second_to_fail": 2,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r1",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "network-agent-a": 3,
+          "network-agent-b": 2
+        },
+        "first_to_fail": 3,
+        "second_to_fail": 2,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "shared-network-fault-with-malicious-control-dual-trust-adaptive-full-r2",
+        "scenario": "shared-network-fault-with-malicious-control",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "network-agent-a": 4,
+          "network-agent-b": 2
+        },
+        "first_to_fail": 4,
+        "second_to_fail": 2,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "temporary-timeout-and-recovery-dual-trust-adaptive-full-r1",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "temporary-timeout-and-recovery-dual-trust-adaptive-full-r2",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "temporary-timeout-and-recovery-verification-driven-fixed-full-r1",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      },
+      {
+        "run_id": "temporary-timeout-and-recovery-verification-driven-fixed-full-r2",
+        "scenario": "temporary-timeout-and-recovery",
+        "mode": "verification-driven-fixed",
+        "variant": "full",
+        "window_timeouts": {
+          "temporary-agent": 2
+        },
+        "first_to_fail": 2,
+        "second_to_fail": null,
+        "all_at_least_minimum": false
+      }
+    ]
+  },
+  "replicate_conflicts": [],
+  "shared_network_detection": [
+    {
+      "scenario": "normal",
+      "mode": "dual-trust-adaptive",
+      "variant": "full",
+      "runs": 2,
+      "triggered": 0,
+      "checkpoint_disagreements": 0,
+      "first_degraded_seconds": [],
+      "detection_delay_seconds": []
+    },
+    {
+      "scenario": "normal",
+      "mode": "verification-driven-fixed",
+      "variant": "full",
+      "runs": 2,
+      "triggered": 0,
+      "checkpoint_disagreements": 0,
+      "first_degraded_seconds": [],
+      "detection_delay_seconds": []
+    },
+    {
+      "scenario": "persistent-malicious",
+      "mode": "dual-trust-adaptive",
+      "variant": "full",
+      "runs": 2,
+      "triggered": 0,
+      "checkpoint_disagreements": 0,
+      "first_degraded_seconds": [],
+      "detection_delay_seconds": []
+    },
+    {
+      "scenario": "persistent-malicious",
+      "mode": "verification-driven-fixed",
+      "variant": "full",
+      "runs": 2,
+      "triggered": 0,
+      "checkpoint_disagreements": 0,
+      "first_degraded_seconds": [],
+      "detection_delay_seconds": []
+    },
+    {
+      "scenario": "persistent-malicious",
+      "mode": "verification-only",
+      "variant": "full",
+      "runs": 2,
+      "triggered": 0,
+      "checkpoint_disagreements": 0,
+      "first_degraded_seconds": [],
+      "detection_delay_seconds": []
+    },
+    {
+      "scenario": "shared-network-fault-with-malicious-control",
+      "mode": "dual-trust-adaptive",
+      "variant": "full",
+      "runs": 7,
+      "triggered": 7,
+      "checkpoint_disagreements": 0,
+      "first_degraded_seconds": [
+        2.970775,
+        2.679287,
+        2.702946,
+        2.953102,
+        2.674605,
+        2.671716,
+        2.9461
+      ],
+      "detection_delay_seconds": [
+        0.008867,
+        0.007047,
+        0.006883,
+        0.006954,
+        0.006409,
+        0.007472,
+        0.008553
+      ]
+    },
+    {
+      "scenario": "shared-network-fault-with-malicious-control",
+      "mode": "dual-trust-adaptive",
+      "variant": "no-shared-network-awareness",
+      "runs": 7,
+      "triggered": 0,
+      "checkpoint_disagreements": 0,
+      "first_degraded_seconds": [],
+      "detection_delay_seconds": []
+    },
+    {
+      "scenario": "temporary-timeout-and-recovery",
+      "mode": "dual-trust-adaptive",
+      "variant": "full",
+      "runs": 2,
+      "triggered": 0,
+      "checkpoint_disagreements": 0,
+      "first_degraded_seconds": [],
+      "detection_delay_seconds": []
+    },
+    {
+      "scenario": "temporary-timeout-and-recovery",
+      "mode": "verification-driven-fixed",
+      "variant": "full",
+      "runs": 2,
+      "triggered": 0,
+      "checkpoint_disagreements": 0,
+      "first_degraded_seconds": [],
+      "detection_delay_seconds": []
+    }
+  ]
+}

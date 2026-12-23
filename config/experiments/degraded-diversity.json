@@ -1,0 +1,22 @@
+{
+  "schema_version": "cp2-controlled-scenario/v1",
+  "scenario_id": "insufficient-domain-degraded-diversity",
+  "scenario_family": "diversity-sensitivity",
+  "description": "Three healthy Agents share one domain, forcing explicitly allowed degraded-diversity placement.",
+  "environment": "local controlled experiment",
+  "input_file": {"generator": "deterministic-pattern-v1", "size_bytes": 16777216, "content_seed": 24018566},
+  "chunk_size_bytes": 262144,
+  "agents": [
+    {"agent_id": "agent-good", "replica_set": "r1", "failure_domain": "single-domain", "concurrency": 2},
+    {"agent_id": "agent-good-2", "replica_set": "r1", "failure_domain": "single-domain", "concurrency": 2},
+    {"agent_id": "healthy-extra-2", "replica_set": "r1", "failure_domain": "single-domain", "concurrency": 2}
+  ],
+  "modes": ["performance-only", "verification-only", "verification-driven-fixed", "dual-trust-adaptive", "dual-trust-adaptive-prediction"],
+  "fault_plan": [],
+  "repetitions": 20,
+  "warmup": {"runs": 1, "discard_from_aggregation": true},
+  "runtime": {"lease_ms": 10000, "timeout_ms": 90000, "retry_limit": 8, "tick_ms": 250, "concurrency": 2},
+  "features": {"encryption": false, "merkle_mode": "merkle-root", "capability_mode": "disabled", "identity_mode": "legacy-authenticated", "storage_profile": "replicated", "diversity_enabled": true, "diversity_replica_set_size": 3, "diversity_max_per_domain": 1, "diversity_allow_relaxation": true, "network_profile": "loopback-controlled"},
+  "seed": 24023566,
+  "fault_oracle": {"available": true, "agents": [{"agent_id": "agent-good", "class": "healthy", "label": "honest"}, {"agent_id": "agent-good-2", "class": "healthy", "label": "honest"}, {"agent_id": "healthy-extra-2", "class": "healthy", "label": "honest"}], "notes": "Insufficient diversity is configuration ground truth, not malicious behavior."}
+}

@@ -1,0 +1,14 @@
+# Keep every file byte for byte: several manifests record SHA-256 values.
+* -text
+*.png binary
+*.gif binary
+*.tgz binary
+*.gz binary
+
+# Language statistics
+internal/transferctl/consoleui/assets/vendor/** linguist-vendored
+evaluation/s2-build/internal/transferctl/consoleui/assets/vendor/** linguist-vendored
+scripts/vendor/** linguist-vendored
+evaluation/s2-build/scripts/vendor/** linguist-vendored
+evaluation/analysis/diagnostics/** linguist-generated
+docs/** linguist-documentation

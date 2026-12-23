@@ -1,0 +1,35 @@
+$ scripts/multi-receiver-demo.sh -k -s 64 -c 2048
+[demo 13:14:31] work directory: /tmp/claude-0/-home-user-capstone-transfer/3db9216b-f39a-50f9-b69c-196a6c5df62b/scratchpad/run-03-failure-isolation
+[demo 13:14:31] building binaries
+[demo 13:14:33] starting NATS JetStream on 127.0.0.1:24222
+[demo 13:14:33] creating 64 MiB random source file
+[demo 13:14:34] source sha256=1e15ec5d40ac8f740ab8b088f5bfaae5cae90c03c88a62db3dcbe5d226d48a4c
+[demo 13:14:34] starting sender (key envelopes for: r1,r2,r3)
+[demo 13:14:34] manifest recipients: ["r1","r2","r3"]  envelopes: 3  chunks: 32
+[demo 13:14:35] started 3 receivers
+[demo 13:14:35] started 3 agents
+[demo 13:14:36] starting coordinator: -receivers r1=http://127.0.0.1:29001,r2=http://127.0.0.1:29002,r3=http://127.0.0.1:29003
+[demo] killed receiver r3 (pid 2984) mid-transfer to test failure isolation
+[demo 13:14:46] coordinator exit code: 1
+  MULTI_RECEIVER session=71f03fc142b88f9df2e30a920ed42f36 receivers=r1,r2,r3 mode=dual-trust-adaptive policy=dual-trust-adaptive
+  LANE_PAUSED receiver=r3 reason=status_probe_failed err=Get "http://127.0.0.1:29003/status?session_id=71f03fc142b88f9df2e30a920ed42f36": dial tcp 127.0.0.1:29003: connect: connection refused
+  LANE_FINAL_VERIFY_OK receiver=r2 session=71f03fc142b88f9df2e30a920ed42f36 blake3=1ed455e2b0963010f136708096792af43782f6a32904d0d5c4c975aa3adfaa53
+  LANE_FINAL_VERIFY_OK receiver=r1 session=71f03fc142b88f9df2e30a920ed42f36 blake3=1ed455e2b0963010f136708096792af43782f6a32904d0d5c4c975aa3adfaa53
+  LANE_FAILED receiver=r3 reason=receiver_unreachable for>=6s
+  LANE_SUMMARY receiver=r1 status=verified reason= total=32 completed=32 rejected=0 failed=0 stale=0 timeouts=1 requeues=1 blake3=1ed455e2b0963010f136708096792af43782f6a32904d0d5c4c975aa3adfaa53
+  LANE_SUMMARY receiver=r2 status=verified reason= total=32 completed=32 rejected=0 failed=0 stale=0 timeouts=0 requeues=0 blake3=1ed455e2b0963010f136708096792af43782f6a32904d0d5c4c975aa3adfaa53
+  LANE_SUMMARY receiver=r3 status=failed reason=receiver_unreachable total=32 completed=3 rejected=0 failed=0 stale=0 timeouts=0 requeues=2 blake3=
+  agent summary agent=a1 state=healthy assigned=23 completed=23 rejected=0 failed=0 timeout=0 stale=0 quarantined=false security_trust=1.000 operational_reliability=1.000 performance_score=0.874
+  agent summary agent=a2 state=deprioritized assigned=21 completed=19 rejected=0 failed=2 timeout=0 stale=0 quarantined=false security_trust=1.000 operational_reliability=0.333 performance_score=0.958
+  agent summary agent=a3 state=healthy assigned=26 completed=25 rejected=0 failed=0 timeout=1 stale=0 quarantined=false security_trust=1.000 operational_reliability=0.833 performance_score=0.901
+  MULTI_RECEIVER_FINAL session=71f03fc142b88f9df2e30a920ed42f36 verified=2/3
+agent chunk cache: hits=10 misses(Sender fetches)=59 lane_assignments=70
+
+RECV   STATUS     SHA256                                                             MATCH
+r1     verified   1e15ec5d40ac8f740ab8b088f5bfaae5cae90c03c88a62db3dcbe5d226d48a4c   YES
+r2     verified   1e15ec5d40ac8f740ab8b088f5bfaae5cae90c03c88a62db3dcbe5d226d48a4c   YES
+r3     failed     (missing)                                                          NO
+source sha256: 1e15ec5d40ac8f740ab8b088f5bfaae5cae90c03c88a62db3dcbe5d226d48a4c
+receivers with matching SHA-256: 2/3
+RESULT: PASS (failure isolated to r3)
+[exit code 0]

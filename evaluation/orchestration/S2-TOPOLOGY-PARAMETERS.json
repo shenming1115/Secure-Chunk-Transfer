@@ -1,0 +1,12 @@
+{
+  "schema": "s2-topology-parameters-v1",
+  "status": "locked",
+  "note": "S2 supplement, CP1 topology (lock record 13.21-T). One combined budget class for T01 and T02 (review decision 7), filled from topology pilots 63-68 by the pre-registered rule ceil(max completion x 3 / 10) x 10 (topology_reconcile.py budget-proposal), reviewed, then committed with a new S2-SHA256SUMS. Until then status TBD and the launcher refuses topology plan rows.",
+  "budgets_seconds": {
+    "cp1-topology": 50
+  },
+  "budget_proposal_sha256": {
+    "cp1-topology": "23b10c0d10fd1b0ae238766878ddf08dd41446f52de6fb31d4140c98f059f95f"
+  },
+  "review_receipt": "reviewer 2026-11-11 approved cp1-topology budget 50 s from pilots 63-68 (proposal 23b10c0d10fd1b0ae238766878ddf08dd41446f52de6fb31d4140c98f059f95f, batch map 341a1d73f4a040827765ea838dc37eb923794850eea5d405c0a7487cf3ef44b8)"
+}

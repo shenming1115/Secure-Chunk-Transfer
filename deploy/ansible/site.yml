@@ -1,0 +1,37 @@
+---
+- name: Prepare secure transfer VMs
+  hosts: all
+  become: true
+  tasks:
+    - name: Create service account
+      ansible.builtin.user: { name: secure-transfer, system: true, create_home: false }
+    - name: Create directories
+      ansible.builtin.file: { path: "{{ item }}", state: directory, owner: secure-transfer, group: secure-transfer, mode: "0750" }
+      loop: [/opt/secure-transfer, /etc/secure-transfer, /var/lib/secure-transfer, /var/log/secure-transfer]
+    - name: Install binary set
+      ansible.builtin.copy: { src: "../../dist/linux/{{ item }}", dest: "/opt/secure-transfer/{{ item }}", owner: root, group: root, mode: "0755" }
+      loop: [sender, receiver, agent, coordinator, analyze, analyze-study]
+
+- name: Install agent service
+  hosts: agents
+  become: true
+  tasks:
+    - name: Render agent unit
+      ansible.builtin.copy:
+        dest: /etc/systemd/system/secure-transfer-agent.service
+        mode: "0644"
+        content: |
+          [Unit]
+          After=network-online.target
+          [Service]
+          User=secure-transfer
+          EnvironmentFile=/etc/secure-transfer/agent.env
+          ExecStart=/opt/secure-transfer/agent -id {{ transfer_agent_id }} -nats {{ transfer_nats_url }} -nats-creds /etc/secure-transfer/agent.creds -nats-ca /etc/secure-transfer/ca.crt -jetstream -workers 4
+          Restart=on-failure
+          NoNewPrivileges=true
+          ProtectSystem=strict
+          ReadWritePaths=/var/lib/secure-transfer /var/log/secure-transfer
+          [Install]
+          WantedBy=multi-user.target
+    - ansible.builtin.systemd: { name: secure-transfer-agent, enabled: true, daemon_reload: true }
+

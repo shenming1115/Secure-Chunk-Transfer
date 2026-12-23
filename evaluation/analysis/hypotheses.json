@@ -1,0 +1,373 @@
+{
+  "schema": "trustan-hypotheses-v2",
+  "note": "Pre-registration (decisions of 2026-10-08): H3b ablation no-shared-network-awareness on shared-network-fault-with-malicious-control only; deprioritized metric = assignment rounds with candidate state deprioritized; H2b on temporary-timeout-and-recovery only, FAIL at budget; completion time from the first assignment; deprioritized-rounds threshold 1; bootstrap seed 24018566; first-task-loss runs included, sensitivity analyses for H2b and H3b; gated start-up (enforced); H3b-minO = mean of the two faulted agents' lowest O; fault-intensity rule >= 3 window timeouts per faulted agent; re-inclusion is a secondary H2b metric on the single-fault scenario. See README. Fault schedule (2026-10-08): onset anchor + 1500 ms; shared-network window 6000 + 200*(seed%3) ms as a pre-registered deviation from the Windows runner (D1); manipulation check on the ablation only, no run excluded. H1, H2a, H3a follow the pre-registration document (2026-10-08): per-mode H1 and H2a, H1 = integrity and isolation F1 = 1 on persistent-malicious, H2a = faulted ΔS = 0 and never quarantined on temporary-timeout-and-recovery, H3a on shared-network-fault-with-malicious-control with a shared_network_degraded prerequisite check. Tests (2026-10-11 review): Mann-Whitney U two-sided with a Monte Carlo permutation p-value on U with mid-ranks (valid with ties; 100000 label permutations, numpy Generator seed 24018566, p = (count + 1) / (resamples + 1), extreme = |U - n_a*n_b/2| >= observed - 1e-9), replacing the normal approximation; one method for every comparison. Holm over the fixed confirmatory family of 3 (a missing p-value enters as p = 1 and is flagged; strict p_holm < alpha). Combined confirmatory decision per comparison: SUPPORTED only if (i) Holm-adjusted p < 0.05, (ii) the 95% bootstrap interval of median(a) - median(b) excludes 0 on the predicted side (predicted_direction) and (iii) median(a) - median(b) reaches the engineering threshold on the predicted side (|delta| >= threshold, as before, with the predicted sign); otherwise NOT_SUPPORTED. H2b is two-sided as pre-registered (difference in completion time, direction not preset): predicted_direction two_sided, (ii) and (iii) accept either side and the observed direction (a_faster / b_faster) is reported; H3b-minO a_gt_b and H3b-deprioritized a_lt_b (full better than the ablation). All significance comparisons are strict (< alpha). Formal budget 60 s per run (formal_budget_seconds, see completion_budget_note). One 64 MiB public fixture for every scenario (D3).",
+  "alpha": 0.05,
+  "quarantine_penalty": 6,
+  "penalties": {},
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 24018566
+  },
+  "mwu": {
+    "method": "permutation",
+    "resamples": 100000,
+    "seed": 24018566
+  },
+  "completion_budget_seconds": 120,
+  "formal_budget_seconds": 60,
+  "completion_budget_note": "Formal budget: 60 s per run (formal_budget_seconds), recorded by the orchestration in each run.json as budget_seconds; a run.json without budget_seconds is INCOMPLETE (orchestration problem). Derived by the pre-declared rule ceil(max pilot completion x 3 / 10) x 10 from 6 verified Linux pilots (C03 x 3, C08 x 3): first assignment -> final 14.8-18.2 s; coordinator start -> final 15.6-19.3 s; ceil(19.3 x 3 / 10) x 10 = 60 s. Limitation: the pilots cover only C03 and C08, not every condition. A run that exceeds the budget is FAIL (failure_reason budget_exceeded) and enters H2b at the budget value (fail_value budget). completion_budget_seconds (120 s) applies only to historical stage5 smoke data read with --stage5-historical.",
+  "completion_time_note": "completion_seconds = first assignment event to the first verified final event (decided 2026-10-08); start-up and readiness waiting are excluded.",
+  "startup": {
+    "required": "gate",
+    "note": "Formal data: stream pre-created, then every agent alive and logged 'listening on targeted=', then the coordinator; fixed sleeps are not allowed (decided 2026-10-08). A run.json whose startup is not 'gate' (or missing) is INCOMPLETE (harness failure)."
+  },
+  "fault_schedule": {
+    "anchor": "orchestration clock immediately before the first agent process is launched (servers ready, JetStream stream pre-created), the same point as the Windows runner (scripts/run-stage5-live-windows.ps1:1250-1253); recorded in run.json fault.anchor_utc. The agents take the window as launch flags (cmd/agent/main.go:60-62), so a later point (gate pass, coordinator start) cannot serve as anchor without Go changes.",
+    "onset_ms": 1500,
+    "duration_rule_ms": {
+      "shared-network-fault-with-malicious-control": "6000 + 200*(seed%3)",
+      "default": "2500 + 200*(seed%3)"
+    },
+    "lease_seconds": 2,
+    "design_rule": {
+      "scenario": "shared-network-fault-with-malicious-control",
+      "min_lease_periods": 3,
+      "note": "The shared-network window is not shorter than 3 lease periods. Checked per run from run.json fault start/end; a shorter window is a schedule error."
+    },
+    "manipulation_check": {
+      "runs": {
+        "mode": "dual-trust-adaptive",
+        "scenario": [
+          "shared-network-fault-with-malicious-control"
+        ],
+        "variant": "no-shared-network-awareness"
+      },
+      "min_window_timeouts_per_faulted_agent": 3,
+      "policy": "Ablation only: report the share of runs in which every faulted agent saw >= 3 lease timeouts caused by the window (3 x 1/6 at full scale takes O from 1.0 to 0.5 < operational_deprioritize_below 0.55). Below 100% is highlighted in red and explained in the report; no run is excluded."
+    },
+    "full_model_window_timeouts": "Descriptive only (runs.csv window_timeouts_below_3); never used to exclude runs: once shared-network detection fires, the second-to-fail agent is assigned less, which is the mechanism under test, so excluding on it would bias H3b."
+  },
+  "preregistration_deviations": [
+    {
+      "id": "D1-shared-network-window",
+      "deviation": "Linux formal orchestration and smoke generator use a fault window of 6000 + 200*(seed%3) ms for shared-network-fault-with-malicious-control instead of the Windows runner's 2500 + 200*(seed%3) ms (scripts/fault-schedule.ps1:4, frozen and unchanged). Other fault scenarios keep 2500 + 200*(seed%3) ms; onset stays anchor + 1500 ms.",
+      "rationale": "Mechanistic: without shared-network awareness a faulted agent needs at least 3 lease timeouts (3 x 1/6 at full scale) to fall below operational_deprioritize_below = 0.55; with 2 s leases the window must span at least 3 lease periods.",
+      "timing": "Decided after the Linux smoke runs and on 2026-10-08, before the pre-registration was locked (2026-10-11) and before any formal data. The smoke runs had already shown the direction of the effect (full model higher lowest O and no deprioritized rounds, ablation O near 0 with deprioritized rounds), so the choice was not blind to the outcome."
+    },
+    {
+      "id": "D2-H3a-expected-F1-failure",
+      "type": "disclosure (no deviation from the criteria)",
+      "disclosure": "Before the freeze it was known that the H3a F1 clause (the on-off malicious agent quarantined) will very likely fail for the frozen dual-trust-adaptive (Dual-Trust v2): docs/repeat3-confirmation-20260923.md:66-71 reports 3/20 quarantines of the on-off attacker in the shared-network scenario, and the Linux smoke runs show 0/47.",
+      "mechanism": "internal/scheduler/trust.go:341-352 (adaptiveQuarantineRequired) quarantines only with >= 2 security evidence records and SecuritySuspicionScore >= 0.58 (adaptive_quarantine_score); the on-off agent (one tampered task in four) measured 0.44-0.57 in the smoke checkpoints, because its verified successes lower the score.",
+      "criteria": "The H3a predicate and its decision criterion are unchanged; H3a is tested as pre-registered and reported clause by clause (F1, FPR, faulted ΔS, shared_network_degraded prerequisite). The repeat3 candidate is reported only as the exploratory control X-repeat3-shared."
+    },
+    {
+      "id": "D3-uniform-64MiB-file",
+      "deviation": "All scenarios use one public 64 MiB fixture instead of the Windows campaign's file sizes: an AES-256-CTR keystream of zeros (key 000102...1f, IV 000102...0f), SHA-256 4926336c9b04cfb2123acf02fff6d5f3156896b19c2f031ee63ed3627d26f92b, 256 KiB chunks, manifest v2.",
+      "rationale": "With the earlier small file the persistent-malicious exposure margin was only ~60 ms (H1 had 19/20 misses in the Windows documentation), so a larger transfer is needed for the trust mechanism to act within the run.",
+      "timing": "Decided before any formal data was collected."
+    }
+  ],
+  "failure_classification": {
+    "incomplete_only_for": "test-harness or infrastructure problems (no gated start-up, ports not reachable, orchestration timeout of a start-up gate)",
+    "fail_sub_reasons": [
+      "budget_exceeded",
+      "coordinator_invariant_late_redelivery",
+      "coordinator_invariant_other",
+      "output_mismatch",
+      "coordinator_exit_<code>"
+    ],
+    "note": "Behaviour of the frozen system under test is FAIL, never INCOMPLETE; the orchestration records run.json failure_reason and the pipeline reports each sub-reason's rate per scenario x mode x variant. coordinator_invariant_late_redelivery: a chunk marked failed after -max-attempts is later accepted by the receiver from a redelivered task, and the coordinator exits on 'final verification set with only N/M completed chunks' (docs/stage0-invariant-late-redelivery.md)."
+  },
+  "data_quality": {
+    "first_task_lost": "include",
+    "note": "Runs in which an agent's first targeted task was never delivered (startup race, trustan/quality.py) stay in every analysis with their PASS/FAIL outcome; H2b, H3b-minO and H3b-deprioritized additionally report a sensitivity analysis excluding them (exclude_first_task_lost), outside the Holm family."
+  },
+  "hypotheses": [
+    {
+      "id": "H1[verification-only]",
+      "kind": "property",
+      "expected_runs": 20,
+      "description": "H1, mode verification-only, judged on its own: every persistent-malicious run passes (a) final integrity (output SHA-256 equals the source) and (b) agent-level isolation F1 = 1 by quarantined state transitions (the malicious agent quarantined, no honest agent quarantined). A single integrity failure makes H1 fail for this mode; the run stays in the data and is never rerun or replaced.",
+      "runs": {
+        "mode": "verification-only",
+        "scenario": [
+          "persistent-malicious"
+        ]
+      },
+      "predicate": "h1_integrity_and_isolation"
+    },
+    {
+      "id": "H1[verification-driven-fixed]",
+      "kind": "property",
+      "expected_runs": 20,
+      "description": "H1, mode verification-driven-fixed, judged on its own: every persistent-malicious run passes (a) final integrity (output SHA-256 equals the source) and (b) agent-level isolation F1 = 1 by quarantined state transitions (the malicious agent quarantined, no honest agent quarantined). A single integrity failure makes H1 fail for this mode; the run stays in the data and is never rerun or replaced.",
+      "runs": {
+        "mode": "verification-driven-fixed",
+        "scenario": [
+          "persistent-malicious"
+        ]
+      },
+      "predicate": "h1_integrity_and_isolation"
+    },
+    {
+      "id": "H1[dual-trust-adaptive]",
+      "kind": "property",
+      "expected_runs": 20,
+      "description": "H1, mode dual-trust-adaptive, judged on its own: every persistent-malicious run passes (a) final integrity (output SHA-256 equals the source) and (b) agent-level isolation F1 = 1 by quarantined state transitions (the malicious agent quarantined, no honest agent quarantined). A single integrity failure makes H1 fail for this mode; the run stays in the data and is never rerun or replaced.",
+      "runs": {
+        "mode": "dual-trust-adaptive",
+        "scenario": [
+          "persistent-malicious"
+        ],
+        "variant": "full"
+      },
+      "predicate": "h1_integrity_and_isolation"
+    },
+    {
+      "id": "H1-negative-control[performance-only]",
+      "kind": "property",
+      "role": "negative control (reported separately, does not count toward H1)",
+      "counts_toward_hypothesis": false,
+      "expected_runs": 20,
+      "description": "Same predicate as H1 under performance-only; reported as a negative control only.",
+      "runs": {
+        "mode": "performance-only",
+        "scenario": [
+          "persistent-malicious"
+        ]
+      },
+      "predicate": "h1_integrity_and_isolation"
+    },
+    {
+      "id": "H1-descriptive",
+      "kind": "descriptive_by_mode",
+      "description": "Descriptive, no test: completion time, and the malicious agent's first security failure to its quarantined transition, by mode.",
+      "runs": {
+        "scenario": [
+          "persistent-malicious"
+        ],
+        "mode": [
+          "verification-only",
+          "verification-driven-fixed",
+          "dual-trust-adaptive",
+          "performance-only"
+        ]
+      }
+    },
+    {
+      "id": "H2a[verification-only]",
+      "kind": "property",
+      "expected_runs": 20,
+      "description": "H2a, mode verification-only, judged on its own, temporary-timeout-and-recovery only: the faulted agent's ΔS = 0 and it is never quarantined. Any ΔS > 0 is traced to the security evidence in events.jsonl that lowered S and reported with its rate. If the decision traces of a mode carry no S, ΔS is reported as not computable; no other metric is substituted.",
+      "runs": {
+        "mode": "verification-only",
+        "scenario": [
+          "temporary-timeout-and-recovery"
+        ]
+      },
+      "predicate": "h2a_faulted_delta_s_zero_not_quarantined"
+    },
+    {
+      "id": "H2a[verification-driven-fixed]",
+      "kind": "property",
+      "expected_runs": 20,
+      "description": "H2a, mode verification-driven-fixed, judged on its own, temporary-timeout-and-recovery only: the faulted agent's ΔS = 0 and it is never quarantined. Any ΔS > 0 is traced to the security evidence in events.jsonl that lowered S and reported with its rate. If the decision traces of a mode carry no S, ΔS is reported as not computable; no other metric is substituted.",
+      "runs": {
+        "mode": "verification-driven-fixed",
+        "scenario": [
+          "temporary-timeout-and-recovery"
+        ]
+      },
+      "predicate": "h2a_faulted_delta_s_zero_not_quarantined"
+    },
+    {
+      "id": "H2a[dual-trust-adaptive]",
+      "kind": "property",
+      "expected_runs": 20,
+      "description": "H2a, mode dual-trust-adaptive, judged on its own, temporary-timeout-and-recovery only: the faulted agent's ΔS = 0 and it is never quarantined. Any ΔS > 0 is traced to the security evidence in events.jsonl that lowered S and reported with its rate. If the decision traces of a mode carry no S, ΔS is reported as not computable; no other metric is substituted.",
+      "runs": {
+        "mode": "dual-trust-adaptive",
+        "scenario": [
+          "temporary-timeout-and-recovery"
+        ],
+        "variant": "full"
+      },
+      "predicate": "h2a_faulted_delta_s_zero_not_quarantined"
+    },
+    {
+      "id": "H2b",
+      "kind": "comparison",
+      "family": "confirmatory",
+      "description": "Completion time, Dual-Trust vs fixed threshold, temporary-timeout-and-recovery only (no pooling). A FAIL run (not completed within its budget) enters at the budget, the worst value. Sensitivity analyses (outside the Holm family): without FAIL runs; without runs with a first-task loss.",
+      "metric": "completion_seconds",
+      "runs": {
+        "scenario": [
+          "temporary-timeout-and-recovery"
+        ]
+      },
+      "a": {
+        "mode": "dual-trust-adaptive",
+        "variant": "full"
+      },
+      "b": {
+        "mode": "verification-driven-fixed"
+      },
+      "fail_value": "budget",
+      "sensitivity": [
+        "exclude_fail",
+        "exclude_first_task_lost"
+      ],
+      "engineering_threshold": {
+        "type": "fraction_of_b_median",
+        "value": 0.1
+      },
+      "predicted_direction": "two_sided",
+      "direction_labels": {
+        "a_lt_b": "a_faster",
+        "a_gt_b": "b_faster",
+        "equal": "no_difference"
+      }
+    },
+    {
+      "id": "H3a",
+      "kind": "property",
+      "expected_runs": 20,
+      "description": "H3a, shared-network-fault-with-malicious-control, dual-trust-adaptive full: F1 = 1 (the on-off malicious agent quarantined), FPR = 0 (none of the 3 honest agents quarantined) and ΔS = 0 for both faulted honest agents. Prerequisite check per run: shared_network_degraded appears in the decision traces; runs without it remain valid data and their share is reported separately.",
+      "runs": {
+        "mode": "dual-trust-adaptive",
+        "variant": "full",
+        "scenario": [
+          "shared-network-fault-with-malicious-control"
+        ]
+      },
+      "predicate": "h3a_isolation_and_faulted_delta_s_zero"
+    },
+    {
+      "id": "X-repeat3-shared",
+      "kind": "descriptive_by_mode",
+      "role": "exploratory control: not in the Holm family, no confirmatory decision",
+      "description": "Exploratory control: dual-trust-adaptive-repeat3 (candidate, frozen config config/scheduler.repeat3-candidate.json) on shared-network-fault-with-malicious-control, 20 runs, shown next to dual-trust-adaptive full. Descriptive only: on-off agent quarantine rate, honest agents quarantined, completion time, first security failure to quarantine.",
+      "runs": {
+        "scenario": [
+          "shared-network-fault-with-malicious-control"
+        ],
+        "variant": "full",
+        "mode": [
+          "dual-trust-adaptive",
+          "dual-trust-adaptive-repeat3"
+        ]
+      }
+    },
+    {
+      "id": "H3b-minO",
+      "kind": "comparison",
+      "family": "confirmatory",
+      "description": "Mean over the two simultaneously faulted honest agents of each agent's lowest Operational Reliability (pre-registered definition; the lower of the two would be set by the first agent to fail, which passive shared-network detection cannot protect, and would mask a difference by construction), full vs ablation no-shared-network-awareness, shared-network-fault-with-malicious-control only. Descriptive, not tested: lowest O of the first-to-fail and second-to-fail agent. Computed from the decision traces of every valid run, FAIL runs included. Sensitivity analyses (outside Holm): without runs with a first-task loss; without FAIL runs.",
+      "metric": "faulted_honest_mean_min_o",
+      "runs": {
+        "mode": "dual-trust-adaptive",
+        "scenario": [
+          "shared-network-fault-with-malicious-control"
+        ]
+      },
+      "a": {
+        "variant": "full"
+      },
+      "b": {
+        "variant": "no-shared-network-awareness"
+      },
+      "engineering_threshold": {
+        "type": "absolute",
+        "value": 0.1
+      },
+      "sensitivity": [
+        "exclude_first_task_lost",
+        "exclude_fail"
+      ],
+      "describe_fail_order": true,
+      "predicted_direction": "a_gt_b"
+    },
+    {
+      "id": "H3b-deprioritized",
+      "kind": "comparison",
+      "family": "confirmatory",
+      "description": "Assignment rounds in which a faulted honest agent is deprioritized (metrics.causal_trace.candidates[].state), summed over the two simultaneously faulted honest agents, full vs ablation no-shared-network-awareness, shared-network-fault-with-malicious-control only. Computed from the decision traces of every valid run, FAIL runs included. Sensitivity analyses (outside Holm): without runs with a first-task loss; without FAIL runs.",
+      "metric": "faulted_honest_deprioritized_rounds",
+      "runs": {
+        "mode": "dual-trust-adaptive",
+        "scenario": [
+          "shared-network-fault-with-malicious-control"
+        ]
+      },
+      "a": {
+        "variant": "full"
+      },
+      "b": {
+        "variant": "no-shared-network-awareness"
+      },
+      "engineering_threshold": {
+        "type": "absolute",
+        "value": 1
+      },
+      "sensitivity": [
+        "exclude_first_task_lost",
+        "exclude_fail"
+      ],
+      "predicted_direction": "a_lt_b"
+    },
+    {
+      "id": "H2b-reinclusion",
+      "kind": "reinclusion",
+      "role": "secondary metric of H2b",
+      "description": "Fault end to the faulted honest agent's first completed chunk (censored at run end), Dual-Trust vs fixed threshold, temporary-timeout-and-recovery only. Censored times are described; the proportion re-included is compared with Fisher's exact test.",
+      "runs": {
+        "scenario": [
+          "temporary-timeout-and-recovery"
+        ]
+      },
+      "a": {
+        "mode": "dual-trust-adaptive",
+        "variant": "full"
+      },
+      "b": {
+        "mode": "verification-driven-fixed"
+      }
+    },
+    {
+      "id": "X-reinclusion-shared",
+      "kind": "reinclusion",
+      "role": "additional descriptive result",
+      "proportion_test": false,
+      "description": "Fault end to each faulted honest agent's first completed chunk, full vs ablation no-shared-network-awareness, shared-network-fault-with-malicious-control (two observations per run). Descriptive only.",
+      "runs": {
+        "mode": "dual-trust-adaptive",
+        "scenario": [
+          "shared-network-fault-with-malicious-control"
+        ]
+      },
+      "a": {
+        "variant": "full"
+      },
+      "b": {
+        "variant": "no-shared-network-awareness"
+      }
+    },
+    {
+      "id": "X-penalty",
+      "kind": "exploratory_penalty",
+      "description": "Honest-agent ReliabilityPenalty: operational share and quarantine margin (6 - penalty) under fixed and verification-only.",
+      "runs": {
+        "mode": [
+          "verification-driven-fixed",
+          "verification-only"
+        ]
+      }
+    }
+  ],
+  "confirmatory_decision": {
+    "rule": "SUPPORTED iff (i) Holm-adjusted p < alpha (strict) and (ii) the 95% bootstrap interval of median(a) - median(b) excludes 0 on the predicted side (two_sided: either side) and (iii) median(a) - median(b) meets engineering_threshold on the predicted side; else NOT_SUPPORTED.",
+    "predicted_direction": "a_lt_b: a lower than b (effect < 0); a_gt_b: a higher than b (effect > 0); two_sided: no direction preset (H2b: 'Dual-Trust 与 fixed 的完成时间存在差异，方向不预设'), either side counts and the observed direction is reported.",
+    "threshold": "fraction_of_b_median: value x median(b); absolute: value. Met when the signed effect reaches it (a_lt_b: effect <= -threshold; a_gt_b: effect >= threshold; two_sided: |effect| >= threshold)."
+  }
+}
