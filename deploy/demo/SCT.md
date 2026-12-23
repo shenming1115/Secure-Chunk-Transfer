@@ -4,6 +4,15 @@
 
 ## Install (on the controller, e.g. the Linux DC)
 
+Build the Linux and Windows binaries first. This needs Go 1.25 and a clone of the repository, and writes `deploy/demo/dist/`:
+
+```bash
+go mod download
+bash deploy/demo/build.sh
+```
+
+Then install the command:
+
 ```bash
 install -m 755 deploy/demo/sct.py /usr/local/bin/sct
 sct init        # finds demo.py, hosts.json, known_hosts, the public key and nats-server, then writes ~/.config/sct/sct.conf

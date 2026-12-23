@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Secure Chunk Transfer: a secure chunk-level verification mechanism for adaptive file transfer in VM-to-VM environments"
+authors:
+  - family-names: "Ch'ng"
+    given-names: "Shen Ming"
+    affiliation: "Sunway University"
+version: 1.0.0
+date-released: 2026-12-23
+license: GPL-3.0-only
+repository-code: "https://github.com/shenming1115/Secure-Chunk-Transfer"
+url: "https://replay.shenming.my"
+keywords:
+  - file transfer
+  - chunk verification
+  - BLAKE3
+  - trust-aware scheduling
+  - reputation systems

@@ -6,12 +6,14 @@
 <p align="center">
   <a href="https://github.com/shenming1115/Secure-Chunk-Transfer/actions/workflows/ci.yml"><img src="https://github.com/shenming1115/Secure-Chunk-Transfer/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
   <img src="https://img.shields.io/badge/Go-1.25-00ADD8?logo=go&logoColor=white" alt="Go 1.25">
+  <a href="https://github.com/shenming1115/Secure-Chunk-Transfer/releases/latest"><img src="https://img.shields.io/github/v/release/shenming1115/Secure-Chunk-Transfer" alt="Latest release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-blue" alt="GPL-3.0 license"></a>
   <a href="https://replay.shenming.my"><img src="https://img.shields.io/badge/recorded%20runs-replay.shenming.my-1a7f37" alt="Recorded runs"></a>
 </p>
 
 <p align="center">
   <a href="#quick-start">Quick start</a> ·
+  <a href="#download">Download</a> ·
   <a href="#how-it-works">How it works</a> ·
   <a href="#results">Results</a> ·
   <a href="#repository-layout">Layout</a> ·
@@ -59,6 +61,20 @@ RESULT: PASS
 ```
 
 On Windows, `scripts/run-capstone-demo.ps1` runs the single-receiver comparison instead. See [docs/local-capstone-demo.md](docs/local-capstone-demo.md).
+
+## Download
+
+Ready-made programs for Linux, Windows and macOS are on the [releases page](https://github.com/shenming1115/Secure-Chunk-Transfer/releases/latest). No Go installation is needed.
+
+| System | Archive |
+|---|---|
+| Linux, Intel or AMD | `secure-chunk-transfer_<version>_linux_amd64.tar.gz` |
+| Linux, ARM | `secure-chunk-transfer_<version>_linux_arm64.tar.gz` |
+| Windows | `secure-chunk-transfer_<version>_windows_amd64.zip` |
+| macOS, Apple silicon | `secure-chunk-transfer_<version>_darwin_arm64.tar.gz` |
+| macOS, Intel | `secure-chunk-transfer_<version>_darwin_amd64.tar.gz` |
+
+Check the download against `SHA256SUMS` with `sha256sum --ignore-missing -c SHA256SUMS`. The programs also need a running `nats-server`. The macOS builds are compiled but have not been tested. For a manual setup, see the [deployment runbook](docs/vm-deployment-runbook.md).
 
 ## How it works
 
@@ -166,6 +182,10 @@ The published tables are in [`formal-results/`](evaluation/analysis/formal-resul
 - Server addresses and the network number are documentation values (`192.0.2.x`, `198.51.100.x`, `AS64500`), so the checksums recorded for the edited orchestration files describe the originals.
 - `dev-secret` and the `CHANGE_…` passwords are public placeholders. Do not use them outside a local demo.
 - Some working notes in `docs/` and `evaluation/` are in Chinese.
+
+## Contributing
+
+Bug reports, questions and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first, and report security problems as described in [SECURITY.md](SECURITY.md). To cite this work, use [CITATION.cff](CITATION.cff) or the "Cite this repository" button.
 
 ## License
 

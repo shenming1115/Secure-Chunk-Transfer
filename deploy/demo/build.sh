@@ -6,8 +6,9 @@ umask 077
 DEMO_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)
 REPO=$(git -C "$DEMO_DIR" rev-parse --show-toplevel)
 BRANCH=$(git -C "$REPO" symbolic-ref --quiet --short HEAD)
-if [[ "$BRANCH" != "feature/demo-deploy" ]]; then
-  printf 'Refusing build on branch %s; expected feature/demo-deploy.\n' "$BRANCH" >&2
+# Set DEMO_BUILD_BRANCH to pin builds to one branch (development used feature/demo-deploy).
+if [[ -n "${DEMO_BUILD_BRANCH:-}" && "$BRANCH" != "$DEMO_BUILD_BRANCH" ]]; then
+  printf 'Refusing build on branch %s; expected %s.\n' "$BRANCH" "$DEMO_BUILD_BRANCH" >&2
   exit 20
 fi
 if [[ ${1:-} == static ]]; then
